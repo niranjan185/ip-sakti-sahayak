@@ -1,0 +1,94 @@
+{
+  "chunking_date": "2026-11-02",
+  "total_documents_evaluated": 17,
+  "documents_chunked": 10,
+  "total_structural_chunks": 5736,
+  "chunks_by_structure_type": {
+    "Narrative / Advisory": 32,
+    "Rule": 4538,
+    "Section": 532,
+    "Clause": 632,
+    "Schedule": 2
+  },
+  "skipped_duplicates": [
+    {
+      "duplicate_filename": "73b5bf10-b04e-4f45-abef-87ff117315dc (1).pdf",
+      "canonical_document_id": "doc-73b5bf10-b04e-4f45-abef-87ff117315dc",
+      "sha256": "d57084888c69d70b16ed6a52a612363a526994203effa58880a26faaaa6e0678"
+    },
+    {
+      "duplicate_filename": "The_Biological_Diversity_Act_with-Amendment-2023 (1).pdf",
+      "canonical_document_id": "doc-the_biological_diversity_act_with-amendment-2023",
+      "sha256": "59c035b60c88f533000e7957f9d490a1841c308df8cd5b747d754c996dc8c7ed"
+    }
+  ],
+  "skipped_ocr_required": [
+    "01012024_AFI-Part-I-to-III.pdf",
+    "01012024_API-Part-I-II.pdf",
+    "1_6_1_patent-rules-2003.pdf",
+    "APIpart1.pdf",
+    "APIPart2.pdf"
+  ],
+  "processed_documents": [
+    {
+      "document_id": "doc-1_83_1_patent_amendment_rule_2024_gazette_copy",
+      "source_filename": "1_83_1_Patent_Amendment_Rule_2024_Gazette_Copy.pdf",
+      "chunks_count": 142,
+      "output_file": "doc-1_83_1_patent_amendment_rule_2024_gazette_copy_chunks.json"
+    },
+    {
+      "document_id": "doc-2023-10",
+      "source_filename": "2023-10.pdf",
+      "chunks_count": 108,
+      "output_file": "doc-2023-10_chunks.json"
+    },
+    {
+      "document_id": "doc-73b5bf10-b04e-4f45-abef-87ff117315dc",
+      "source_filename": "73b5bf10-b04e-4f45-abef-87ff117315dc.pdf",
+      "chunks_count": 420,
+      "output_file": "doc-73b5bf10-b04e-4f45-abef-87ff117315dc_chunks.json"
+    },
+    {
+      "document_id": "doc-amendmentbd_rules",
+      "source_filename": "AmendmentBD_Rules.pdf",
+      "chunks_count": 7,
+      "output_file": "doc-amendmentbd_rules_chunks.json"
+    },
+    {
+      "document_id": "doc-ayurvedic_aahar_products",
+      "source_filename": "Ayurvedic Aahar Products.pdf",
+      "chunks_count": 3,
+      "output_file": "doc-ayurvedic_aahar_products_chunks.json"
+    },
+    {
+      "document_id": "doc-bd_rules",
+      "source_filename": "BD_Rules.pdf",
+      "chunks_count": 56,
+      "output_file": "doc-bd_rules_chunks.json"
+    },
+    {
+      "document_id": "doc-drugs_and_cosmetics_act_1940",
+      "source_filename": "Drugs and Cosmetics Act, 1940.pdf",
+      "chunks_count": 277,
+      "output_file": "doc-drugs_and_cosmetics_act_1940_chunks.json"
+    },
+    {
+      "document_id": "doc-drugs_rules_1945_2024_09_09_2024",
+      "source_filename": "Drugs Rules 1945_2024 09.09.2024.pdf",
+      "chunks_count": 4346,
+      "output_file": "doc-drugs_rules_1945_2024_09_09_2024_chunks.json"
+    },
+    {
+      "document_id": "doc-patent_second_amendment_rules_2024",
+      "source_filename": "Patent_second_amendment_rules_2024.pdf",
+      "chunks_count": 16,
+      "output_file": "doc-patent_second_amendment_rules_2024_chunks.json"
+    },
+    {
+      "document_id": "doc-the_biological_diversity_act_with-amendment-2023",
+      "source_filename": "The_Biological_Diversity_Act_with-Amendment-2023.pdf",
+      "chunks_count": 361,
+      "output_file": "doc-the_biological_diversity_act_with-amendment-2023_chunks.json"
+    }
+  ]
+}

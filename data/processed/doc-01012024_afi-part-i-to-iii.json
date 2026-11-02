@@ -1,0 +1,89 @@
+{
+  "document_id": "doc-01012024_afi-part-i-to-iii",
+  "source_filename": "01012024_AFI-Part-I-to-III.pdf",
+  "file_path": "D:\\projects\\ip-sakti-sahayak\\databases\\01012024_AFI-Part-I-to-III.pdf",
+  "file_hash_sha256": "4e76492f6cb13e0a571ccf8f6c866e0b67bfdd6b7a74e6fdf02cdf6145836083",
+  "total_pages": 9,
+  "pages_extracted": 9,
+  "pages_requiring_ocr": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "ocr_needed": true,
+  "total_characters": 0,
+  "total_words": 0,
+  "extraction_status": "ocr_required",
+  "error_message": null,
+  "pages": [
+    {
+      "page_number": 1,
+      "char_count": 0,
+      "word_count": 0,
+      "ocr_needed": true,
+      "text": ""
+    },
+    {
+      "page_number": 2,
+      "char_count": 0,
+      "word_count": 0,
+      "ocr_needed": true,
+      "text": ""
+    },
+    {
+      "page_number": 3,
+      "char_count": 0,
+      "word_count": 0,
+      "ocr_needed": true,
+      "text": ""
+    },
+    {
+      "page_number": 4,
+      "char_count": 0,
+      "word_count": 0,
+      "ocr_needed": true,
+      "text": ""
+    },
+    {
+      "page_number": 5,
+      "char_count": 0,
+      "word_count": 0,
+      "ocr_needed": true,
+      "text": ""
+    },
+    {
+      "page_number": 6,
+      "char_count": 0,
+      "word_count": 0,
+      "ocr_needed": true,
+      "text": ""
+    },
+    {
+      "page_number": 7,
+      "char_count": 0,
+      "word_count": 0,
+      "ocr_needed": true,
+      "text": ""
+    },
+    {
+      "page_number": 8,
+      "char_count": 0,
+      "word_count": 0,
+      "ocr_needed": true,
+      "text": ""
+    },
+    {
+      "page_number": 9,
+      "char_count": 0,
+      "word_count": 0,
+      "ocr_needed": true,
+      "text": ""
+    }
+  ]
+}

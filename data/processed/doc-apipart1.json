@@ -1,0 +1,49 @@
+{
+  "document_id": "doc-apipart1",
+  "source_filename": "APIpart1.pdf",
+  "file_path": "D:\\projects\\ip-sakti-sahayak\\databases\\APIpart1.pdf",
+  "file_hash_sha256": "2346f73b3d6a1adbfea945677680052a3bba950d900bf52551bfc9368fc0e904",
+  "total_pages": 4,
+  "pages_extracted": 4,
+  "pages_requiring_ocr": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "ocr_needed": true,
+  "total_characters": 0,
+  "total_words": 0,
+  "extraction_status": "ocr_required",
+  "error_message": null,
+  "pages": [
+    {
+      "page_number": 1,
+      "char_count": 0,
+      "word_count": 0,
+      "ocr_needed": true,
+      "text": ""
+    },
+    {
+      "page_number": 2,
+      "char_count": 0,
+      "word_count": 0,
+      "ocr_needed": true,
+      "text": ""
+    },
+    {
+      "page_number": 3,
+      "char_count": 0,
+      "word_count": 0,
+      "ocr_needed": true,
+      "text": ""
+    },
+    {
+      "page_number": 4,
+      "char_count": 0,
+      "word_count": 0,
+      "ocr_needed": true,
+      "text": ""
+    }
+  ]
+}

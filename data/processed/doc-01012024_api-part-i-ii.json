@@ -1,0 +1,57 @@
+{
+  "document_id": "doc-01012024_api-part-i-ii",
+  "source_filename": "01012024_API-Part-I-II.pdf",
+  "file_path": "D:\\projects\\ip-sakti-sahayak\\databases\\01012024_API-Part-I-II.pdf",
+  "file_hash_sha256": "247b79ebc01b129d62312894c6b01c5015844bd0e79501e6c9b3a0f1ebc10ab3",
+  "total_pages": 5,
+  "pages_extracted": 5,
+  "pages_requiring_ocr": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "ocr_needed": true,
+  "total_characters": 0,
+  "total_words": 0,
+  "extraction_status": "ocr_required",
+  "error_message": null,
+  "pages": [
+    {
+      "page_number": 1,
+      "char_count": 0,
+      "word_count": 0,
+      "ocr_needed": true,
+      "text": ""
+    },
+    {
+      "page_number": 2,
+      "char_count": 0,
+      "word_count": 0,
+      "ocr_needed": true,
+      "text": ""
+    },
+    {
+      "page_number": 3,
+      "char_count": 0,
+      "word_count": 0,
+      "ocr_needed": true,
+      "text": ""
+    },
+    {
+      "page_number": 4,
+      "char_count": 0,
+      "word_count": 0,
+      "ocr_needed": true,
+      "text": ""
+    },
+    {
+      "page_number": 5,
+      "char_count": 0,
+      "word_count": 0,
+      "ocr_needed": true,
+      "text": ""
+    }
+  ]
+}

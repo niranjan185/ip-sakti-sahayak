@@ -1,0 +1,280 @@
+{
+  "version": "1.0.0",
+  "description": "Initial product and formulation classification taxonomy for Ayurveda IPR and regulatory assistance. Grounds categories in currently indexed statutory enactments while explicitly recording evidentiary gaps.",
+  "disclaimer": "This taxonomy provides informational categorization for software-assisted preliminary research only. It does not determine definitive legal eligibility, does not replace statutory licensing authorities (State Ayush Licensing Authorities, CDSCO, FSSAI, or the Patent Office), and does not constitute legal advice.",
+  "categories": [
+    {
+      "category_id": "classical_generic_asu",
+      "display_name": "Classical / Generic ASU Medicine",
+      "short_description": "Ayurvedic, Siddha, or Unani formulations manufactured strictly in accordance with formulae described in the authoritative books listed in the First Schedule of the Drugs and Cosmetics Act, 1940.",
+      "regulatory_context": {
+        "governing_act": "The Drugs and Cosmetics Act, 1940 & The Drugs Rules, 1945",
+        "licensing_authority": "State Licensing Authority (Ayush)",
+        "statutory_provisions": [
+          "The Drugs and Cosmetics Act, 1940: Section 3(a)",
+          "The Drugs and Cosmetics Act, 1940: Chapter IV-A (Sections 33B to 33O)",
+          "The Drugs and Cosmetics Act, 1940: The First Schedule",
+          "The Drugs Rules, 1945: Rule 158B.I.(A)",
+          "The Drugs Rules, 1945: Table II.(A), Row 1"
+        ],
+        "ipr_considerations": [
+          "The Patents Act, 1970: Section 3(p) statutory exclusion (inventions which in effect are traditional knowledge are not patentable)",
+          "The Patents Act, 1970: Section 3(e) statutory exclusion (mere admixture resulting only in aggregation of properties)",
+          "The Biological Diversity Act, 2002: Prior approval under Section 3 / Section 6 for access to biological resources"
+        ]
+      },
+      "corpus_references": [
+        {
+          "document_id": "doc-drugs_and_cosmetics_act_1940",
+          "document_title": "The Drugs and Cosmetics Act, 1940",
+          "provision_ref": "Section 3(a)",
+          "is_verified_in_corpus": true,
+          "notes": "Statutory definition of Ayurvedic, Siddha or Unani drug manufactured exclusively in accordance with formulae in authoritative books of the First Schedule."
+        },
+        {
+          "document_id": "doc-drugs_and_cosmetics_act_1940",
+          "document_title": "The Drugs and Cosmetics Act, 1940",
+          "provision_ref": "First Schedule",
+          "is_verified_in_corpus": true,
+          "notes": "Statutory list of 54+ authoritative Ayurvedic texts (Charaka Samhita, Sushruta Samhita, Astanga Hridaya, etc.)."
+        },
+        {
+          "document_id": "doc-drugs_rules_1945_2024_09_09_2024",
+          "document_title": "The Drugs Rules, 1945",
+          "provision_ref": "Rule 158B.I.(A)",
+          "is_verified_in_corpus": true,
+          "notes": "Guidelines for issue of license with respect to ASU medicines under Section 3(a)."
+        },
+        {
+          "document_id": "doc-drugs_rules_1945_2024_09_09_2024",
+          "document_title": "The Drugs Rules, 1945",
+          "provision_ref": "Table II.(A), Row 1",
+          "is_verified_in_corpus": true,
+          "notes": "Safety study not required; published literature required; proof of effectiveness not required for textual indications."
+        },
+        {
+          "document_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc",
+          "document_title": "The Patents Act, 1970",
+          "provision_ref": "Section 3(p)",
+          "is_verified_in_corpus": true,
+          "notes": "Exclusion of traditional knowledge from patentability."
+        }
+      ],
+      "evidence_status": "supported",
+      "classification_notes": "Formulation must strictly adhere to an authoritative classical recipe without ingredient substitutions, additions, or novel dosage form changes. Where textual indications are maintained, Rule 158B Table II(A) exempts the applicant from conducting clinical safety or efficacy trials.",
+      "known_limitations": [
+        "AFI (Ayurvedic Formulary of India) Parts I–III and API (Ayurvedic Pharmacopoeia of India) are currently in scanned raster PDF format ('01012024_AFI-Part-I-to-III.pdf', '01012024_API-Part-I-II.pdf') requiring OCR; individual classical formulation monographs cannot be parsed automatically yet."
+      ]
+    },
+    {
+      "category_id": "patent_proprietary_asu",
+      "display_name": "Patent or Proprietary ASU Medicine",
+      "short_description": "Formulations containing ingredients exclusively mentioned in authoritative books of the First Schedule, but formulated in non-classical combinations, modified dosage forms, or new therapeutic indications, excluding parenteral administration.",
+      "regulatory_context": {
+        "governing_act": "The Drugs and Cosmetics Act, 1940 & The Drugs Rules, 1945",
+        "licensing_authority": "State Licensing Authority (Ayush)",
+        "statutory_provisions": [
+          "The Drugs and Cosmetics Act, 1940: Section 3(h)",
+          "The Drugs and Cosmetics Act, 1940: Section 33EB",
+          "The Drugs Rules, 1945: Rule 158B.I.(B)",
+          "The Drugs Rules, 1945: Table II.(B)"
+        ],
+        "ipr_considerations": [
+          "The Patents Act, 1970: Section 3(p) traditional knowledge exclusion (aggregation of known herbs is excluded unless non-obvious synergistic efficacy is proven)",
+          "The Patents Act, 1970: Section 3(d) enhancement of therapeutic efficacy requirement for new forms of known substances",
+          "The Patents Act, 1970: Section 3(e) synergistic interaction requirement beyond mere aggregation",
+          "The Biological Diversity Act, 2002: Form III prior approval from National Biodiversity Authority before filing patent applications"
+        ]
+      },
+      "corpus_references": [
+        {
+          "document_id": "doc-drugs_and_cosmetics_act_1940",
+          "document_title": "The Drugs and Cosmetics Act, 1940",
+          "provision_ref": "Section 3(h)",
+          "is_verified_in_corpus": true,
+          "notes": "Statutory definition of patent or proprietary medicine in relation to Ayurvedic, Siddha or Unani Tibb systems."
+        },
+        {
+          "document_id": "doc-drugs_rules_1945_2024_09_09_2024",
+          "document_title": "The Drugs Rules, 1945",
+          "provision_ref": "Rule 158B.I.(B)",
+          "is_verified_in_corpus": true,
+          "notes": "Licensing requirements for patent or proprietary medicines under section 3(h)."
+        },
+        {
+          "document_id": "doc-drugs_rules_1945_2024_09_09_2024",
+          "document_title": "The Drugs Rules, 1945",
+          "provision_ref": "Table II.(B)",
+          "is_verified_in_corpus": true,
+          "notes": "Prescribes pilot studies, published literature, and safety study conditions (mandatory if containing Schedule E(1) ingredients)."
+        },
+        {
+          "document_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc",
+          "document_title": "The Patents Act, 1970",
+          "provision_ref": "Section 3(d)",
+          "is_verified_in_corpus": true,
+          "notes": "Mere discovery of a new form of known substance without enhanced therapeutic efficacy is not an invention."
+        },
+        {
+          "document_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc",
+          "document_title": "The Patents Act, 1970",
+          "provision_ref": "Section 3(e)",
+          "is_verified_in_corpus": true,
+          "notes": "Substances obtained by a mere admixture resulting only in aggregation of properties are not patentable."
+        }
+      ],
+      "evidence_status": "supported",
+      "classification_notes": "All botanical ingredients must still trace back to books listed in the First Schedule. If an ingredient is outside the First Schedule, it cannot be licensed under Chapter IV-A as an ASU medicine. Rule 158B Table II(B) dictates whether a pilot clinical study or textual rationale is sufficient.",
+      "known_limitations": [
+        "Schedule E(1) (list of poisonous substances in ASU systems) is referenced in Rule 158B text, but the standalone Schedule E(1) list is pending OCR from scanned files."
+      ]
+    },
+    {
+      "category_id": "phytopharmaceutical",
+      "display_name": "Phytopharmaceutical Drug",
+      "short_description": "Purified and standardized fraction with defined minimum four bio-active or phyto-chemical compounds (qualitatively and quantitatively assessed) of an extract of a medicinal plant, excluding parenteral administration.",
+      "regulatory_context": {
+        "governing_act": "The Drugs Rules, 1945 (under The Drugs and Cosmetics Act, 1940)",
+        "licensing_authority": "Central Drugs Standard Control Organization (CDSCO) / Drugs Controller General of India (DCGI)",
+        "statutory_provisions": [
+          "The Drugs Rules, 1945: Rule 2(eb)",
+          "The Drugs Rules, 1945: Rule 122E(a)",
+          "The Drugs Rules, 1945: Schedule M, Part VI (Rules 1 to 24)"
+        ],
+        "ipr_considerations": [
+          "The Patents Act, 1970: Potential patentability for novel extraction processes, fractions, or synergistic compositions under Section 2(1)(j), provided Section 3(d) efficacy enhancement is demonstrated",
+          "The Patents Act, 1970: Section 3(p) traditional knowledge exclusion requires demonstrating technical contribution beyond known traditional medicinal uses",
+          "The Biological Diversity Act, 2002: Mandatory prior approval from NBA under Section 3 / Section 6 for commercial utilization and IPR filings"
+        ]
+      },
+      "corpus_references": [
+        {
+          "document_id": "doc-drugs_rules_1945_2024_09_09_2024",
+          "document_title": "The Drugs Rules, 1945",
+          "provision_ref": "Rule 2(eb)",
+          "is_verified_in_corpus": true,
+          "notes": "Statutory definition of 'Phytopharmaceutical drug' requiring purified and standardized fraction with minimum 4 bio-active compounds."
+        },
+        {
+          "document_id": "doc-drugs_rules_1945_2024_09_09_2024",
+          "document_title": "The Drugs Rules, 1945",
+          "provision_ref": "Rule 122E(a)",
+          "is_verified_in_corpus": true,
+          "notes": "Statutory inclusion of phytopharmaceutical drugs within the definition of 'new drug'."
+        },
+        {
+          "document_id": "doc-drugs_rules_1945_2024_09_09_2024",
+          "document_title": "The Drugs Rules, 1945",
+          "provision_ref": "Schedule M, Part VI",
+          "is_verified_in_corpus": true,
+          "notes": "Comprehensive GMP, Quality Assurance, Reference Standards, and specifications for starting plant materials and finished phytopharmaceuticals."
+        },
+        {
+          "document_id": null,
+          "document_title": "New Drugs and Clinical Trials Rules, 2019 / Schedule Y",
+          "provision_ref": "Clinical Trial Protocols for Phytopharmaceuticals",
+          "is_verified_in_corpus": false,
+          "notes": "Clinical trial protocol guidelines and investigational new drug (IND) submission requirements under the 2019 New Drugs Rules are absent from current corpus."
+        }
+      ],
+      "evidence_status": "supported",
+      "classification_notes": "Regulated under the CDSCO modern drug pathway (not under state Ayush licensing). Requires advanced chromatographic fingerprinting (HPLC, HPTLC, GC, MS) and minimum 4 quantitatively determined active markers.",
+      "known_limitations": [
+        "The New Drugs and Clinical Trials Rules, 2019 (which replaced Schedule Y for clinical trials and new drug approval checklists) is absent from the current 17-document corpus."
+      ]
+    },
+    {
+      "category_id": "ayurveda_aahar",
+      "display_name": "Ayurveda Aahara (Food / Dietary Supplement)",
+      "short_description": "Food or dietary preparation prepared in accordance with recipes, ingredients, or processes described in authoritative Ayurvedic classical books, regulated under food safety and standards authority norms.",
+      "regulatory_context": {
+        "governing_act": "The Food Safety and Standards Act, 2006 & Food Safety and Standards (Ayurveda Aahara) Regulations, 2022",
+        "licensing_authority": "Food Safety and Standards Authority of India (FSSAI)",
+        "statutory_provisions": [
+          "Food Safety and Standards (Ayurveda Aahara) Regulations, 2022 (Notification dated 5th May 2022)"
+        ],
+        "ipr_considerations": [
+          "The Patents Act, 1970: Section 3(p) applies (traditional recipes/diets excluded from patenting)",
+          "The Trade Marks Act, 1999: Brand names, word marks, and trade dress protectable",
+          "Certification marks: Mandated display of the official Ayurveda Aahar logo on product packaging"
+        ]
+      },
+      "corpus_references": [
+        {
+          "document_id": "doc-ayurvedic_aahar_products",
+          "document_title": "Ayurvedic Aahar Products (PIB Delhi Press Release)",
+          "provision_ref": "PIB Press Release dated 2022-07-29",
+          "is_verified_in_corpus": true,
+          "notes": "Secondary narrative advisory outlining the notification of the FSSAI 2022 regulations, dedicated logo, expert advisory committee, and prohibition for infants."
+        },
+        {
+          "document_id": null,
+          "document_title": "Food Safety and Standards (Ayurveda Aahara) Regulations, 2022",
+          "provision_ref": "Gazette Notification F. No. Std/SP-05/A-1.2022/N-01 (05-05-2022)",
+          "is_verified_in_corpus": false,
+          "notes": "Primary official gazette notification containing formal statutory clauses, licensing standards, and labelling schedules is absent from current corpus."
+        }
+      ],
+      "evidence_status": "partially_supported",
+      "classification_notes": "Strictly regulated as food, not as medicine. Prohibited from making claims to cure, prevent, or treat any disease or disorder. Must not be administered or marketed for infants under 24 months of age. Mandatory disclaimers and Ayurveda Aahar logo required.",
+      "known_limitations": [
+        "Primary statutory gazette regulations (FSSAI 2022) are absent from the corpus; current evidence is limited to secondary governmental press releases. System safely abstains from citing formal statutory clauses."
+      ]
+    },
+    {
+      "category_id": "asu_cosmetic",
+      "display_name": "ASU Cosmetic / Saundarya Prasadak",
+      "short_description": "Topical herbal beauty and personal care formulations (oral, skin, hair, and body care) prepared using ingredients from First Schedule Ayurvedic authoritative texts.",
+      "regulatory_context": {
+        "governing_act": "The Drugs and Cosmetics Act, 1940 & The Drugs Rules, 1945",
+        "licensing_authority": "State Licensing Authority (Ayush)",
+        "statutory_provisions": [
+          "The Drugs and Cosmetics Act, 1940: Section 3(aaa)",
+          "The Drugs Rules, 1945: Rule 158B.I.(B)(iii)",
+          "The Drugs Rules, 1945: Rule 158B.IV"
+        ],
+        "ipr_considerations": [
+          "The Patents Act, 1970: Section 3(p) traditional knowledge exclusion applies to classical herbal cosmetic uses",
+          "The Patents Act, 1970: Section 3(e) mere admixture exclusion applies to combinations of cosmetic herbs",
+          "The Trade Marks Act, 1999: High reliance on distinctive brand names and trade dress",
+          "The Designs Act, 2000: Protection for ornamental container and packaging designs"
+        ]
+      },
+      "corpus_references": [
+        {
+          "document_id": "doc-drugs_rules_1945_2024_09_09_2024",
+          "document_title": "The Drugs Rules, 1945",
+          "provision_ref": "Rule 158B.I.(B)(iii)",
+          "is_verified_in_corpus": true,
+          "notes": "Statutory classification of 'Saundarya Prasadak (Husane afza)/Azhagh-sadhan formulation having ingredients mentioned in Books of First Schedule for oral, skin, hair and body care'."
+        },
+        {
+          "document_id": "doc-drugs_rules_1945_2024_09_09_2024",
+          "document_title": "The Drugs Rules, 1945",
+          "provision_ref": "Rule 158B.IV",
+          "is_verified_in_corpus": true,
+          "notes": "Licensing requirements for Saundarya Prasadak: submit photocopy of textual references from First Schedule, conduct safety studies if containing Schedule E(1) ingredients; textual indications require no separate safety/effectiveness study."
+        },
+        {
+          "document_id": "doc-drugs_and_cosmetics_act_1940",
+          "document_title": "The Drugs and Cosmetics Act, 1940",
+          "provision_ref": "Section 3(aaa)",
+          "is_verified_in_corpus": true,
+          "notes": "General statutory definition of 'cosmetic' under the parent Act."
+        },
+        {
+          "document_id": null,
+          "document_title": "The Cosmetics Rules, 2020",
+          "provision_ref": "G.S.R. 763(E)",
+          "is_verified_in_corpus": false,
+          "notes": "Modern standalone Cosmetics Rules, 2020 governing allopathic/modern cosmetic manufacturing and import licensing is absent from current corpus."
+        }
+      ],
+      "evidence_status": "partially_supported",
+      "classification_notes": "Under the Ayush regulatory framework, cosmetics are licensed under Chapter IV-A / Rule 158B as Saundarya Prasadak. Ingredients must be sourced from First Schedule books. Products claiming therapeutic or medicinal cures for skin/hair diseases must be licensed as ASU drugs rather than cosmetics.",
+      "known_limitations": [
+        "The standalone Cosmetics Rules, 2020 is absent from the corpus; only the Chapter IV-A / Rule 158B Saundarya Prasadak framework is grounded."
+      ]
+    }
+  ]
+}
