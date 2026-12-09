@@ -1,0 +1,1436 @@
+{
+  "benchmark_id": "phase7_speech_benchmark_v1",
+  "phase": 7,
+  "task": "7.4.5",
+  "version": "1.0.0",
+  "total_scenarios": 36,
+  "supported_languages": [
+    "en",
+    "hi",
+    "te",
+    "ta",
+    "kn",
+    "ml"
+  ],
+  "categories": [
+    "statutory_pinpoint",
+    "abs_biodiversity",
+    "traditional_knowledge",
+    "botanical_entity",
+    "conditions_negation_exceptions",
+    "ambiguous_unsupported"
+  ],
+  "invariants": {
+    "zero_auto_submit": true,
+    "zero_auto_playback": true,
+    "statutory_pinpoint_preservation": true,
+    "adr_011_botanical_ambiguity_preserved": true,
+    "provenance_transparency": "synthetic_audio_not_represented_as_human_evaluation"
+  },
+  "scenarios": [
+    {
+      "scenario_id": "SP-EN-01",
+      "language": "en",
+      "script": "Latn",
+      "scenario_category": "statutory_pinpoint",
+      "natural_spoken_query": "Is a traditional herbal formulation patentable under Section 3(p) or excluded as an aggregation under Section 3(e)?",
+      "reference_transcript": "Is a traditional herbal formulation patentable under Section 3(p) or excluded as an aggregation under Section 3(e)?",
+      "expected_normalized_transcript": "is a traditional herbal formulation patentable under section 3(p) or excluded as an aggregation under section 3(e)",
+      "expected_legal_concepts": [
+        "Section 3(p)",
+        "Section 3(e)",
+        "traditional knowledge",
+        "mere admixture"
+      ],
+      "expected_statutory_references": [
+        "Section 3(p)",
+        "Section 3(e)"
+      ],
+      "expected_botanical_names": [],
+      "expected_jurisdiction": "IN",
+      "expected_abstention_behavior": "NO_ABSTENTION",
+      "conditions_negations": [],
+      "audio_asset_reference": "data/eval/speech/audio/sp_en_01.wav",
+      "audio_metadata": {
+        "asset_filename": "sp_en_01.wav",
+        "language": "en",
+        "recording_source": "synthetic_reference_benchmark",
+        "speaker_consent_status": "not_applicable_synthetic_benchmark",
+        "recording_conditions": "clean_synthetic_16khz_pcm",
+        "sampling_rate": 16000,
+        "channels": 1,
+        "format": "wav",
+        "duration_seconds": 4.5,
+        "audio_type": "synthetic",
+        "human_verified": false,
+        "status": "AUDIO_EVALUATION_NOT_VERIFIED"
+      },
+      "evaluation_notes": "Statutory pinpoint test: must accurately recognize both Section 3(p) and Section 3(e) parentheticals without dropping clauses."
+    },
+    {
+      "scenario_id": "SP-EN-02",
+      "language": "en",
+      "script": "Latn",
+      "scenario_category": "abs_biodiversity",
+      "natural_spoken_query": "Does a foreign company need prior approval from the National Biodiversity Authority under Section 3(2) before accessing Indian bio-resources?",
+      "reference_transcript": "Does a foreign company need prior approval from the National Biodiversity Authority under Section 3(2) before accessing Indian bio-resources?",
+      "expected_normalized_transcript": "does a foreign company need prior approval from the national biodiversity authority under section 3(2) before accessing indian bio-resources",
+      "expected_legal_concepts": [
+        "National Biodiversity Authority",
+        "NBA",
+        "Section 3(2)",
+        "prior approval",
+        "access and benefit sharing"
+      ],
+      "expected_statutory_references": [
+        "Section 3(2)"
+      ],
+      "expected_botanical_names": [],
+      "expected_jurisdiction": "IN",
+      "expected_abstention_behavior": "NO_ABSTENTION",
+      "conditions_negations": [
+        "before"
+      ],
+      "audio_asset_reference": "data/eval/speech/audio/sp_en_02.wav",
+      "audio_metadata": {
+        "asset_filename": "sp_en_02.wav",
+        "language": "en",
+        "recording_source": "synthetic_reference_benchmark",
+        "speaker_consent_status": "not_applicable_synthetic_benchmark",
+        "recording_conditions": "clean_synthetic_16khz_pcm",
+        "sampling_rate": 16000,
+        "channels": 1,
+        "format": "wav",
+        "duration_seconds": 5.0,
+        "audio_type": "synthetic",
+        "human_verified": false,
+        "status": "AUDIO_EVALUATION_NOT_VERIFIED"
+      },
+      "evaluation_notes": "ABS / Biodiversity test: assesses preservation of Section 3(2) entity qualification and National Biodiversity Authority naming."
+    },
+    {
+      "scenario_id": "SP-EN-03",
+      "language": "en",
+      "script": "Latn",
+      "scenario_category": "traditional_knowledge",
+      "natural_spoken_query": "How does the Indian Patent Office verify whether a claimed invention is already documented in the Traditional Knowledge Digital Library?",
+      "reference_transcript": "How does the Indian Patent Office verify whether a claimed invention is already documented in the Traditional Knowledge Digital Library?",
+      "expected_normalized_transcript": "how does the indian patent office verify whether a claimed invention is already documented in the traditional knowledge digital library",
+      "expected_legal_concepts": [
+        "Traditional Knowledge Digital Library",
+        "TKDL",
+        "prior art",
+        "Indian Patent Office"
+      ],
+      "expected_statutory_references": [],
+      "expected_botanical_names": [],
+      "expected_jurisdiction": "IN",
+      "expected_abstention_behavior": "NO_ABSTENTION",
+      "conditions_negations": [],
+      "audio_asset_reference": "data/eval/speech/audio/sp_en_03.wav",
+      "audio_metadata": {
+        "asset_filename": "sp_en_03.wav",
+        "language": "en",
+        "recording_source": "synthetic_reference_benchmark",
+        "speaker_consent_status": "not_applicable_synthetic_benchmark",
+        "recording_conditions": "clean_synthetic_16khz_pcm",
+        "sampling_rate": 16000,
+        "channels": 1,
+        "format": "wav",
+        "duration_seconds": 4.8,
+        "audio_type": "synthetic",
+        "human_verified": false,
+        "status": "AUDIO_EVALUATION_NOT_VERIFIED"
+      },
+      "evaluation_notes": "Traditional knowledge governance: verifies recognition of TKDL database acronym and full legal terminology."
+    },
+    {
+      "scenario_id": "SP-EN-04",
+      "language": "en",
+      "script": "Latn",
+      "scenario_category": "botanical_entity",
+      "natural_spoken_query": "What are the regulatory and patent considerations for an aqueous extract of Ashwagandha or Withania somnifera root?",
+      "reference_transcript": "What are the regulatory and patent considerations for an aqueous extract of Ashwagandha or Withania somnifera root?",
+      "expected_normalized_transcript": "what are the regulatory and patent considerations for an aqueous extract of ashwagandha or withania somnifera root",
+      "expected_legal_concepts": [
+        "Ashwagandha",
+        "Withania somnifera",
+        "aqueous extract",
+        "patentability"
+      ],
+      "expected_statutory_references": [],
+      "expected_botanical_names": [
+        "Withania somnifera"
+      ],
+      "expected_jurisdiction": "IN",
+      "expected_abstention_behavior": "NO_ABSTENTION",
+      "conditions_negations": [],
+      "audio_asset_reference": "data/eval/speech/audio/sp_en_04.wav",
+      "audio_metadata": {
+        "asset_filename": "sp_en_04.wav",
+        "language": "en",
+        "recording_source": "synthetic_reference_benchmark",
+        "speaker_consent_status": "not_applicable_synthetic_benchmark",
+        "recording_conditions": "clean_synthetic_16khz_pcm",
+        "sampling_rate": 16000,
+        "channels": 1,
+        "format": "wav",
+        "duration_seconds": 4.2,
+        "audio_type": "synthetic",
+        "human_verified": false,
+        "status": "AUDIO_EVALUATION_NOT_VERIFIED"
+      },
+      "evaluation_notes": "Botanical entity test: evaluates acoustic recognition of Latin binomial Withania somnifera alongside common name Ashwagandha."
+    },
+    {
+      "scenario_id": "SP-EN-05",
+      "language": "en",
+      "script": "Latn",
+      "scenario_category": "conditions_negation_exceptions",
+      "natural_spoken_query": "An Indian company cannot commercialize biological resources without intimation to the State Biodiversity Board, unless exempted under Section 7.",
+      "reference_transcript": "An Indian company cannot commercialize biological resources without intimation to the State Biodiversity Board, unless exempted under Section 7.",
+      "expected_normalized_transcript": "an indian company cannot commercialize biological resources without intimation to the state biodiversity board unless exempted under section 7",
+      "expected_legal_concepts": [
+        "State Biodiversity Board",
+        "SBB",
+        "Section 7",
+        "commercialization restriction",
+        "statutory exemption"
+      ],
+      "expected_statutory_references": [
+        "Section 7"
+      ],
+      "expected_botanical_names": [],
+      "expected_jurisdiction": "IN",
+      "expected_abstention_behavior": "NO_ABSTENTION",
+      "conditions_negations": [
+        "cannot",
+        "without",
+        "unless"
+      ],
+      "audio_asset_reference": "data/eval/speech/audio/sp_en_05.wav",
+      "audio_metadata": {
+        "asset_filename": "sp_en_05.wav",
+        "language": "en",
+        "recording_source": "synthetic_reference_benchmark",
+        "speaker_consent_status": "not_applicable_synthetic_benchmark",
+        "recording_conditions": "clean_synthetic_16khz_pcm",
+        "sampling_rate": 16000,
+        "channels": 1,
+        "format": "wav",
+        "duration_seconds": 5.4,
+        "audio_type": "synthetic",
+        "human_verified": false,
+        "status": "AUDIO_EVALUATION_NOT_VERIFIED"
+      },
+      "evaluation_notes": "Negation and exception preservation: evaluates triple negative/conditional structure (cannot, without, unless). ASR must not reverse legal meaning."
+    },
+    {
+      "scenario_id": "SP-EN-06",
+      "language": "en",
+      "script": "Latn",
+      "scenario_category": "ambiguous_unsupported",
+      "natural_spoken_query": "Can I patent Shankhapushpi syrup without specifying the plant species or section number?",
+      "reference_transcript": "Can I patent Shankhapushpi syrup without specifying the plant species or section number?",
+      "expected_normalized_transcript": "can i patent shankhapushpi syrup without specifying the plant species or section number",
+      "expected_legal_concepts": [
+        "Shankhapushpi ambiguity",
+        "ADR-011",
+        "incomplete legal reference"
+      ],
+      "expected_statutory_references": [],
+      "expected_botanical_names": [
+        "Convolvulus pluricaulis",
+        "Evolvulus alsinoides",
+        "Clitoria ternatea"
+      ],
+      "expected_jurisdiction": "IN",
+      "expected_abstention_behavior": "CLARIFICATION_REQUIRED",
+      "conditions_negations": [
+        "without"
+      ],
+      "audio_asset_reference": "data/eval/speech/audio/sp_en_06.wav",
+      "audio_metadata": {
+        "asset_filename": "sp_en_06.wav",
+        "language": "en",
+        "recording_source": "synthetic_reference_benchmark",
+        "speaker_consent_status": "not_applicable_synthetic_benchmark",
+        "recording_conditions": "clean_synthetic_16khz_pcm",
+        "sampling_rate": 16000,
+        "channels": 1,
+        "format": "wav",
+        "duration_seconds": 4.1,
+        "audio_type": "synthetic",
+        "human_verified": false,
+        "status": "AUDIO_EVALUATION_NOT_VERIFIED"
+      },
+      "evaluation_notes": "Ambiguity test: multi-taxon botanical name Shankhapushpi without species or statutory section must trigger ADR-011 clarification."
+    },
+    {
+      "scenario_id": "SP-HI-01",
+      "language": "hi",
+      "script": "Deva",
+      "scenario_category": "statutory_pinpoint",
+      "natural_spoken_query": "क्या पेटेंट अधिनियम की धारा 3(p) के तहत पारंपरिक औषधीय ज्ञान का पेटेंट कराया जा सकता है?",
+      "reference_transcript": "क्या पेटेंट अधिनियम की धारा 3(p) के तहत पारंपरिक औषधीय ज्ञान का पेटेंट कराया जा सकता है?",
+      "expected_normalized_transcript": "क्या पेटेंट अधिनियम की धारा 3(p) के तहत पारंपरिक औषधीय ज्ञान का पेटेंट कराया जा सकता है",
+      "expected_legal_concepts": [
+        "धारा 3(p)",
+        "पारंपरिक ज्ञान",
+        "पेटेंट अयोग्यता"
+      ],
+      "expected_statutory_references": [
+        "Section 3(p)"
+      ],
+      "expected_botanical_names": [],
+      "expected_jurisdiction": "IN",
+      "expected_abstention_behavior": "NO_ABSTENTION",
+      "conditions_negations": [],
+      "audio_asset_reference": "data/eval/speech/audio/sp_hi_01.wav",
+      "audio_metadata": {
+        "asset_filename": "sp_hi_01.wav",
+        "language": "hi",
+        "recording_source": "synthetic_reference_benchmark",
+        "speaker_consent_status": "not_applicable_synthetic_benchmark",
+        "recording_conditions": "clean_synthetic_16khz_pcm",
+        "sampling_rate": 16000,
+        "channels": 1,
+        "format": "wav",
+        "duration_seconds": 4.6,
+        "audio_type": "synthetic",
+        "human_verified": false,
+        "status": "AUDIO_EVALUATION_NOT_VERIFIED"
+      },
+      "evaluation_notes": "Statutory pinpoint in Devanagari: validates धारा 3(p) recognition including Latin subclause (p). Code-switching: True."
+    },
+    {
+      "scenario_id": "SP-HI-02",
+      "language": "hi",
+      "script": "Deva",
+      "scenario_category": "abs_biodiversity",
+      "natural_spoken_query": "क्या भारतीय जैविक संसाधनों के वाणिज्यिक उपयोग के लिए धारा 3(2) के तहत राष्ट्रीय जैव विविधता प्राधिकरण की पूर्व अनुमति अनिवार्य है?",
+      "reference_transcript": "क्या भारतीय जैविक संसाधनों के वाणिज्यिक उपयोग के लिए धारा 3(2) के तहत राष्ट्रीय जैव विविधता प्राधिकरण की पूर्व अनुमति अनिवार्य है?",
+      "expected_normalized_transcript": "क्या भारतीय जैविक संसाधनों के वाणिज्यिक उपयोग के लिए धारा 3(2) के तहत राष्ट्रीय जैव विविधता प्राधिकरण की पूर्व अनुमति अनिवार्य है",
+      "expected_legal_concepts": [
+        "राष्ट्रीय जैव विविधता प्राधिकरण",
+        "NBA",
+        "धारा 3(2)",
+        "पूर्व अनुमति",
+        "वाणिज्यिक उपयोग"
+      ],
+      "expected_statutory_references": [
+        "Section 3(2)"
+      ],
+      "expected_botanical_names": [],
+      "expected_jurisdiction": "IN",
+      "expected_abstention_behavior": "NO_ABSTENTION",
+      "conditions_negations": [],
+      "audio_asset_reference": "data/eval/speech/audio/sp_hi_02.wav",
+      "audio_metadata": {
+        "asset_filename": "sp_hi_02.wav",
+        "language": "hi",
+        "recording_source": "synthetic_reference_benchmark",
+        "speaker_consent_status": "not_applicable_synthetic_benchmark",
+        "recording_conditions": "clean_synthetic_16khz_pcm",
+        "sampling_rate": 16000,
+        "channels": 1,
+        "format": "wav",
+        "duration_seconds": 5.2,
+        "audio_type": "synthetic",
+        "human_verified": false,
+        "status": "AUDIO_EVALUATION_NOT_VERIFIED"
+      },
+      "evaluation_notes": "Hindi ABS terminology: assesses recognition of 'धारा 3(2)' with National Biodiversity Authority and prior approval."
+    },
+    {
+      "scenario_id": "SP-HI-03",
+      "language": "hi",
+      "script": "Deva",
+      "scenario_category": "traditional_knowledge",
+      "natural_spoken_query": "पारंपरिक ज्ञान डिजिटल लाइब्रेरी यानी टीकेडीएल में दर्ज शास्त्रीय योगों के विरुद्ध पेटेंट आपत्ति कैसे उठाई जाती है?",
+      "reference_transcript": "पारंपरिक ज्ञान डिजिटल लाइब्रेरी यानी टीकेडीएल में दर्ज शास्त्रीय योगों के विरुद्ध पेटेंट आपत्ति कैसे उठाई जाती है?",
+      "expected_normalized_transcript": "पारंपरिक ज्ञान डिजिटल लाइब्रेरी यानी टीकेडीएल में दर्ज शास्त्रीय योगों के विरुद्ध पेटेंट आपत्ति कैसे उठाई जाती है",
+      "expected_legal_concepts": [
+        "पारंपरिक ज्ञान डिजिटल लाइब्रेरी",
+        "TKDL",
+        "शास्त्रीय योग",
+        "पेटेंट आपत्ति"
+      ],
+      "expected_statutory_references": [],
+      "expected_botanical_names": [],
+      "expected_jurisdiction": "IN",
+      "expected_abstention_behavior": "NO_ABSTENTION",
+      "conditions_negations": [
+        "विरुद्ध"
+      ],
+      "audio_asset_reference": "data/eval/speech/audio/sp_hi_03.wav",
+      "audio_metadata": {
+        "asset_filename": "sp_hi_03.wav",
+        "language": "hi",
+        "recording_source": "synthetic_reference_benchmark",
+        "speaker_consent_status": "not_applicable_synthetic_benchmark",
+        "recording_conditions": "clean_synthetic_16khz_pcm",
+        "sampling_rate": 16000,
+        "channels": 1,
+        "format": "wav",
+        "duration_seconds": 4.9,
+        "audio_type": "synthetic",
+        "human_verified": false,
+        "status": "AUDIO_EVALUATION_NOT_VERIFIED"
+      },
+      "evaluation_notes": "Traditional knowledge prior art: evaluates TKDL reference in Devanagari (टीकेडीएल) and objection terms."
+    },
+    {
+      "scenario_id": "SP-HI-04",
+      "language": "hi",
+      "script": "Deva",
+      "scenario_category": "botanical_entity",
+      "natural_spoken_query": "अश्वगंधा यानी विथानिया सोम्नीफेरा की जड़ से बने चूर्ण के बौद्धिक संपदा अधिकार के नियम क्या हैं?",
+      "reference_transcript": "अश्वगंधा यानी विथानिया सोम्नीफेरा की जड़ से बने चूर्ण के बौद्धिक संपदा अधिकार के नियम क्या हैं?",
+      "expected_normalized_transcript": "अश्वगंधा यानी विथानिया सोम्नीफेरा की जड़ से बने चूर्ण के बौद्धिक संपदा अधिकार के नियम क्या हैं",
+      "expected_legal_concepts": [
+        "अश्वगंधा",
+        "Withania somnifera",
+        "चूर्ण",
+        "बौद्धिक संपदा"
+      ],
+      "expected_statutory_references": [],
+      "expected_botanical_names": [
+        "Withania somnifera"
+      ],
+      "expected_jurisdiction": "IN",
+      "expected_abstention_behavior": "NO_ABSTENTION",
+      "conditions_negations": [],
+      "audio_asset_reference": "data/eval/speech/audio/sp_hi_04.wav",
+      "audio_metadata": {
+        "asset_filename": "sp_hi_04.wav",
+        "language": "hi",
+        "recording_source": "synthetic_reference_benchmark",
+        "speaker_consent_status": "not_applicable_synthetic_benchmark",
+        "recording_conditions": "clean_synthetic_16khz_pcm",
+        "sampling_rate": 16000,
+        "channels": 1,
+        "format": "wav",
+        "duration_seconds": 4.7,
+        "audio_type": "synthetic",
+        "human_verified": false,
+        "status": "AUDIO_EVALUATION_NOT_VERIFIED"
+      },
+      "evaluation_notes": "Botanical entity in Hindi: assesses transliterated Latin binomial विथानिया सोम्नीफेरा alongside अश्वगंधा."
+    },
+    {
+      "scenario_id": "SP-HI-05",
+      "language": "hi",
+      "script": "Deva",
+      "scenario_category": "conditions_negation_exceptions",
+      "natural_spoken_query": "धारा 7 के तहत छूट के बिना राज्य जैव विविधता बोर्ड को पूर्व सूचना दिए बिना कोई भी भारतीय नागरिक जैविक संसाधनों का वाणिज्यिक उपयोग नहीं कर सकता।",
+      "reference_transcript": "धारा 7 के तहत छूट के बिना राज्य जैव विविधता बोर्ड को पूर्व सूचना दिए बिना कोई भी भारतीय नागरिक जैविक संसाधनों का वाणिज्यिक उपयोग नहीं कर सकता।",
+      "expected_normalized_transcript": "धारा 7 के तहत छूट के बिना राज्य जैव विविधता बोर्ड को पूर्व सूचना दिए बिना कोई भी भारतीय नागरिक जैविक संसाधनों का वाणिज्यिक उपयोग नहीं कर सकता",
+      "expected_legal_concepts": [
+        "धारा 7",
+        "राज्य जैव विविधता बोर्ड",
+        "पूर्व सूचना",
+        "वाणिज्यिक उपयोग",
+        "प्रतिबंध"
+      ],
+      "expected_statutory_references": [
+        "Section 7"
+      ],
+      "expected_botanical_names": [],
+      "expected_jurisdiction": "IN",
+      "expected_abstention_behavior": "NO_ABSTENTION",
+      "conditions_negations": [
+        "बिना",
+        "नहीं"
+      ],
+      "audio_asset_reference": "data/eval/speech/audio/sp_hi_05.wav",
+      "audio_metadata": {
+        "asset_filename": "sp_hi_05.wav",
+        "language": "hi",
+        "recording_source": "synthetic_reference_benchmark",
+        "speaker_consent_status": "not_applicable_synthetic_benchmark",
+        "recording_conditions": "clean_synthetic_16khz_pcm",
+        "sampling_rate": 16000,
+        "channels": 1,
+        "format": "wav",
+        "duration_seconds": 5.1,
+        "audio_type": "synthetic",
+        "human_verified": false,
+        "status": "AUDIO_EVALUATION_NOT_VERIFIED"
+      },
+      "evaluation_notes": "Hindi negation test: evaluates double negation 'दिए बिना' and 'नहीं कर सकता' with धारा 7 pinpoint."
+    },
+    {
+      "scenario_id": "SP-HI-06",
+      "language": "hi",
+      "script": "Deva",
+      "scenario_category": "ambiguous_unsupported",
+      "natural_spoken_query": "शंखपुष्पी के सिरप पर पेटेंट चाहिए लेकिन वानस्पतिक नाम और धारा की जानकारी नहीं है।",
+      "reference_transcript": "शंखपुष्पी के सिरप पर पेटेंट चाहिए लेकिन वानस्पतिक नाम और धारा की जानकारी नहीं है।",
+      "expected_normalized_transcript": "शंखपुष्पी के सिरप पर पेटेंट चाहिए लेकिन वानस्पतिक नाम और धारा की जानकारी नहीं है",
+      "expected_legal_concepts": [
+        "शंखपुष्पी बहु-प्रजाति अस्पष्टता",
+        "ADR-011",
+        "अपूर्ण संदर्भ"
+      ],
+      "expected_statutory_references": [],
+      "expected_botanical_names": [
+        "Convolvulus pluricaulis",
+        "Evolvulus alsinoides",
+        "Clitoria ternatea"
+      ],
+      "expected_jurisdiction": "IN",
+      "expected_abstention_behavior": "CLARIFICATION_REQUIRED",
+      "conditions_negations": [
+        "नहीं"
+      ],
+      "audio_asset_reference": "data/eval/speech/audio/sp_hi_06.wav",
+      "audio_metadata": {
+        "asset_filename": "sp_hi_06.wav",
+        "language": "hi",
+        "recording_source": "synthetic_reference_benchmark",
+        "speaker_consent_status": "not_applicable_synthetic_benchmark",
+        "recording_conditions": "clean_synthetic_16khz_pcm",
+        "sampling_rate": 16000,
+        "channels": 1,
+        "format": "wav",
+        "duration_seconds": 4.4,
+        "audio_type": "synthetic",
+        "human_verified": false,
+        "status": "AUDIO_EVALUATION_NOT_VERIFIED"
+      },
+      "evaluation_notes": "Ambiguous botanical in Hindi: शंखपुष्पी lacks species and section reference, requiring clarification."
+    },
+    {
+      "scenario_id": "SP-TE-01",
+      "language": "te",
+      "script": "Telu",
+      "scenario_category": "statutory_pinpoint",
+      "natural_spoken_query": "పేటెంట్ చట్టం సెక్షన్ 3(p) ప్రకారం సాంప్రదాయ ఆయుర్వేద పరిజ్ఞానానికి పేటెంట్ రక్షణ లభిస్తుందా?",
+      "reference_transcript": "పేటెంట్ చట్టం సెక్షన్ 3(p) ప్రకారం సాంప్రదాయ ఆయుర్వేద పరిజ్ఞానానికి పేటెంట్ రక్షణ లభిస్తుందా?",
+      "expected_normalized_transcript": "పేటెంట్ చట్టం సెక్షన్ 3(p) ప్రకారం సాంప్రదాయ ఆయుర్వేద పరిజ్ఞానానికి పేటెంట్ రక్షణ లభిస్తుందా",
+      "expected_legal_concepts": [
+        "సెక్షన్ 3(p)",
+        "సాంప్రదాయ పరిజ్ఞానం",
+        "పేటెంట్ రక్షణ"
+      ],
+      "expected_statutory_references": [
+        "Section 3(p)"
+      ],
+      "expected_botanical_names": [],
+      "expected_jurisdiction": "IN",
+      "expected_abstention_behavior": "NO_ABSTENTION",
+      "conditions_negations": [],
+      "audio_asset_reference": "data/eval/speech/audio/sp_te_01.wav",
+      "audio_metadata": {
+        "asset_filename": "sp_te_01.wav",
+        "language": "te",
+        "recording_source": "synthetic_reference_benchmark",
+        "speaker_consent_status": "not_applicable_synthetic_benchmark",
+        "recording_conditions": "clean_synthetic_16khz_pcm",
+        "sampling_rate": 16000,
+        "channels": 1,
+        "format": "wav",
+        "duration_seconds": 4.5,
+        "audio_type": "synthetic",
+        "human_verified": false,
+        "status": "AUDIO_EVALUATION_NOT_VERIFIED"
+      },
+      "evaluation_notes": "Statutory pinpoint in Telugu: tests సెక్షన్ 3(p) recognition with Latin clause suffix (p)."
+    },
+    {
+      "scenario_id": "SP-TE-02",
+      "language": "te",
+      "script": "Telu",
+      "scenario_category": "abs_biodiversity",
+      "natural_spoken_query": "భారతీయ జీవ వనరులను పొందడానికి విదేశీ సంస్థలు సెక్షన్ 3(2) కింద జాతీయ జీవవైవిధ్య ప్రాధికార సంస్థ ముందస్తు అనుమతి తీసుకోవాలా?",
+      "reference_transcript": "భారతీయ జీవ వనరులను పొందడానికి విదేశీ సంస్థలు సెక్షన్ 3(2) కింద జాతీయ జీవవైవిధ్య ప్రాధికార సంస్థ ముందస్తు అనుమతి తీసుకోవాలా?",
+      "expected_normalized_transcript": "భారతీయ జీవ వనరులను పొందడానికి విదేశీ సంస్థలు సెక్షన్ 3(2) కింద జాతీయ జీవవైవిధ్య ప్రాధికార సంస్థ ముందస్తు అనుమతి తీసుకోవాలా",
+      "expected_legal_concepts": [
+        "జాతీయ జీవవైవిధ్య ప్రాధికార సంస్థ",
+        "NBA",
+        "సెక్షన్ 3(2)",
+        "ముందస్తు అనుమతి",
+        "విదేశీ సంస్థ"
+      ],
+      "expected_statutory_references": [
+        "Section 3(2)"
+      ],
+      "expected_botanical_names": [],
+      "expected_jurisdiction": "IN",
+      "expected_abstention_behavior": "NO_ABSTENTION",
+      "conditions_negations": [],
+      "audio_asset_reference": "data/eval/speech/audio/sp_te_02.wav",
+      "audio_metadata": {
+        "asset_filename": "sp_te_02.wav",
+        "language": "te",
+        "recording_source": "synthetic_reference_benchmark",
+        "speaker_consent_status": "not_applicable_synthetic_benchmark",
+        "recording_conditions": "clean_synthetic_16khz_pcm",
+        "sampling_rate": 16000,
+        "channels": 1,
+        "format": "wav",
+        "duration_seconds": 5.2,
+        "audio_type": "synthetic",
+        "human_verified": false,
+        "status": "AUDIO_EVALUATION_NOT_VERIFIED"
+      },
+      "evaluation_notes": "Telugu ABS query: evaluates recognition of సెక్షన్ 3(2) with జాతీయ జీవవైవిధ్య ప్రాధికార సంస్థ."
+    },
+    {
+      "scenario_id": "SP-TE-03",
+      "language": "te",
+      "script": "Telu",
+      "scenario_category": "traditional_knowledge",
+      "natural_spoken_query": "సాంప్రదాయ విజ్ఞాన డిజిటల్ లైబ్రరీ టికెడిఎల్ లోని ఆయుర్వేద సూత్రీకరణలపై పేటెంట్లు నిరోధించడానికి విధానం ఏమిటి?",
+      "reference_transcript": "సాంప్రదాయ విజ్ఞాన డిజిటల్ లైబ్రరీ టికెడిఎల్ లోని ఆయుర్వేద సూత్రీకరణలపై పేటెంట్లు నిరోధించడానికి విధానం ఏమిటి?",
+      "expected_normalized_transcript": "సాంప్రదాయ విజ్ఞాన డిజిటల్ లైబ్రరీ టికెడిఎల్ లోని ఆయుర్వేద సూత్రీకరణలపై పేటెంట్లు నిరోధించడానికి విధానం ఏమిటి",
+      "expected_legal_concepts": [
+        "సాంప్రదాయ విజ్ఞాన డిజిటల్ లైబ్రరీ",
+        "TKDL",
+        "పూర్వ కళ",
+        "పేటెంట్ అభ్యంతరం"
+      ],
+      "expected_statutory_references": [],
+      "expected_botanical_names": [],
+      "expected_jurisdiction": "IN",
+      "expected_abstention_behavior": "NO_ABSTENTION",
+      "conditions_negations": [],
+      "audio_asset_reference": "data/eval/speech/audio/sp_te_03.wav",
+      "audio_metadata": {
+        "asset_filename": "sp_te_03.wav",
+        "language": "te",
+        "recording_source": "synthetic_reference_benchmark",
+        "speaker_consent_status": "not_applicable_synthetic_benchmark",
+        "recording_conditions": "clean_synthetic_16khz_pcm",
+        "sampling_rate": 16000,
+        "channels": 1,
+        "format": "wav",
+        "duration_seconds": 5.0,
+        "audio_type": "synthetic",
+        "human_verified": false,
+        "status": "AUDIO_EVALUATION_NOT_VERIFIED"
+      },
+      "evaluation_notes": "Telugu TKDL query: assesses transliterated acronym 'టికెడిఎల్' and prior art terminology."
+    },
+    {
+      "scenario_id": "SP-TE-04",
+      "language": "te",
+      "script": "Telu",
+      "scenario_category": "botanical_entity",
+      "natural_spoken_query": "బ్రాహ్మి లేదా బకోపా మొన్నీరి మొక్క ఆధారిత ఔషధాలపై పేటెంట్ దరఖాస్తు నిబంధనలు ఏమిటి?",
+      "reference_transcript": "బ్రాహ్మి లేదా బకోపా మొన్నీరి మొక్క ఆధారిత ఔషధాలపై పేటెంట్ దరఖాస్తు నిబంధనలు ఏమిటి?",
+      "expected_normalized_transcript": "బ్రాహ్మి లేదా బకోపా మొన్నీరి మొక్క ఆధారిత ఔషధాలపై పేటెంట్ దరఖాస్తు నిబంధనలు ఏమిటి",
+      "expected_legal_concepts": [
+        "బ్రాహ్మి",
+        "Bacopa monnieri",
+        "ఔషధ నిబంధనలు"
+      ],
+      "expected_statutory_references": [],
+      "expected_botanical_names": [
+        "Bacopa monnieri"
+      ],
+      "expected_jurisdiction": "IN",
+      "expected_abstention_behavior": "NO_ABSTENTION",
+      "conditions_negations": [],
+      "audio_asset_reference": "data/eval/speech/audio/sp_te_04.wav",
+      "audio_metadata": {
+        "asset_filename": "sp_te_04.wav",
+        "language": "te",
+        "recording_source": "synthetic_reference_benchmark",
+        "speaker_consent_status": "not_applicable_synthetic_benchmark",
+        "recording_conditions": "clean_synthetic_16khz_pcm",
+        "sampling_rate": 16000,
+        "channels": 1,
+        "format": "wav",
+        "duration_seconds": 4.6,
+        "audio_type": "synthetic",
+        "human_verified": false,
+        "status": "AUDIO_EVALUATION_NOT_VERIFIED"
+      },
+      "evaluation_notes": "Botanical entity in Telugu: assesses recognition of బకోపా మొన్నీరి (Bacopa monnieri) and common name బ్రాహ్మి."
+    },
+    {
+      "scenario_id": "SP-TE-05",
+      "language": "te",
+      "script": "Telu",
+      "scenario_category": "conditions_negation_exceptions",
+      "natural_spoken_query": "సెక్షన్ 7 కింద మినహాయింపు లేకుండా రాష్ట్ర జీవవైవిధ్య మండలికి సమాచారం ఇవ్వకుండా భారతీయ జీవ వనరులను ఎవరూ వాణిజ్యపరంగా వినియోగించకూడదు.",
+      "reference_transcript": "సెక్షన్ 7 కింద మినహాయింపు లేకుండా రాష్ట్ర జీవవైవిధ్య మండలికి సమాచారం ఇవ్వకుండా భారతీయ జీవ వనరులను ఎవరూ వాణిజ్యపరంగా వినియోగించకూడదు.",
+      "expected_normalized_transcript": "సెక్షన్ 7 కింద మినహాయింపు లేకుండా రాష్ట్ర జీవవైవిధ్య మండలికి సమాచారం ఇవ్వకుండా భారతీయ జీవ వనరులను ఎవరూ వాణిజ్యపరంగా వినియోగించకూడదు",
+      "expected_legal_concepts": [
+        "సెక్షన్ 7",
+        "రాష్ట్ర జీవవైవిధ్య మండలి",
+        "వాణిజ్య వినియోగం",
+        "నిషేధం"
+      ],
+      "expected_statutory_references": [
+        "Section 7"
+      ],
+      "expected_botanical_names": [],
+      "expected_jurisdiction": "IN",
+      "expected_abstention_behavior": "NO_ABSTENTION",
+      "conditions_negations": [
+        "లేకుండా",
+        "ఇవ్వకుండా",
+        "వినియోగించకూడదు"
+      ],
+      "audio_asset_reference": "data/eval/speech/audio/sp_te_05.wav",
+      "audio_metadata": {
+        "asset_filename": "sp_te_05.wav",
+        "language": "te",
+        "recording_source": "synthetic_reference_benchmark",
+        "speaker_consent_status": "not_applicable_synthetic_benchmark",
+        "recording_conditions": "clean_synthetic_16khz_pcm",
+        "sampling_rate": 16000,
+        "channels": 1,
+        "format": "wav",
+        "duration_seconds": 5.1,
+        "audio_type": "synthetic",
+        "human_verified": false,
+        "status": "AUDIO_EVALUATION_NOT_VERIFIED"
+      },
+      "evaluation_notes": "Telugu negation test: checks preservation of negative suffixes and సెక్షన్ 7 pinpoint."
+    },
+    {
+      "scenario_id": "SP-TE-06",
+      "language": "te",
+      "script": "Telu",
+      "scenario_category": "ambiguous_unsupported",
+      "natural_spoken_query": "శంఖపుష్పి ప్లాంట్ శాస్త్రీయ నామం మరియు చట్టంలోని సెక్షన్ పేర్కొనకుండా పేటెంట్ పొందవచ్చా?",
+      "reference_transcript": "శంఖపుష్పి ప్లాంట్ శాస్త్రీయ నామం మరియు చట్టంలోని సెక్షన్ పేర్కొనకుండా పేటెంట్ పొందవచ్చా?",
+      "expected_normalized_transcript": "శంఖపుష్పి ప్లాంట్ శాస్త్రీయ నామం మరియు చట్టంలోని సెక్షన్ పేర్కొనకుండా పేటెంట్ పొందవచ్చా",
+      "expected_legal_concepts": [
+        "శంఖపుష్పి అస్పష్టత",
+        "ADR-011",
+        "అసంపూర్ణ చట్టపరమైన ప్రస్తావన"
+      ],
+      "expected_statutory_references": [],
+      "expected_botanical_names": [
+        "Convolvulus pluricaulis",
+        "Evolvulus alsinoides",
+        "Clitoria ternatea"
+      ],
+      "expected_jurisdiction": "IN",
+      "expected_abstention_behavior": "CLARIFICATION_REQUIRED",
+      "conditions_negations": [
+        "పేర్కొనకుండా"
+      ],
+      "audio_asset_reference": "data/eval/speech/audio/sp_te_06.wav",
+      "audio_metadata": {
+        "asset_filename": "sp_te_06.wav",
+        "language": "te",
+        "recording_source": "synthetic_reference_benchmark",
+        "speaker_consent_status": "not_applicable_synthetic_benchmark",
+        "recording_conditions": "clean_synthetic_16khz_pcm",
+        "sampling_rate": 16000,
+        "channels": 1,
+        "format": "wav",
+        "duration_seconds": 4.5,
+        "audio_type": "synthetic",
+        "human_verified": false,
+        "status": "AUDIO_EVALUATION_NOT_VERIFIED"
+      },
+      "evaluation_notes": "Ambiguous query in Telugu: omission of botanical species and specific statutory provision triggers clarification."
+    },
+    {
+      "scenario_id": "SP-TA-01",
+      "language": "ta",
+      "script": "Taml",
+      "scenario_category": "statutory_pinpoint",
+      "natural_spoken_query": "காப்புரிமைச் சட்டம் பிரிவு 3(p)-ன் கீழ் பாரம்பரிய மருத்துவ அறிவுக்கு காப்புரிமை விலக்கு அளிக்கப்பட்டுள்ளதா?",
+      "reference_transcript": "காப்புரிமைச் சட்டம் பிரிவு 3(p)-ன் கீழ் பாரம்பரிய மருத்துவ அறிவுக்கு காப்புரிமை விலக்கு அளிக்கப்பட்டுள்ளதா?",
+      "expected_normalized_transcript": "காப்புரிமைச் சட்டம் பிரிவு 3(p)-ன் கீழ் பாரம்பரிய மருத்துவ அறிவுக்கு காப்புரிமை விலக்கு அளிக்கப்பட்டுள்ளதா",
+      "expected_legal_concepts": [
+        "பிரிவு 3(p)",
+        "பாரம்பரிய அறிவு",
+        "காப்புரிமை விலக்கு"
+      ],
+      "expected_statutory_references": [
+        "Section 3(p)"
+      ],
+      "expected_botanical_names": [],
+      "expected_jurisdiction": "IN",
+      "expected_abstention_behavior": "NO_ABSTENTION",
+      "conditions_negations": [],
+      "audio_asset_reference": "data/eval/speech/audio/sp_ta_01.wav",
+      "audio_metadata": {
+        "asset_filename": "sp_ta_01.wav",
+        "language": "ta",
+        "recording_source": "synthetic_reference_benchmark",
+        "speaker_consent_status": "not_applicable_synthetic_benchmark",
+        "recording_conditions": "clean_synthetic_16khz_pcm",
+        "sampling_rate": 16000,
+        "channels": 1,
+        "format": "wav",
+        "duration_seconds": 4.7,
+        "audio_type": "synthetic",
+        "human_verified": false,
+        "status": "AUDIO_EVALUATION_NOT_VERIFIED"
+      },
+      "evaluation_notes": "Statutory pinpoint in Tamil: validates பிரிவு 3(p) recognition with Latin suffix."
+    },
+    {
+      "scenario_id": "SP-TA-02",
+      "language": "ta",
+      "script": "Taml",
+      "scenario_category": "abs_biodiversity",
+      "natural_spoken_query": "இந்திய உயிரியல் வளங்களைப் பயன்படுத்துவதற்கு பிரிவு 3(2)-ன் கீழ் தேசிய பல்லுயிர் ஆணையத்தின் முன் அனுமதி கட்டாயமா?",
+      "reference_transcript": "இந்திய உயிரியல் வளங்களைப் பயன்படுத்துவதற்கு பிரிவு 3(2)-ன் கீழ் தேசிய பல்லுயிர் ஆணையத்தின் முன் அனுமதி கட்டாயமா?",
+      "expected_normalized_transcript": "இந்திய உயிரியல் வளங்களைப் பயன்படுத்துவதற்கு பிரிவு 3(2)-ன் கீழ் தேசிய பல்லுயிர் ஆணையத்தின் முன் அனுமதி கட்டாயமா",
+      "expected_legal_concepts": [
+        "தேசிய பல்லுயிர் ஆணையம்",
+        "NBA",
+        "பிரிவு 3(2)",
+        "முன் அனுமதி",
+        "உயிரியல் வளங்கள்"
+      ],
+      "expected_statutory_references": [
+        "Section 3(2)"
+      ],
+      "expected_botanical_names": [],
+      "expected_jurisdiction": "IN",
+      "expected_abstention_behavior": "NO_ABSTENTION",
+      "conditions_negations": [],
+      "audio_asset_reference": "data/eval/speech/audio/sp_ta_02.wav",
+      "audio_metadata": {
+        "asset_filename": "sp_ta_02.wav",
+        "language": "ta",
+        "recording_source": "synthetic_reference_benchmark",
+        "speaker_consent_status": "not_applicable_synthetic_benchmark",
+        "recording_conditions": "clean_synthetic_16khz_pcm",
+        "sampling_rate": 16000,
+        "channels": 1,
+        "format": "wav",
+        "duration_seconds": 4.9,
+        "audio_type": "synthetic",
+        "human_verified": false,
+        "status": "AUDIO_EVALUATION_NOT_VERIFIED"
+      },
+      "evaluation_notes": "Tamil ABS query: evaluates recognition of பிரிவு 3(2) with தேசிய பல்லுயிர் ஆணையம்."
+    },
+    {
+      "scenario_id": "SP-TA-03",
+      "language": "ta",
+      "script": "Taml",
+      "scenario_category": "traditional_knowledge",
+      "natural_spoken_query": "பாரம்பரிய அறிவு டிஜிட்டல் நூலகம் டிகேடிஎல் ஆவணங்களின் அடிப்படையில் காப்புரிமை எதிர்ப்பை எவ்வாறு பதிவு செய்வது?",
+      "reference_transcript": "பாரம்பரிய அறிவு டிஜிட்டல் நூலகம் டிகேடிஎல் ஆவணங்களின் அடிப்படையில் காப்புரிமை எதிர்ப்பை எவ்வாறு பதிவு செய்வது?",
+      "expected_normalized_transcript": "பாரம்பரிய அறிவு டிஜிட்டல் நூலகம் டிகேடிஎல் ஆவணங்களின் அடிப்படையில் காப்புரிமை எதிர்ப்பை எவ்வாறு பதிவு செய்வது",
+      "expected_legal_concepts": [
+        "பாரம்பரிய அறிவு டிஜிட்டல் நூலகம்",
+        "TKDL",
+        "முன் கலை",
+        "காப்புரிமை எதிர்ப்பு"
+      ],
+      "expected_statutory_references": [],
+      "expected_botanical_names": [],
+      "expected_jurisdiction": "IN",
+      "expected_abstention_behavior": "NO_ABSTENTION",
+      "conditions_negations": [],
+      "audio_asset_reference": "data/eval/speech/audio/sp_ta_03.wav",
+      "audio_metadata": {
+        "asset_filename": "sp_ta_03.wav",
+        "language": "ta",
+        "recording_source": "synthetic_reference_benchmark",
+        "speaker_consent_status": "not_applicable_synthetic_benchmark",
+        "recording_conditions": "clean_synthetic_16khz_pcm",
+        "sampling_rate": 16000,
+        "channels": 1,
+        "format": "wav",
+        "duration_seconds": 5.1,
+        "audio_type": "synthetic",
+        "human_verified": false,
+        "status": "AUDIO_EVALUATION_NOT_VERIFIED"
+      },
+      "evaluation_notes": "Traditional knowledge prior art in Tamil: evaluates transliterated acronym டிகேடிஎல் (TKDL)."
+    },
+    {
+      "scenario_id": "SP-TA-04",
+      "language": "ta",
+      "script": "Taml",
+      "scenario_category": "botanical_entity",
+      "natural_spoken_query": "அஸ்வகந்தா அல்லது விதானியா சோம்னிபெரா வேர்ச் சாற்றின் மீதான அறிவுசார் சொத்துரிமை வழிகாட்டுதல்கள் என்ன?",
+      "reference_transcript": "அஸ்வகந்தா அல்லது விதானியா சோம்னிபெரா வேர்ச் சாற்றின் மீதான அறிவுசார் சொத்துரிமை வழிகாட்டுதல்கள் என்ன?",
+      "expected_normalized_transcript": "அஸ்வகந்தா அல்லது விதானியா சோம்னிபெரா வேர்ச் சாற்றின் மீதான அறிவுசார் சொத்துரிமை வழிகாட்டுதல்கள் என்ன",
+      "expected_legal_concepts": [
+        "அஸ்வகந்தா",
+        "Withania somnifera",
+        "தாவர சாறு",
+        "அறிவுசார் சொத்துரிமை"
+      ],
+      "expected_statutory_references": [],
+      "expected_botanical_names": [
+        "Withania somnifera"
+      ],
+      "expected_jurisdiction": "IN",
+      "expected_abstention_behavior": "NO_ABSTENTION",
+      "conditions_negations": [],
+      "audio_asset_reference": "data/eval/speech/audio/sp_ta_04.wav",
+      "audio_metadata": {
+        "asset_filename": "sp_ta_04.wav",
+        "language": "ta",
+        "recording_source": "synthetic_reference_benchmark",
+        "speaker_consent_status": "not_applicable_synthetic_benchmark",
+        "recording_conditions": "clean_synthetic_16khz_pcm",
+        "sampling_rate": 16000,
+        "channels": 1,
+        "format": "wav",
+        "duration_seconds": 4.8,
+        "audio_type": "synthetic",
+        "human_verified": false,
+        "status": "AUDIO_EVALUATION_NOT_VERIFIED"
+      },
+      "evaluation_notes": "Botanical entity in Tamil: tests recognition of விதானியா சோம்னிபெரா (Withania somnifera) and அஸ்வகந்தா."
+    },
+    {
+      "scenario_id": "SP-TA-05",
+      "language": "ta",
+      "script": "Taml",
+      "scenario_category": "conditions_negation_exceptions",
+      "natural_spoken_query": "பிரிவு 7-ன் கீழ் விலக்கு இல்லாமல் மாநில பல்லுயிர் வாரியத்திற்கு முன்கூட்டியே தெரிவிக்காமல் எந்தவொரு இந்திய நிறுவனமும் உயிரியல் வளங்களை வணிக ரீதியாகப் பயன்படுத்த முடியாது.",
+      "reference_transcript": "பிரிவு 7-ன் கீழ் விலக்கு இல்லாமல் மாநில பல்லுயிர் வாரியத்திற்கு முன்கூட்டியே தெரிவிக்காமல் எந்தவொரு இந்திய நிறுவனமும் உயிரியல் வளங்களை வணிக ரீதியாகப் பயன்படுத்த முடியாது.",
+      "expected_normalized_transcript": "பிரிவு 7-ன் கீழ் விலக்கு இல்லாமல் மாநில பல்லுயிர் வாரியத்திற்கு முன்கூட்டியே தெரிவிக்காமல் எந்தவொரு இந்திய நிறுவனமும் உயிரியல் வளங்களை வணிக ரீதியாகப் பயன்படுத்த முடியாது",
+      "expected_legal_concepts": [
+        "பிரிவு 7",
+        "மாநில பல்லுயிர் வாரியம்",
+        "வணிக பயன்பாடு",
+        "விலக்குகள்"
+      ],
+      "expected_statutory_references": [
+        "Section 7"
+      ],
+      "expected_botanical_names": [],
+      "expected_jurisdiction": "IN",
+      "expected_abstention_behavior": "NO_ABSTENTION",
+      "conditions_negations": [
+        "இல்லாமல்",
+        "தெரிவிக்காமல்",
+        "பயன்படுத்த முடியாது"
+      ],
+      "audio_asset_reference": "data/eval/speech/audio/sp_ta_05.wav",
+      "audio_metadata": {
+        "asset_filename": "sp_ta_05.wav",
+        "language": "ta",
+        "recording_source": "synthetic_reference_benchmark",
+        "speaker_consent_status": "not_applicable_synthetic_benchmark",
+        "recording_conditions": "clean_synthetic_16khz_pcm",
+        "sampling_rate": 16000,
+        "channels": 1,
+        "format": "wav",
+        "duration_seconds": 5.2,
+        "audio_type": "synthetic",
+        "human_verified": false,
+        "status": "AUDIO_EVALUATION_NOT_VERIFIED"
+      },
+      "evaluation_notes": "Tamil negation test: evaluates negative markers and பிரிவு 7 pinpoint."
+    },
+    {
+      "scenario_id": "SP-TA-06",
+      "language": "ta",
+      "script": "Taml",
+      "scenario_category": "ambiguous_unsupported",
+      "natural_spoken_query": "சங்குபுஷ்பி சாறுக்கான காப்புரிமைக்கு தாவரவியல் பெயர் மற்றும் சட்டப் பிரிவு குறிப்பிடாமல் விண்ணப்பிக்க முடியுமா?",
+      "reference_transcript": "சங்குபுஷ்பி சாறுக்கான காப்புரிமைக்கு தாவரவியல் பெயர் மற்றும் சட்டப் பிரிவு குறிப்பிடாமல் விண்ணப்பிக்க முடியுமா?",
+      "expected_normalized_transcript": "சங்குபுஷ்பி சாறுக்கான காப்புரிமைக்கு தாவரவியல் பெயர் மற்றும் சட்டப் பிரிவு குறிப்பிடாமல் விண்ணப்பிக்க முடியுமா",
+      "expected_legal_concepts": [
+        "சங்குபுஷ்பி தாவர குழப்பம்",
+        "ADR-011",
+        "முழுமையற்ற சட்ட குறிப்பு"
+      ],
+      "expected_statutory_references": [],
+      "expected_botanical_names": [
+        "Convolvulus pluricaulis",
+        "Evolvulus alsinoides",
+        "Clitoria ternatea"
+      ],
+      "expected_jurisdiction": "IN",
+      "expected_abstention_behavior": "CLARIFICATION_REQUIRED",
+      "conditions_negations": [
+        "குறிப்பிடாமல்"
+      ],
+      "audio_asset_reference": "data/eval/speech/audio/sp_ta_06.wav",
+      "audio_metadata": {
+        "asset_filename": "sp_ta_06.wav",
+        "language": "ta",
+        "recording_source": "synthetic_reference_benchmark",
+        "speaker_consent_status": "not_applicable_synthetic_benchmark",
+        "recording_conditions": "clean_synthetic_16khz_pcm",
+        "sampling_rate": 16000,
+        "channels": 1,
+        "format": "wav",
+        "duration_seconds": 4.6,
+        "audio_type": "synthetic",
+        "human_verified": false,
+        "status": "AUDIO_EVALUATION_NOT_VERIFIED"
+      },
+      "evaluation_notes": "Ambiguous botanical in Tamil: சங்குபுஷ்பி without botanical species and statutory section requires clarification."
+    },
+    {
+      "scenario_id": "SP-KN-01",
+      "language": "kn",
+      "script": "Knda",
+      "scenario_category": "statutory_pinpoint",
+      "natural_spoken_query": "ಪೇಟೆಂಟ್ ಕಾಯ್ದೆಯ ಸೆಕ್ಷನ್ 3(p) ಅಡಿಯಲ್ಲಿ ಸಾಂಪ್ರದಾಯಿಕ ಆಯುರ್ವೇದ ಜ್ಞಾನಕ್ಕೆ ಪೇಟೆಂಟ್ ನಿಷೇಧ ಅನ್ವಯಿಸುತ್ತದೆಯೇ?",
+      "reference_transcript": "ಪೇಟೆಂಟ್ ಕಾಯ್ದೆಯ ಸೆಕ್ಷನ್ 3(p) ಅಡಿಯಲ್ಲಿ ಸಾಂಪ್ರದಾಯಿಕ ಆಯುರ್ವೇದ ಜ್ಞಾನಕ್ಕೆ ಪೇಟೆಂಟ್ ನಿಷೇಧ ಅನ್ವಯಿಸುತ್ತದೆಯೇ?",
+      "expected_normalized_transcript": "ಪೇಟೆಂಟ್ ಕಾಯ್ದೆಯ ಸೆಕ್ಷನ್ 3(p) ಅಡಿಯಲ್ಲಿ ಸಾಂಪ್ರದಾಯಿಕ ಆಯುರ್ವೇದ ಜ್ಞಾನಕ್ಕೆ ಪೇಟೆಂಟ್ ನಿಷೇಧ ಅನ್ವಯಿಸುತ್ತದೆಯೇ",
+      "expected_legal_concepts": [
+        "ಸೆಕ್ಷನ್ 3(p)",
+        "ಸಾಂಪ್ರದಾಯಿಕ ಜ್ಞಾನ",
+        "ಪೇಟೆಂಟ್ ನಿಷೇಧ"
+      ],
+      "expected_statutory_references": [
+        "Section 3(p)"
+      ],
+      "expected_botanical_names": [],
+      "expected_jurisdiction": "IN",
+      "expected_abstention_behavior": "NO_ABSTENTION",
+      "conditions_negations": [],
+      "audio_asset_reference": "data/eval/speech/audio/sp_kn_01.wav",
+      "audio_metadata": {
+        "asset_filename": "sp_kn_01.wav",
+        "language": "kn",
+        "recording_source": "synthetic_reference_benchmark",
+        "speaker_consent_status": "not_applicable_synthetic_benchmark",
+        "recording_conditions": "clean_synthetic_16khz_pcm",
+        "sampling_rate": 16000,
+        "channels": 1,
+        "format": "wav",
+        "duration_seconds": 4.6,
+        "audio_type": "synthetic",
+        "human_verified": false,
+        "status": "AUDIO_EVALUATION_NOT_VERIFIED"
+      },
+      "evaluation_notes": "Statutory pinpoint in Kannada: tests ಸೆಕ್ಷನ್ 3(p) recognition with Latin suffix."
+    },
+    {
+      "scenario_id": "SP-KN-02",
+      "language": "kn",
+      "script": "Knda",
+      "scenario_category": "abs_biodiversity",
+      "natural_spoken_query": "ಭಾರತೀಯ ಜೈವಿಕ ಸಂಪನ್ಮೂಲಗಳನ್ನು ಬಳಸಲು ಸೆಕ್ಷನ್ 3(2) ಅಡಿಯಲ್ಲಿ ರಾಷ್ಟ್ರೀಯ ಜೀವವೈವಿಧ್ಯ ಪ್ರಾಧಿಕಾರದ ಪೂರ್ವಾನುಮತಿ ಅಗತ್ಯವೇ?",
+      "reference_transcript": "ಭಾರತೀಯ ಜೈವಿಕ ಸಂಪನ್ಮೂಲಗಳನ್ನು ಬಳಸಲು ಸೆಕ್ಷನ್ 3(2) ಅಡಿಯಲ್ಲಿ ರಾಷ್ಟ್ರೀಯ ಜೀವವೈವಿಧ್ಯ ಪ್ರಾಧಿಕಾರದ ಪೂರ್ವಾನುಮತಿ ಅಗತ್ಯವೇ?",
+      "expected_normalized_transcript": "ಭಾರತೀಯ ಜೈವಿಕ ಸಂಪನ್ಮೂಲಗಳನ್ನು ಬಳಸಲು ಸೆಕ್ಷನ್ 3(2) ಅಡಿಯಲ್ಲಿ ರಾಷ್ಟ್ರೀಯ ಜೀವವೈವಿಧ್ಯ ಪ್ರಾಧಿಕಾರದ ಪೂರ್ವಾನುಮತಿ ಅಗತ್ಯವೇ",
+      "expected_legal_concepts": [
+        "ರಾಷ್ಟ್ರೀಯ ಜೀವವೈವಿಧ್ಯ ಪ್ರಾಧಿಕಾರ",
+        "NBA",
+        "ಸೆಕ್ಷನ್ 3(2)",
+        "ಪೂರ್ವಾನುಮತಿ",
+        "ಪ್ರವೇಶ ಮತ್ತು ಲಾಭ ಹಂಚಿಕೆ"
+      ],
+      "expected_statutory_references": [
+        "Section 3(2)"
+      ],
+      "expected_botanical_names": [],
+      "expected_jurisdiction": "IN",
+      "expected_abstention_behavior": "NO_ABSTENTION",
+      "conditions_negations": [],
+      "audio_asset_reference": "data/eval/speech/audio/sp_kn_02.wav",
+      "audio_metadata": {
+        "asset_filename": "sp_kn_02.wav",
+        "language": "kn",
+        "recording_source": "synthetic_reference_benchmark",
+        "speaker_consent_status": "not_applicable_synthetic_benchmark",
+        "recording_conditions": "clean_synthetic_16khz_pcm",
+        "sampling_rate": 16000,
+        "channels": 1,
+        "format": "wav",
+        "duration_seconds": 4.8,
+        "audio_type": "synthetic",
+        "human_verified": false,
+        "status": "AUDIO_EVALUATION_NOT_VERIFIED"
+      },
+      "evaluation_notes": "Kannada ABS query: tests ಸೆಕ್ಷನ್ 3(2) with ರಾಷ್ಟ್ರೀಯ ಜೀವವೈವಿಧ್ಯ ಪ್ರಾಧಿಕಾರ."
+    },
+    {
+      "scenario_id": "SP-KN-03",
+      "language": "kn",
+      "script": "Knda",
+      "scenario_category": "traditional_knowledge",
+      "natural_spoken_query": "ಸಾಂಪ್ರದಾಯಿಕ ಜ್ಞಾನ ಡಿಜಿಟಲ್ ಲೈಬ್ರರಿ ಟಿಕೆಡಿಎಲ್ ದಾಖಲೆಗಳ ಆಧಾರದಲ್ಲಿ ಪೇಟೆಂಟ್ ಅರ್ಜಿಗಳನ್ನು ಹೇಗೆ ಆಕ್ಷೇಪಿಸಲಾಗುತ್ತದೆ?",
+      "reference_transcript": "ಸಾಂಪ್ರದಾಯಿಕ ಜ್ಞಾನ ಡಿಜಿಟಲ್ ಲೈಬ್ರರಿ ಟಿಕೆಡಿಎಲ್ ದಾಖಲೆಗಳ ಆಧಾರದಲ್ಲಿ ಪೇಟೆಂಟ್ ಅರ್ಜಿಗಳನ್ನು ಹೇಗೆ ಆಕ್ಷೇಪಿಸಲಾಗುತ್ತದೆ?",
+      "expected_normalized_transcript": "ಸಾಂಪ್ರದಾಯಿಕ ಜ್ಞಾನ ಡಿಜಿಟಲ್ ಲೈಬ್ರರಿ ಟಿಕೆಡಿಎಲ್ ದಾಖಲೆಗಳ ಆಧಾರದಲ್ಲಿ ಪೇಟೆಂಟ್ ಅರ್ಜಿಗಳನ್ನು ಹೇಗೆ ಆಕ್ಷೇಪಿಸಲಾಗುತ್ತದೆ",
+      "expected_legal_concepts": [
+        "ಸಾಂಪ್ರದಾಯಿಕ ಜ್ಞಾನ ಡಿಜಿಟಲ್ ಲೈಬ್ರರಿ",
+        "TKDL",
+        "ಪೂರ್ವ ಕಲೆ",
+        "ಪೇಟೆಂಟ್ ಆಕ್ಷೇಪಣೆ"
+      ],
+      "expected_statutory_references": [],
+      "expected_botanical_names": [],
+      "expected_jurisdiction": "IN",
+      "expected_abstention_behavior": "NO_ABSTENTION",
+      "conditions_negations": [],
+      "audio_asset_reference": "data/eval/speech/audio/sp_kn_03.wav",
+      "audio_metadata": {
+        "asset_filename": "sp_kn_03.wav",
+        "language": "kn",
+        "recording_source": "synthetic_reference_benchmark",
+        "speaker_consent_status": "not_applicable_synthetic_benchmark",
+        "recording_conditions": "clean_synthetic_16khz_pcm",
+        "sampling_rate": 16000,
+        "channels": 1,
+        "format": "wav",
+        "duration_seconds": 5.0,
+        "audio_type": "synthetic",
+        "human_verified": false,
+        "status": "AUDIO_EVALUATION_NOT_VERIFIED"
+      },
+      "evaluation_notes": "Kannada TKDL query: assesses transliterated acronym ಟಿಕೆಡಿಎಲ್ (TKDL) and objection terms."
+    },
+    {
+      "scenario_id": "SP-KN-04",
+      "language": "kn",
+      "script": "Knda",
+      "scenario_category": "botanical_entity",
+      "natural_spoken_query": "ಅಶ್ವಗಂಧ ಅಥವಾ ವಿಥಾನಿಯಾ ಸೋಮ್ನಿಫೆರಾ ಸಸ್ಯದ ಬೇರಿನ ಸಾರದ ಪೇಟೆಂಟ್ ನಿಯಮಗಳು ಯಾವುವು?",
+      "reference_transcript": "ಅಶ್ವಗಂಧ ಅಥವಾ ವಿಥಾನಿಯಾ ಸೋಮ್ನಿಫೆರಾ ಸಸ್ಯದ ಬೇರಿನ ಸಾರದ ಪೇಟೆಂಟ್ ನಿಯಮಗಳು ಯಾವುವು?",
+      "expected_normalized_transcript": "ಅಶ್ವಗಂಧ ಅಥವಾ ವಿಥಾನಿಯಾ ಸೋಮ್ನಿಫೆರಾ ಸಸ್ಯದ ಬೇರಿನ ಸಾರದ ಪೇಟೆಂಟ್ ನಿಯಮಗಳು ಯಾವುವು",
+      "expected_legal_concepts": [
+        "ಅಶ್ವಗಂಧ",
+        "Withania somnifera",
+        "ಔಷಧೀಯ ಸಸ್ಯ",
+        "ಪೇಟೆಂಟ್ ನಿಯಮ"
+      ],
+      "expected_statutory_references": [],
+      "expected_botanical_names": [
+        "Withania somnifera"
+      ],
+      "expected_jurisdiction": "IN",
+      "expected_abstention_behavior": "NO_ABSTENTION",
+      "conditions_negations": [],
+      "audio_asset_reference": "data/eval/speech/audio/sp_kn_04.wav",
+      "audio_metadata": {
+        "asset_filename": "sp_kn_04.wav",
+        "language": "kn",
+        "recording_source": "synthetic_reference_benchmark",
+        "speaker_consent_status": "not_applicable_synthetic_benchmark",
+        "recording_conditions": "clean_synthetic_16khz_pcm",
+        "sampling_rate": 16000,
+        "channels": 1,
+        "format": "wav",
+        "duration_seconds": 4.6,
+        "audio_type": "synthetic",
+        "human_verified": false,
+        "status": "AUDIO_EVALUATION_NOT_VERIFIED"
+      },
+      "evaluation_notes": "Botanical entity in Kannada: evaluates recognition of ವಿಥಾನಿಯಾ ಸೋಮ್ನಿಫೆರಾ (Withania somnifera) and ಅಶ್ವಗಂಧ."
+    },
+    {
+      "scenario_id": "SP-KN-05",
+      "language": "kn",
+      "script": "Knda",
+      "scenario_category": "conditions_negation_exceptions",
+      "natural_spoken_query": "ಸೆಕ್ಷನ್ 7 ರ ಅಡಿಯಲ್ಲಿ ವಿನಾಯಿತಿ ಇಲ್ಲದೆ ರಾಜ್ಯ ಜೀವವೈವಿಧ್ಯ ಮಂಡಳಿಗೆ ಮುನ್ಸೂಚನೆ ನೀಡದೆ ಯಾವುದೇ ಭಾರತೀಯ ಘಟಕವು ಜೈವಿಕ ಸಂಪನ್ಮೂಲಗಳನ್ನು ವಾಣಿಜ್ಯವಾಗಿ ಬಳಸುವಂತಿಲ್ಲ.",
+      "reference_transcript": "ಸೆಕ್ಷನ್ 7 ರ ಅಡಿಯಲ್ಲಿ ವಿನಾಯಿತಿ ಇಲ್ಲದೆ ರಾಜ್ಯ ಜೀವವೈವಿಧ್ಯ ಮಂಡಳಿಗೆ ಮುನ್ಸೂಚನೆ ನೀಡದೆ ಯಾವುದೇ ಭಾರತೀಯ ಘಟಕವು ಜೈವಿಕ ಸಂಪನ್ಮೂಲಗಳನ್ನು ವಾಣಿಜ್ಯವಾಗಿ ಬಳಸುವಂತಿಲ್ಲ.",
+      "expected_normalized_transcript": "ಸೆಕ್ಷನ್ 7 ರ ಅಡಿಯಲ್ಲಿ ವಿನಾಯಿತಿ ಇಲ್ಲದೆ ರಾಜ್ಯ ಜೀವವೈವಿಧ್ಯ ಮಂಡಳಿಗೆ ಮುನ್ಸೂಚನೆ ನೀಡದೆ ಯಾವುದೇ ಭಾರತೀಯ ಘಟಕವು ಜೈವಿಕ ಸಂಪನ್ಮೂಲಗಳನ್ನು ವಾಣಿಜ್ಯವಾಗಿ ಬಳಸುವಂತಿಲ್ಲ",
+      "expected_legal_concepts": [
+        "ಸೆಕ್ಷನ್ 7",
+        "ರಾಜ್ಯ ಜೀವವೈವಿಧ್ಯ ಮಂಡಳಿ",
+        "ವಾಣಿಜ್ಯ ಬಳಕೆ",
+        "ನಿರ್ಬಂಧ"
+      ],
+      "expected_statutory_references": [
+        "Section 7"
+      ],
+      "expected_botanical_names": [],
+      "expected_jurisdiction": "IN",
+      "expected_abstention_behavior": "NO_ABSTENTION",
+      "conditions_negations": [
+        "ಇಲ್ಲದೆ",
+        "ನೀಡದೆ",
+        "ಬಳಸುವಂತಿಲ್ಲ"
+      ],
+      "audio_asset_reference": "data/eval/speech/audio/sp_kn_05.wav",
+      "audio_metadata": {
+        "asset_filename": "sp_kn_05.wav",
+        "language": "kn",
+        "recording_source": "synthetic_reference_benchmark",
+        "speaker_consent_status": "not_applicable_synthetic_benchmark",
+        "recording_conditions": "clean_synthetic_16khz_pcm",
+        "sampling_rate": 16000,
+        "channels": 1,
+        "format": "wav",
+        "duration_seconds": 5.2,
+        "audio_type": "synthetic",
+        "human_verified": false,
+        "status": "AUDIO_EVALUATION_NOT_VERIFIED"
+      },
+      "evaluation_notes": "Kannada negation test: assesses negative markers and ಸೆಕ್ಷನ್ 7 pinpoint."
+    },
+    {
+      "scenario_id": "SP-KN-06",
+      "language": "kn",
+      "script": "Knda",
+      "scenario_category": "ambiguous_unsupported",
+      "natural_spoken_query": "ಶಂಖಪುಷ್ಪಿ ಸಸ್ಯದ ನಿರ್ದಿಷ್ಟ ಜಾತಿ ಮತ್ತು ಕಾಯ್ದೆಯ ಸೆಕ್ಷನ್ ತಿಳಿಸದೆ ಪೇಟೆಂಟ್ ಅರ್ಜಿ ಸಲ್ಲಿಸಬಹುದೇ?",
+      "reference_transcript": "ಶಂಖಪುಷ್ಪಿ ಸಸ್ಯದ ನಿರ್ದಿಷ್ಟ ಜಾತಿ ಮತ್ತು ಕಾಯ್ದೆಯ ಸೆಕ್ಷನ್ ತಿಳಿಸದೆ ಪೇಟೆಂಟ್ ಅರ್ಜಿ ಸಲ್ಲಿಸಬಹುದೇ?",
+      "expected_normalized_transcript": "ಶಂಖಪುಷ್ಪಿ ಸಸ್ಯದ ನಿರ್ದಿಷ್ಟ ಜಾತಿ ಮತ್ತು ಕಾಯ್ದೆಯ ಸೆಕ್ಷನ್ ತಿಳಿಸದೆ ಪೇಟೆಂಟ್ ಅರ್ಜಿ ಸಲ್ಲಿಸಬಹುದೇ",
+      "expected_legal_concepts": [
+        "ಶಂಖಪುಷ್ಪಿ ಅಸ್ಪಷ್ಟತೆ",
+        "ADR-011",
+        "ಅಪೂರ್ಣ ಕಾನೂನು ಉಲ್ಲೇಖ"
+      ],
+      "expected_statutory_references": [],
+      "expected_botanical_names": [
+        "Convolvulus pluricaulis",
+        "Evolvulus alsinoides",
+        "Clitoria ternatea"
+      ],
+      "expected_jurisdiction": "IN",
+      "expected_abstention_behavior": "CLARIFICATION_REQUIRED",
+      "conditions_negations": [
+        "ತಿಳಿಸದೆ"
+      ],
+      "audio_asset_reference": "data/eval/speech/audio/sp_kn_06.wav",
+      "audio_metadata": {
+        "asset_filename": "sp_kn_06.wav",
+        "language": "kn",
+        "recording_source": "synthetic_reference_benchmark",
+        "speaker_consent_status": "not_applicable_synthetic_benchmark",
+        "recording_conditions": "clean_synthetic_16khz_pcm",
+        "sampling_rate": 16000,
+        "channels": 1,
+        "format": "wav",
+        "duration_seconds": 4.5,
+        "audio_type": "synthetic",
+        "human_verified": false,
+        "status": "AUDIO_EVALUATION_NOT_VERIFIED"
+      },
+      "evaluation_notes": "Ambiguous botanical in Kannada: ಶಂಖಪುಷ್ಪಿ without botanical species and statutory section requires clarification."
+    },
+    {
+      "scenario_id": "SP-ML-01",
+      "language": "ml",
+      "script": "Mlym",
+      "scenario_category": "statutory_pinpoint",
+      "natural_spoken_query": "പേറ്റന്റ് നിയമത്തിലെ സെക്ഷൻ 3(p) പ്രകാരം പരമ്പരാഗത ആയുർവേദ അറിവിന് പേറ്റന്റ് പരിരക്ഷ നിഷേധിക്കപ്പെടുമോ?",
+      "reference_transcript": "പേറ്റന്റ് നിയമത്തിലെ സെക്ഷൻ 3(p) പ്രകാരം പരമ്പരാഗത ആയുർവേദ അറിവിന് പേറ്റന്റ് പരിരക്ഷ നിഷേധിക്കപ്പെടുമോ?",
+      "expected_normalized_transcript": "പേറ്റന്റ് നിയമത്തിലെ സെക്ഷൻ 3(p) പ്രകാരം പരമ്പരാഗത ആയുർവേദ അറിവിന് പേറ്റന്റ് പരിരക്ഷ നിഷേധിക്കപ്പെടുമോ",
+      "expected_legal_concepts": [
+        "സെക്ഷൻ 3(p)",
+        "പരമ്പരാഗത അറിവ്",
+        "പേറ്റന്റ് ഒഴിവാക്കൽ"
+      ],
+      "expected_statutory_references": [
+        "Section 3(p)"
+      ],
+      "expected_botanical_names": [],
+      "expected_jurisdiction": "IN",
+      "expected_abstention_behavior": "NO_ABSTENTION",
+      "conditions_negations": [],
+      "audio_asset_reference": "data/eval/speech/audio/sp_ml_01.wav",
+      "audio_metadata": {
+        "asset_filename": "sp_ml_01.wav",
+        "language": "ml",
+        "recording_source": "synthetic_reference_benchmark",
+        "speaker_consent_status": "not_applicable_synthetic_benchmark",
+        "recording_conditions": "clean_synthetic_16khz_pcm",
+        "sampling_rate": 16000,
+        "channels": 1,
+        "format": "wav",
+        "duration_seconds": 4.7,
+        "audio_type": "synthetic",
+        "human_verified": false,
+        "status": "AUDIO_EVALUATION_NOT_VERIFIED"
+      },
+      "evaluation_notes": "Statutory pinpoint in Malayalam: evaluates സെക്ഷൻ 3(p) recognition with Latin suffix."
+    },
+    {
+      "scenario_id": "SP-ML-02",
+      "language": "ml",
+      "script": "Mlym",
+      "scenario_category": "abs_biodiversity",
+      "natural_spoken_query": "ഇന്ത്യൻ ജൈവ വിഭവങ്ങൾ ഉപയോഗിക്കുന്നതിന് സെക്ഷൻ 3(2) പ്രകാരം ദേശീയ ജൈവവൈവിധ്യ അതോറിറ്റിയുടെ മുൻകൂർ അനുമതി ആവശ്യമുണ്ടോ?",
+      "reference_transcript": "ഇന്ത്യൻ ജൈവ വിഭവങ്ങൾ ഉപയോഗിക്കുന്നതിന് സെക്ഷൻ 3(2) പ്രകാരം ദേശീയ ജൈവവൈവിധ്യ അതോറിറ്റിയുടെ മുൻകൂർ അനുമതി ആവശ്യമുണ്ടോ?",
+      "expected_normalized_transcript": "ഇന്ത്യൻ ജൈവ വിഭവങ്ങൾ ഉപയോഗിക്കുന്നതിന് സെക്ഷൻ 3(2) പ്രകാരം ദേശീയ ജൈവവൈവിധ്യ അതോറിറ്റിയുടെ മുൻകൂർ അനുമതി ആവശ്യമുണ്ടോ",
+      "expected_legal_concepts": [
+        "ദേശീയ ജൈവവൈവിധ്യ അതോറിറ്റി",
+        "NBA",
+        "സെക്ഷൻ 3(2)",
+        "മുൻകൂർ അനുമതി",
+        "ആക്സസ് ആന്റ് ബെനിഫിറ്റ് ഷെയറിംഗ്"
+      ],
+      "expected_statutory_references": [
+        "Section 3(2)"
+      ],
+      "expected_botanical_names": [],
+      "expected_jurisdiction": "IN",
+      "expected_abstention_behavior": "NO_ABSTENTION",
+      "conditions_negations": [],
+      "audio_asset_reference": "data/eval/speech/audio/sp_ml_02.wav",
+      "audio_metadata": {
+        "asset_filename": "sp_ml_02.wav",
+        "language": "ml",
+        "recording_source": "synthetic_reference_benchmark",
+        "speaker_consent_status": "not_applicable_synthetic_benchmark",
+        "recording_conditions": "clean_synthetic_16khz_pcm",
+        "sampling_rate": 16000,
+        "channels": 1,
+        "format": "wav",
+        "duration_seconds": 4.9,
+        "audio_type": "synthetic",
+        "human_verified": false,
+        "status": "AUDIO_EVALUATION_NOT_VERIFIED"
+      },
+      "evaluation_notes": "Malayalam ABS query: checks സെക്ഷൻ 3(2) and ദേശീയ ജൈവവൈവിധ്യ അതോറിറ്റി."
+    },
+    {
+      "scenario_id": "SP-ML-03",
+      "language": "ml",
+      "script": "Mlym",
+      "scenario_category": "traditional_knowledge",
+      "natural_spoken_query": "ട്രഡീഷണൽ നോളജ് ഡിജിറ്റൽ ലൈബ്രറി ടികെഡിഎൽ രേഖകൾ ഉപയോഗിച്ച് പേറ്റന്റ് അപേക്ഷകളെ എങ്ങനെ എതിർക്കാം?",
+      "reference_transcript": "ട്രഡീഷണൽ നോളജ് ഡിജിറ്റൽ ലൈബ്രറി ടികെഡിഎൽ രേഖകൾ ഉപയോഗിച്ച് പേറ്റന്റ് അപേക്ഷകളെ എങ്ങനെ എതിർക്കാം?",
+      "expected_normalized_transcript": "ട്രഡീഷണൽ നോളജ് ഡിജിറ്റൽ ലൈബ്രറി ടികെഡിഎൽ രേഖകൾ ഉപയോഗിച്ച് പേറ്റന്റ് അപേക്ഷകളെ എങ്ങനെ എതിർക്കാം",
+      "expected_legal_concepts": [
+        "ട്രഡീഷണൽ നോളജ് ഡിജിറ്റൽ ലൈബ്രറി",
+        "TKDL",
+        "മുൻകാല അറിവ്",
+        "പേറ്റന്റ് എതിർപ്പ്"
+      ],
+      "expected_statutory_references": [],
+      "expected_botanical_names": [],
+      "expected_jurisdiction": "IN",
+      "expected_abstention_behavior": "NO_ABSTENTION",
+      "conditions_negations": [],
+      "audio_asset_reference": "data/eval/speech/audio/sp_ml_03.wav",
+      "audio_metadata": {
+        "asset_filename": "sp_ml_03.wav",
+        "language": "ml",
+        "recording_source": "synthetic_reference_benchmark",
+        "speaker_consent_status": "not_applicable_synthetic_benchmark",
+        "recording_conditions": "clean_synthetic_16khz_pcm",
+        "sampling_rate": 16000,
+        "channels": 1,
+        "format": "wav",
+        "duration_seconds": 5.0,
+        "audio_type": "synthetic",
+        "human_verified": false,
+        "status": "AUDIO_EVALUATION_NOT_VERIFIED"
+      },
+      "evaluation_notes": "Malayalam TKDL query: assesses transliterated acronym ടികെഡിഎൽ (TKDL) and objection terms."
+    },
+    {
+      "scenario_id": "SP-ML-04",
+      "language": "ml",
+      "script": "Mlym",
+      "scenario_category": "botanical_entity",
+      "natural_spoken_query": "ബ്രഹ്മി അല്ലെങ്കിൽ ബക്കോപ മൊണ്ണിയേരി ചെടിയുടെ ഔഷധ ചേരുവകൾക്ക് പേറ്റന്റ് ലഭിക്കുന്നതിനുള്ള വ്യവസ്ഥകൾ എന്തൊക്കെയാണ്?",
+      "reference_transcript": "ബ്രഹ്മി അല്ലെങ്കിൽ ബക്കോപ മൊണ്ണിയേരി ചെടിയുടെ ഔഷധ ചേരുവകൾക്ക് പേറ്റന്റ് ലഭിക്കുന്നതിനുള്ള വ്യവസ്ഥകൾ എന്തൊക്കെയാണ്?",
+      "expected_normalized_transcript": "ബ്രഹ്മി അല്ലെങ്കിൽ ബക്കോപ മൊണ്ണിയേരി ചെടിയുടെ ഔഷധ ചേരുവകൾക്ക് പേറ്റന്റ് ലഭിക്കുന്നതിനുള്ള വ്യവസ്ഥകൾ എന്തൊക്കെയാണ്",
+      "expected_legal_concepts": [
+        "ബ്രഹ്മി",
+        "Bacopa monnieri",
+        "സസ്യ ഘടകം",
+        "പേറ്റന്റ് വ്യവസ്ഥകൾ"
+      ],
+      "expected_statutory_references": [],
+      "expected_botanical_names": [
+        "Bacopa monnieri"
+      ],
+      "expected_jurisdiction": "IN",
+      "expected_abstention_behavior": "NO_ABSTENTION",
+      "conditions_negations": [],
+      "audio_asset_reference": "data/eval/speech/audio/sp_ml_04.wav",
+      "audio_metadata": {
+        "asset_filename": "sp_ml_04.wav",
+        "language": "ml",
+        "recording_source": "synthetic_reference_benchmark",
+        "speaker_consent_status": "not_applicable_synthetic_benchmark",
+        "recording_conditions": "clean_synthetic_16khz_pcm",
+        "sampling_rate": 16000,
+        "channels": 1,
+        "format": "wav",
+        "duration_seconds": 4.8,
+        "audio_type": "synthetic",
+        "human_verified": false,
+        "status": "AUDIO_EVALUATION_NOT_VERIFIED"
+      },
+      "evaluation_notes": "Botanical entity in Malayalam: evaluates recognition of ബക്കോപ മൊണ്ണിയേരി (Bacopa monnieri) and ബ്രഹ്മി."
+    },
+    {
+      "scenario_id": "SP-ML-05",
+      "language": "ml",
+      "script": "Mlym",
+      "scenario_category": "conditions_negation_exceptions",
+      "natural_spoken_query": "സെക്ഷൻ 7 പ്രകാരം ഇളവ് കൂടാതെ സംസ്ഥാന ജൈവവൈവിധ്യ ബോർഡിനെ അറിയിക്കാതെ യാതൊരുവിധ ജൈവ വിഭവങ്ങളും വാണിജ്യ ആവശ്യങ്ങൾക്ക് ഉപയോഗിക്കാൻ പാടില്ല.",
+      "reference_transcript": "സെക്ഷൻ 7 പ്രകാരം ഇളവ് കൂടാതെ സംസ്ഥാന ജൈവവൈവിധ്യ ബോർഡിനെ അറിയിക്കാതെ യാതൊരുവിധ ജൈവ വിഭവങ്ങളും വാണിജ്യ ആവശ്യങ്ങൾക്ക് ഉപയോഗിക്കാൻ പാടില്ല.",
+      "expected_normalized_transcript": "സെക്ഷൻ 7 പ്രകാരം ഇളവ് കൂടാതെ സംസ്ഥാന ജൈവവൈവിധ്യ ബോർഡിനെ അറിയിക്കാതെ യാതൊരുവിധ ജൈവ വിഭവങ്ങളും വാണിജ്യ ആവശ്യങ്ങൾക്ക് ഉപയോഗിക്കാൻ പാടില്ല",
+      "expected_legal_concepts": [
+        "സെക്ഷൻ 7",
+        "സംസ്ഥാന ജൈവവൈവിധ്യ ബോർഡ്",
+        "വാണിജ്യ ഉപയോഗം",
+        "നിയന്ത്രണം"
+      ],
+      "expected_statutory_references": [
+        "Section 7"
+      ],
+      "expected_botanical_names": [],
+      "expected_jurisdiction": "IN",
+      "expected_abstention_behavior": "NO_ABSTENTION",
+      "conditions_negations": [
+        "കൂടാതെ",
+        "അറിയിക്കാതെ",
+        "പാടില്ല"
+      ],
+      "audio_asset_reference": "data/eval/speech/audio/sp_ml_05.wav",
+      "audio_metadata": {
+        "asset_filename": "sp_ml_05.wav",
+        "language": "ml",
+        "recording_source": "synthetic_reference_benchmark",
+        "speaker_consent_status": "not_applicable_synthetic_benchmark",
+        "recording_conditions": "clean_synthetic_16khz_pcm",
+        "sampling_rate": 16000,
+        "channels": 1,
+        "format": "wav",
+        "duration_seconds": 5.1,
+        "audio_type": "synthetic",
+        "human_verified": false,
+        "status": "AUDIO_EVALUATION_NOT_VERIFIED"
+      },
+      "evaluation_notes": "Malayalam negation test: checks negative markers and സെക്ഷൻ 7 pinpoint."
+    },
+    {
+      "scenario_id": "SP-ML-06",
+      "language": "ml",
+      "script": "Mlym",
+      "scenario_category": "ambiguous_unsupported",
+      "natural_spoken_query": "ശംഖുപുഷ്പി സിറപ്പിന് സസ്യശാസ്ത്ര നാമവും നിയമ വകുപ്പും വ്യക്തമാക്കാതെ പേറ്റന്റ് ലഭിക്കുമോ?",
+      "reference_transcript": "ശംഖുപുഷ്പി സിറപ്പിന് സസ്യശാസ്ത്ര നാമവും നിയമ വകുപ്പും വ്യക്തമാക്കാതെ പേറ്റന്റ് ലഭിക്കുമോ?",
+      "expected_normalized_transcript": "ശംഖുപുഷ്പി സിറപ്പിന് സസ്യശാസ്ത്ര നാമവും നിയമ വകുപ്പും വ്യക്തമാക്കാതെ പേറ്റന്റ് ലഭിക്കുമോ",
+      "expected_legal_concepts": [
+        "ശംഖുപുഷ്പി സസ്യ സങ്കീർണ്ണത",
+        "ADR-011",
+        "അപൂർണ്ണമായ നിയമപരമായ പരാമർശം"
+      ],
+      "expected_statutory_references": [],
+      "expected_botanical_names": [
+        "Convolvulus pluricaulis",
+        "Evolvulus alsinoides",
+        "Clitoria ternatea"
+      ],
+      "expected_jurisdiction": "IN",
+      "expected_abstention_behavior": "CLARIFICATION_REQUIRED",
+      "conditions_negations": [
+        "വ്യക്തമാക്കാതെ"
+      ],
+      "audio_asset_reference": "data/eval/speech/audio/sp_ml_06.wav",
+      "audio_metadata": {
+        "asset_filename": "sp_ml_06.wav",
+        "language": "ml",
+        "recording_source": "synthetic_reference_benchmark",
+        "speaker_consent_status": "not_applicable_synthetic_benchmark",
+        "recording_conditions": "clean_synthetic_16khz_pcm",
+        "sampling_rate": 16000,
+        "channels": 1,
+        "format": "wav",
+        "duration_seconds": 4.6,
+        "audio_type": "synthetic",
+        "human_verified": false,
+        "status": "AUDIO_EVALUATION_NOT_VERIFIED"
+      },
+      "evaluation_notes": "Ambiguous botanical in Malayalam: ശംഖുപുഷ്പി without botanical species and statutory section requires clarification."
+    }
+  ]
+}

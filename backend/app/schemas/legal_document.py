@@ -37,8 +37,8 @@ class LegalDocumentChunkMetadata(BaseModel):
         ...,
         description="Issuing statutory authority or regulatory body"
     )
-    jurisdiction: Jurisdiction = Field(
-        ...,
+    jurisdiction: Optional[Jurisdiction] = Field(
+        default=None,
         description="Strict geographic/regulatory jurisdiction (INDIA or INTERNATIONAL)"
     )
     document_type: DocumentType = Field(

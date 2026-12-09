@@ -1,0 +1,118 @@
+# =============================================================================
+# IP-SAKTI Sahayak — Docker Compose Production Specification (Phase 8.5)
+# Single-host, zero-external-daemon architecture complying with ADR-015.
+# Target Host Constraint: 8 GB RAM laptop (Backend container cap: 1.8 GB RAM).
+# =============================================================================
+
+services:
+  # ---------------------------------------------------------------------------
+  # 1. FastAPI Backend Service
+  # ---------------------------------------------------------------------------
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    container_name: ipsakti-backend
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      - ENVIRONMENT=production
+      - DEBUG=False
+      - HOST=0.0.0.0
+      - PORT=8000
+      - ORCHESTRATION_DB_PATH=/app/data/orchestration/workflows.db
+      - GRAPH_DATABASE_PATH=/app/data/graph/legal_kg.db
+      - CHROMA_PERSIST_DIRECTORY=/app/data/chroma_db
+      - HF_HOME=/app/data/model_cache
+      - TORCH_HOME=/app/data/model_cache
+      - TRUSTED_PROXIES=127.0.0.1,::1,172.16.0.0/12,172.17.0.0/16,172.18.0.0/16,172.19.0.0/16,172.20.0.0/16,10.0.0.0/8
+      - MODEL_PREWARM_ENABLED=True
+      - SHUTDOWN_GRACE_PERIOD_SECONDS=5.0
+      - HYBRID_PRODUCTION_ENABLED=False
+      - HYBRID_CANARY_ENABLED=False
+      - HYBRID_CANARY_PERCENTAGE=0
+      - LLM_ENABLED=False
+      - LLM_PRODUCTION_ENABLED=False
+      - LLM_MODEL_NAME=gemini-3.5-flash-lite
+    volumes:
+      # Named persistent volumes guarantee database survival across container rebuilds
+      - orchestration_data:/app/data/orchestration
+      - graph_data:/app/data/graph
+      - chroma_data:/app/data/chroma_db
+      - model_cache:/app/data/model_cache
+    networks:
+      - ipsakti_network
+    # Expose internally on Docker network only (Defense-in-depth: traffic routes strictly via Nginx)
+    expose:
+      - "8000"
+    # Optional direct localhost binding for local debugging only:
+    # ports:
+    #   - "127.0.0.1:8000:8000"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request, sys; sys.exit(0 if urllib.request.urlopen('http://localhost:8000/health/ready').getcode() == 200 else 1)"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 40s
+    stop_grace_period: 10s
+    deploy:
+      resources:
+        limits:
+          cpus: "2.0"
+          memory: 1800M
+        reservations:
+          memory: 1200M
+
+  # ---------------------------------------------------------------------------
+  # 2. React/Vite Frontend & Nginx Reverse Proxy Service
+  # ---------------------------------------------------------------------------
+  frontend:
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+    container_name: ipsakti-frontend
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      # For environments where port 80 is occupied:
+      # - "8080:80"
+    depends_on:
+      backend:
+        condition: service_healthy
+    networks:
+      - ipsakti_network
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:80/"]
+      interval: 15s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+    deploy:
+      resources:
+        limits:
+          cpus: "0.5"
+          memory: 128M
+        reservations:
+          memory: 32M
+
+# -----------------------------------------------------------------------------
+# Networks
+# -----------------------------------------------------------------------------
+networks:
+  ipsakti_network:
+    driver: bridge
+
+# -----------------------------------------------------------------------------
+# Persistent Volumes
+# -----------------------------------------------------------------------------
+volumes:
+  orchestration_data:
+    driver: local
+  graph_data:
+    driver: local
+  chroma_data:
+    driver: local
+  model_cache:
+    driver: local
+

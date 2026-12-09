@@ -1,0 +1,652 @@
+[
+  {
+    "monograph_id": "form-trikatu-churna",
+    "formulation_name_sanskrit": "त्रिकटु चूर्ण (Trikaṭu Cūrṇa)",
+    "formulation_name_english": "Trikatu Churna",
+    "dosage_form": "Churna (Fine Powder)",
+    "classical_source_treatise": "Sarangadhara Samhita, Madhyamakhanda, Adhyaya 6; First Schedule DCA 1940",
+    "pharmacopoeia_monograph_ref": "API Part-II, Vol. I, Monograph 12; AFI Part-I, 7:1",
+    "ingredients": [
+      {
+        "ingredient_id": "ing-trikatu-1",
+        "sanskrit_name": "Shunthi",
+        "botanical_entity_id": "bot-shunthi",
+        "accepted_binomial": "Zingiber officinale",
+        "plant_part": "Shushka Kanda (Dried Rhizome)",
+        "quantity_prescribed": "1 Part",
+        "quantity_unit": "Part",
+        "ratio": 0.333,
+        "is_optional": false,
+        "notes": null
+      },
+      {
+        "ingredient_id": "ing-trikatu-2",
+        "sanskrit_name": "Maricha",
+        "botanical_entity_id": "bot-maricha",
+        "accepted_binomial": "Piper nigrum",
+        "plant_part": "Phala (Dried Mature Fruit)",
+        "quantity_prescribed": "1 Part",
+        "quantity_unit": "Part",
+        "ratio": 0.333,
+        "is_optional": false,
+        "notes": null
+      },
+      {
+        "ingredient_id": "ing-trikatu-3",
+        "sanskrit_name": "Pippali",
+        "botanical_entity_id": "bot-pippali",
+        "accepted_binomial": "Piper longum",
+        "plant_part": "Phala (Dried Fruiting Spike)",
+        "quantity_prescribed": "1 Part",
+        "quantity_unit": "Part",
+        "ratio": 0.334,
+        "is_optional": false,
+        "notes": null
+      }
+    ],
+    "preparation_method": "All three ingredients are cleaned, dried, pulverized individually, sieved through mesh number 85, and mixed homogeneously in equal proportions.",
+    "therapeutic_indications": [
+      "Agnimandya (Digestive impairment)",
+      "Shwasa (Dyspnoea/Asthma)",
+      "Kasa (Cough)",
+      "Galashundika (Tonsillitis)",
+      "Pinasa (Chronic rhinitis)",
+      "Gulma (Abdominal lump)"
+    ],
+    "reference_page": 104,
+    "volume": "API Part-II, Vol. I",
+    "edition_year": 2007,
+    "provenance_metadata": {
+      "statutory_authority": "PCIM&H, Ministry of Ayush",
+      "legal_basis": "Drugs and Cosmetics Act, 1940 Section 3(a)"
+    },
+    "quality_review_status": "APPROVED",
+    "extraction_date": "2026-11-04T12:19:29.753511+00:00",
+    "verifier_notes": "Foundational classical formulation. Exact ratio 1:1:1. Piperine and gingerols bioenhancement."
+  },
+  {
+    "monograph_id": "form-triphala-churna",
+    "formulation_name_sanskrit": "त्रिफला चूर्ण (Triphalā Cūrṇa)",
+    "formulation_name_english": "Triphala Churna",
+    "dosage_form": "Churna (Fine Powder)",
+    "classical_source_treatise": "Sarangadhara Samhita, Madhyamakhanda, Adhyaya 6; First Schedule DCA 1940",
+    "pharmacopoeia_monograph_ref": "API Part-II, Vol. I, Monograph 13; AFI Part-I, 7:2",
+    "ingredients": [
+      {
+        "ingredient_id": "ing-triphala-1",
+        "sanskrit_name": "Haritaki",
+        "botanical_entity_id": "bot-haritaki",
+        "accepted_binomial": "Terminalia chebula",
+        "plant_part": "Phala Twak (Pericarp of mature fruit)",
+        "quantity_prescribed": "1 Part",
+        "quantity_unit": "Part",
+        "ratio": 0.333,
+        "is_optional": false,
+        "notes": null
+      },
+      {
+        "ingredient_id": "ing-triphala-2",
+        "sanskrit_name": "Bibhitaki",
+        "botanical_entity_id": "bot-bibhitaki",
+        "accepted_binomial": "Terminalia bellirica",
+        "plant_part": "Phala Twak (Pericarp of mature fruit)",
+        "quantity_prescribed": "1 Part",
+        "quantity_unit": "Part",
+        "ratio": 0.333,
+        "is_optional": false,
+        "notes": null
+      },
+      {
+        "ingredient_id": "ing-triphala-3",
+        "sanskrit_name": "Amalaki",
+        "botanical_entity_id": "bot-amalaki",
+        "accepted_binomial": "Phyllanthus emblica",
+        "plant_part": "Phala (Pericarp of dried fruit)",
+        "quantity_prescribed": "1 Part",
+        "quantity_unit": "Part",
+        "ratio": 0.334,
+        "is_optional": false,
+        "notes": null
+      }
+    ],
+    "preparation_method": "Fruit pericarp of the three myrobalans is separated from seeds, shade dried, powdered individually, sieved through mesh number 85, and mixed homogeneously.",
+    "therapeutic_indications": [
+      "Anaha (Constipation/Abdominal fullness)",
+      "Netraroga (Eye disorders)",
+      "Meha (Obstinate urinary disorders)",
+      "Kaphapittaroga (Diseases of Kapha and Pitta)",
+      "Vishamajvara (Intermittent fever)",
+      "Aruchi (Anorexia)"
+    ],
+    "reference_page": 108,
+    "volume": "API Part-II, Vol. I",
+    "edition_year": 2007,
+    "provenance_metadata": {
+      "statutory_authority": "PCIM&H, Ministry of Ayush",
+      "legal_basis": "Drugs and Cosmetics Act, 1940 Section 3(a)"
+    },
+    "quality_review_status": "APPROVED",
+    "extraction_date": "2026-11-04T12:19:29.756133+00:00",
+    "verifier_notes": "Classical Rasayana. Three myrobalans in equal parts."
+  },
+  {
+    "monograph_id": "form-hingwashtaka-churna",
+    "formulation_name_sanskrit": "हिङ्ग्वष्टक चूर्ण (Hiṅgvaṣṭaka Cūrṇa)",
+    "formulation_name_english": "Hingwashtaka Churna",
+    "dosage_form": "Churna (Fine Powder)",
+    "classical_source_treatise": "Bhaishajya Ratnavali, Agnimandyadirogadhikara; First Schedule DCA 1940",
+    "pharmacopoeia_monograph_ref": "AFI Part-I, 7:3; API Part-II, Vol. II",
+    "ingredients": [
+      {
+        "ingredient_id": "ing-hing-1",
+        "sanskrit_name": "Shunthi",
+        "botanical_entity_id": "bot-shunthi",
+        "accepted_binomial": "Zingiber officinale",
+        "plant_part": "Shushka Kanda (Dried Rhizome)",
+        "quantity_prescribed": "1 Part",
+        "quantity_unit": "Part",
+        "ratio": 0.125,
+        "is_optional": false,
+        "notes": null
+      },
+      {
+        "ingredient_id": "ing-hing-2",
+        "sanskrit_name": "Maricha",
+        "botanical_entity_id": "bot-maricha",
+        "accepted_binomial": "Piper nigrum",
+        "plant_part": "Phala (Dried Mature Fruit)",
+        "quantity_prescribed": "1 Part",
+        "quantity_unit": "Part",
+        "ratio": 0.125,
+        "is_optional": false,
+        "notes": null
+      },
+      {
+        "ingredient_id": "ing-hing-3",
+        "sanskrit_name": "Pippali",
+        "botanical_entity_id": "bot-pippali",
+        "accepted_binomial": "Piper longum",
+        "plant_part": "Phala (Dried Fruiting Spike)",
+        "quantity_prescribed": "1 Part",
+        "quantity_unit": "Part",
+        "ratio": 0.125,
+        "is_optional": false,
+        "notes": null
+      },
+      {
+        "ingredient_id": "ing-hing-4",
+        "sanskrit_name": "Ajamoda",
+        "botanical_entity_id": null,
+        "accepted_binomial": "Trachyspermum roxburghianum",
+        "plant_part": "Phala (Dried Fruit)",
+        "quantity_prescribed": "1 Part",
+        "quantity_unit": "Part",
+        "ratio": 0.125,
+        "is_optional": false,
+        "notes": null
+      },
+      {
+        "ingredient_id": "ing-hing-5",
+        "sanskrit_name": "Saindhava Lavana",
+        "botanical_entity_id": null,
+        "accepted_binomial": null,
+        "plant_part": "Mineral (Rock Salt)",
+        "quantity_prescribed": "1 Part",
+        "quantity_unit": "Part",
+        "ratio": 0.125,
+        "is_optional": false,
+        "notes": null
+      },
+      {
+        "ingredient_id": "ing-hing-6",
+        "sanskrit_name": "Shweta Jiraka",
+        "botanical_entity_id": null,
+        "accepted_binomial": "Cuminum cyminum",
+        "plant_part": "Phala (Dried Cumin Seed)",
+        "quantity_prescribed": "1 Part",
+        "quantity_unit": "Part",
+        "ratio": 0.125,
+        "is_optional": false,
+        "notes": null
+      },
+      {
+        "ingredient_id": "ing-hing-7",
+        "sanskrit_name": "Krishna Jiraka",
+        "botanical_entity_id": "bot-maricha",
+        "accepted_binomial": "Piper nigrum",
+        "plant_part": "Phala (Dried Caraway Seed)",
+        "quantity_prescribed": "1 Part",
+        "quantity_unit": "Part",
+        "ratio": 0.125,
+        "is_optional": false,
+        "notes": null
+      },
+      {
+        "ingredient_id": "ing-hing-8",
+        "sanskrit_name": "Hingu",
+        "botanical_entity_id": "bot-hingu",
+        "accepted_binomial": "Ferula foetida",
+        "plant_part": "Niryasa (Purified Oleo-gum-resin fried in Ghrita)",
+        "quantity_prescribed": "1 Part",
+        "quantity_unit": "Part",
+        "ratio": 0.125,
+        "is_optional": false,
+        "notes": null
+      }
+    ],
+    "preparation_method": "All ingredients are finely powdered separately. Hingu is roasted in cow ghrita until crispy. All components are sieved and blended into a homogeneous powder.",
+    "therapeutic_indications": [
+      "Agnimandya (Digestive impairment)",
+      "Shula (Colic/Abdominal pain)",
+      "Gulma (Abdominal lump)",
+      "Vataroga (Disorders due to Vata dosha)"
+    ],
+    "reference_page": 112,
+    "volume": "AFI Part-I",
+    "edition_year": 2003,
+    "provenance_metadata": {
+      "statutory_authority": "PCIM&H, Ministry of Ayush",
+      "legal_basis": "Drugs and Cosmetics Act, 1940 Section 3(a)"
+    },
+    "quality_review_status": "APPROVED",
+    "extraction_date": "2026-11-04T12:19:29.757646+00:00",
+    "verifier_notes": "Eight ingredients in equal proportion. Deepana and Pachana standard."
+  },
+  {
+    "monograph_id": "form-brahmi-ghrita",
+    "formulation_name_sanskrit": "ब्राह्मी घृत (Brāhmī Ghṛta)",
+    "formulation_name_english": "Brahmi Ghrita",
+    "dosage_form": "Ghrita (Medicated Clarified Butter)",
+    "classical_source_treatise": "Ashtanga Hridaya, Uttarasthana, Adhyaya 6; First Schedule DCA 1940",
+    "pharmacopoeia_monograph_ref": "AFI Part-I, 6:7; API Part-II, Vol. II",
+    "ingredients": [
+      {
+        "ingredient_id": "ing-bg-1",
+        "sanskrit_name": "Brahmi",
+        "botanical_entity_id": "bot-brahmi",
+        "accepted_binomial": "Bacopa monnieri / Centella asiatica (Multi-species divergence)",
+        "plant_part": "Panchanga Svarasa (Fresh Whole Plant Expressed Juice)",
+        "quantity_prescribed": "4 Parts",
+        "quantity_unit": "Part",
+        "ratio": 0.667,
+        "is_optional": false,
+        "notes": "Botanical ambiguity: North India uses Bacopa monnieri, South India traditionally uses Centella asiatica."
+      },
+      {
+        "ingredient_id": "ing-bg-2",
+        "sanskrit_name": "Go Ghrita",
+        "botanical_entity_id": null,
+        "accepted_binomial": null,
+        "plant_part": "Animal Product (Cow Ghee)",
+        "quantity_prescribed": "1 Part",
+        "quantity_unit": "Part",
+        "ratio": 0.167,
+        "is_optional": false,
+        "notes": null
+      },
+      {
+        "ingredient_id": "ing-bg-3",
+        "sanskrit_name": "Shunthi",
+        "botanical_entity_id": "bot-shunthi",
+        "accepted_binomial": "Zingiber officinale",
+        "plant_part": "Shushka Kanda (Dried Rhizome)",
+        "quantity_prescribed": "1/16 Part",
+        "quantity_unit": "Part",
+        "ratio": 0.041,
+        "is_optional": false,
+        "notes": null
+      },
+      {
+        "ingredient_id": "ing-bg-4",
+        "sanskrit_name": "Maricha",
+        "botanical_entity_id": "bot-maricha",
+        "accepted_binomial": "Piper nigrum",
+        "plant_part": "Phala (Dried Mature Fruit)",
+        "quantity_prescribed": "1/16 Part",
+        "quantity_unit": "Part",
+        "ratio": 0.041,
+        "is_optional": false,
+        "notes": null
+      },
+      {
+        "ingredient_id": "ing-bg-5",
+        "sanskrit_name": "Pippali",
+        "botanical_entity_id": "bot-pippali",
+        "accepted_binomial": "Piper longum",
+        "plant_part": "Phala (Dried Fruiting Spike)",
+        "quantity_prescribed": "1/16 Part",
+        "quantity_unit": "Part",
+        "ratio": 0.041,
+        "is_optional": false,
+        "notes": null
+      },
+      {
+        "ingredient_id": "ing-bg-6",
+        "sanskrit_name": "Shankhapushpi",
+        "botanical_entity_id": "bot-shankhapushpi",
+        "accepted_binomial": "Convolvulus pluricaulis / Evolvulus alsinoides (Multi-species divergence)",
+        "plant_part": "Panchanga Kalka (Whole Plant Paste)",
+        "quantity_prescribed": "1/16 Part",
+        "quantity_unit": "Part",
+        "ratio": 0.041,
+        "is_optional": false,
+        "notes": "Botanical ambiguity present."
+      }
+    ],
+    "preparation_method": "Cow ghee is melted and boiled with Brahmi juice and paste of fine herbs over mild fire until Ghrita Siddhi Lakshana (cessation of frothing, paste rolls into wick) is attained.",
+    "therapeutic_indications": [
+      "Apasmara (Epilepsy)",
+      "Unmada (Psychosis/Mental disorders)",
+      "Graharoga",
+      "Buddhimandya (Impaired intellect/cognitive decline)"
+    ],
+    "reference_page": 88,
+    "volume": "AFI Part-I",
+    "edition_year": 2003,
+    "provenance_metadata": {
+      "statutory_authority": "PCIM&H, Ministry of Ayush",
+      "legal_basis": "Drugs and Cosmetics Act, 1940 Section 3(a)"
+    },
+    "quality_review_status": "APPROVED",
+    "extraction_date": "2026-11-04T12:19:29.759472+00:00",
+    "verifier_notes": "Contains two multi-species classical herbs: Brahmi and Shankhapushpi. Illustrates mandatory disambiguation requirements."
+  },
+  {
+    "monograph_id": "form-sitopaladi-churna",
+    "formulation_name_sanskrit": "सितोपलादि चूर्ण (Sitopalādi Cūrṇa)",
+    "formulation_name_english": "Sitopaladi Churna",
+    "dosage_form": "Churna (Fine Powder)",
+    "classical_source_treatise": "Sarangadhara Samhita, Madhyamakhanda, Adhyaya 6; First Schedule DCA 1940",
+    "pharmacopoeia_monograph_ref": "API Part-II, Vol. I, Monograph 10; AFI Part-I, 7:13",
+    "ingredients": [
+      {
+        "ingredient_id": "ing-sito-1",
+        "sanskrit_name": "Sitopala",
+        "botanical_entity_id": null,
+        "accepted_binomial": null,
+        "plant_part": "Processed Mineral/Sugar (Sugar Candy)",
+        "quantity_prescribed": "16 Parts",
+        "quantity_unit": "Part",
+        "ratio": 0.516,
+        "is_optional": false,
+        "notes": null
+      },
+      {
+        "ingredient_id": "ing-sito-2",
+        "sanskrit_name": "Vamshalochana",
+        "botanical_entity_id": null,
+        "accepted_binomial": null,
+        "plant_part": "Niryasa (Bamboo Manna exudate)",
+        "quantity_prescribed": "8 Parts",
+        "quantity_unit": "Part",
+        "ratio": 0.258,
+        "is_optional": false,
+        "notes": null
+      },
+      {
+        "ingredient_id": "ing-sito-3",
+        "sanskrit_name": "Pippali",
+        "botanical_entity_id": "bot-pippali",
+        "accepted_binomial": "Piper longum",
+        "plant_part": "Phala (Dried Fruiting Spike)",
+        "quantity_prescribed": "4 Parts",
+        "quantity_unit": "Part",
+        "ratio": 0.129,
+        "is_optional": false,
+        "notes": null
+      },
+      {
+        "ingredient_id": "ing-sito-4",
+        "sanskrit_name": "Ela",
+        "botanical_entity_id": "bot-ela",
+        "accepted_binomial": "Elettaria cardamomum",
+        "plant_part": "Beeja (Dried Seeds)",
+        "quantity_prescribed": "2 Parts",
+        "quantity_unit": "Part",
+        "ratio": 0.065,
+        "is_optional": false,
+        "notes": null
+      },
+      {
+        "ingredient_id": "ing-sito-5",
+        "sanskrit_name": "Twak",
+        "botanical_entity_id": "bot-twak",
+        "accepted_binomial": "Cinnamomum verum",
+        "plant_part": "Twak (Stem Bark)",
+        "quantity_prescribed": "1 Part",
+        "quantity_unit": "Part",
+        "ratio": 0.032,
+        "is_optional": false,
+        "notes": null
+      }
+    ],
+    "preparation_method": "All ingredients are finely powdered separately, passed through mesh 85, and mixed homogeneously in geometric proportions 16:8:4:2:1.",
+    "therapeutic_indications": [
+      "Kasa (Cough)",
+      "Shwasa (Dyspnoea/Asthma)",
+      "Mandagni (Impaired digestion)",
+      "Suptajihva (Numbness of tongue)",
+      "Parshvashula (Intercostal pain)",
+      "Jvara (Fever)"
+    ],
+    "reference_page": 96,
+    "volume": "API Part-II, Vol. I",
+    "edition_year": 2007,
+    "provenance_metadata": {
+      "statutory_authority": "PCIM&H, Ministry of Ayush",
+      "legal_basis": "Drugs and Cosmetics Act, 1940 Section 3(a)"
+    },
+    "quality_review_status": "APPROVED",
+    "extraction_date": "2026-11-04T12:19:29.761591+00:00",
+    "verifier_notes": "Classical proportional formulation: 16:8:4:2:1. Respiratory and pediatric standard."
+  },
+  {
+    "monograph_id": "form-sudarshana-churna",
+    "formulation_name_sanskrit": "सुदर्शन चूर्ण (Sudarśana Cūrṇa)",
+    "formulation_name_english": "Sudarshana Churna",
+    "dosage_form": "Churna (Fine Powder)",
+    "classical_source_treatise": "Bhaishajya Ratnavali, Jvaradhikara; First Schedule DCA 1940",
+    "pharmacopoeia_monograph_ref": "AFI Part-I, 7:26; API Part-II, Vol. II",
+    "ingredients": [
+      {
+        "ingredient_id": "ing-sud-1",
+        "sanskrit_name": "Kiratatikta",
+        "botanical_entity_id": "bot-katuki",
+        "accepted_binomial": "Picrorhiza kurroa",
+        "plant_part": "Panchanga (Whole Plant)",
+        "quantity_prescribed": "53 Parts",
+        "quantity_unit": "Part",
+        "ratio": 0.5,
+        "is_optional": false,
+        "notes": null
+      },
+      {
+        "ingredient_id": "ing-sud-2",
+        "sanskrit_name": "Haritaki",
+        "botanical_entity_id": "bot-haritaki",
+        "accepted_binomial": "Terminalia chebula",
+        "plant_part": "Phala Twak (Fruit pericarp)",
+        "quantity_prescribed": "1 Part",
+        "quantity_unit": "Part",
+        "ratio": 0.0094,
+        "is_optional": false,
+        "notes": null
+      },
+      {
+        "ingredient_id": "ing-sud-3",
+        "sanskrit_name": "Bibhitaki",
+        "botanical_entity_id": "bot-bibhitaki",
+        "accepted_binomial": "Terminalia bellirica",
+        "plant_part": "Phala Twak (Fruit pericarp)",
+        "quantity_prescribed": "1 Part",
+        "quantity_unit": "Part",
+        "ratio": 0.0094,
+        "is_optional": false,
+        "notes": null
+      },
+      {
+        "ingredient_id": "ing-sud-4",
+        "sanskrit_name": "Amalaki",
+        "botanical_entity_id": "bot-amalaki",
+        "accepted_binomial": "Phyllanthus emblica",
+        "plant_part": "Phala (Fruit pericarp)",
+        "quantity_prescribed": "1 Part",
+        "quantity_unit": "Part",
+        "ratio": 0.0094,
+        "is_optional": false,
+        "notes": null
+      },
+      {
+        "ingredient_id": "ing-sud-5",
+        "sanskrit_name": "Haridra",
+        "botanical_entity_id": "bot-daruharidra",
+        "accepted_binomial": "Berberis aristata (Candidate 1 of 2)",
+        "plant_part": "Kanda (Rhizome)",
+        "quantity_prescribed": "1 Part",
+        "quantity_unit": "Part",
+        "ratio": 0.0094,
+        "is_optional": false,
+        "notes": null
+      },
+      {
+        "ingredient_id": "ing-sud-6",
+        "sanskrit_name": "Daruharidra",
+        "botanical_entity_id": "bot-daruharidra",
+        "accepted_binomial": "Berberis aristata / Coscinium fenestratum (Multi-species divergence)",
+        "plant_part": "Kanda (Stem)",
+        "quantity_prescribed": "1 Part",
+        "quantity_unit": "Part",
+        "ratio": 0.0094,
+        "is_optional": false,
+        "notes": "Botanical ambiguity: Berberis aristata in North India vs Coscinium fenestratum in South India."
+      },
+      {
+        "ingredient_id": "ing-sud-7",
+        "sanskrit_name": "Katuki",
+        "botanical_entity_id": "bot-katuki",
+        "accepted_binomial": "Picrorhiza kurroa",
+        "plant_part": "Mula / Kanda (Rhizome)",
+        "quantity_prescribed": "1 Part",
+        "quantity_unit": "Part",
+        "ratio": 0.0094,
+        "is_optional": false,
+        "notes": null
+      },
+      {
+        "ingredient_id": "ing-sud-8",
+        "sanskrit_name": "Guduchi",
+        "botanical_entity_id": "bot-guduchi",
+        "accepted_binomial": "Tinospora cordifolia",
+        "plant_part": "Kanda (Stem)",
+        "quantity_prescribed": "1 Part",
+        "quantity_unit": "Part",
+        "ratio": 0.0094,
+        "is_optional": false,
+        "notes": null
+      },
+      {
+        "ingredient_id": "ing-sud-9",
+        "sanskrit_name": "Nimba",
+        "botanical_entity_id": "bot-nimba",
+        "accepted_binomial": "Azadirachta indica",
+        "plant_part": "Twak (Stem Bark)",
+        "quantity_prescribed": "1 Part",
+        "quantity_unit": "Part",
+        "ratio": 0.0094,
+        "is_optional": false,
+        "notes": null
+      }
+    ],
+    "preparation_method": "All 53 adjunct ingredients (each 1 part) are pulverized and combined with Kiratatikta equal to the total weight of all other ingredients combined (53 parts, 50% of formulation).",
+    "therapeutic_indications": [
+      "Sarvajvara (All types of fever)",
+      "Vishamajvara (Malaria / Intermittent fever)",
+      "Yakridvriddhi (Hepatomegaly)",
+      "Plihavriddhi (Splenomegaly)"
+    ],
+    "reference_page": 124,
+    "volume": "AFI Part-I",
+    "edition_year": 2003,
+    "provenance_metadata": {
+      "statutory_authority": "PCIM&H, Ministry of Ayush",
+      "legal_basis": "Drugs and Cosmetics Act, 1940 Section 3(a)"
+    },
+    "quality_review_status": "APPROVED",
+    "extraction_date": "2026-11-04T12:19:29.763279+00:00",
+    "verifier_notes": "Major antipyretic formulation. Kiratatikta is 50% by weight. Contains CITES-regulated Katuki and ambiguous Daruharidra."
+  },
+  {
+    "monograph_id": "form-pashanabhedadi-churna",
+    "formulation_name_sanskrit": "पाषाणभेदादि चूर्ण (Pāṣāṇabhedādi Cūrṇa)",
+    "formulation_name_english": "Pashanabhedadi Churna",
+    "dosage_form": "Churna (Fine Powder)",
+    "classical_source_treatise": "Bhaishajya Ratnavali, Ashmaryadhikara; First Schedule DCA 1940",
+    "pharmacopoeia_monograph_ref": "AFI Part-I, 7:8; API Part-II, Vol. II",
+    "ingredients": [
+      {
+        "ingredient_id": "ing-pash-1",
+        "sanskrit_name": "Pashanabheda",
+        "botanical_entity_id": "bot-pashanabheda",
+        "accepted_binomial": "Bergenia ciliata / Aerva lanata (Multi-species divergence)",
+        "plant_part": "Mula / Kanda (Rhizome / Root)",
+        "quantity_prescribed": "1 Part",
+        "quantity_unit": "Part",
+        "ratio": 0.25,
+        "is_optional": false,
+        "notes": "Botanical ambiguity: Bergenia ciliata in North India, Aerva lanata in South India."
+      },
+      {
+        "ingredient_id": "ing-pash-2",
+        "sanskrit_name": "Gokshura",
+        "botanical_entity_id": null,
+        "accepted_binomial": "Tribulus terrestris",
+        "plant_part": "Phala (Dried Fruit)",
+        "quantity_prescribed": "1 Part",
+        "quantity_unit": "Part",
+        "ratio": 0.25,
+        "is_optional": false,
+        "notes": null
+      },
+      {
+        "ingredient_id": "ing-pash-3",
+        "sanskrit_name": "Varuna",
+        "botanical_entity_id": null,
+        "accepted_binomial": "Crataeva nurvala",
+        "plant_part": "Twak (Stem Bark)",
+        "quantity_prescribed": "1 Part",
+        "quantity_unit": "Part",
+        "ratio": 0.25,
+        "is_optional": false,
+        "notes": null
+      },
+      {
+        "ingredient_id": "ing-pash-4",
+        "sanskrit_name": "Shunthi",
+        "botanical_entity_id": "bot-shunthi",
+        "accepted_binomial": "Zingiber officinale",
+        "plant_part": "Kanda (Rhizome)",
+        "quantity_prescribed": "1 Part",
+        "quantity_unit": "Part",
+        "ratio": 0.25,
+        "is_optional": false,
+        "notes": null
+      }
+    ],
+    "preparation_method": "Equal parts of clean, dried ingredients are powdered separately, passed through mesh 85, and blended into a homogeneous powder.",
+    "therapeutic_indications": [
+      "Ashmari (Renal / Urinary calculi)",
+      "Mutrakrichhra (Dysuria / Painful micturition)",
+      "Bastishula (Bladder pain)"
+    ],
+    "reference_page": 118,
+    "volume": "AFI Part-I",
+    "edition_year": 2003,
+    "provenance_metadata": {
+      "statutory_authority": "PCIM&H, Ministry of Ayush",
+      "legal_basis": "Drugs and Cosmetics Act, 1940 Section 3(a)"
+    },
+    "quality_review_status": "APPROVED",
+    "extraction_date": "2026-11-04T12:19:29.765254+00:00",
+    "verifier_notes": "Lithotriptic classical compound. Demonstrates Pashanabheda botanical ambiguity."
+  }
+]

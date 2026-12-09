@@ -1,0 +1,832 @@
+{
+  "version": "1.0.0",
+  "authority_hierarchy": {
+    "pharmacopoeial_authority": "Pharmacopoeia Commission for Indian Medicine & Homoeopathy (PCIM&H), Ministry of Ayush, Government of India",
+    "botanical_taxonomy_authority": "Botanical Survey of India (BSI), Ministry of Environment, Forest and Climate Change, Government of India",
+    "statutory_mandate": "Second Schedule of The Drugs and Cosmetics Act, 1940 and First Schedule recognized texts"
+  },
+  "governance_policy": {
+    "multi_species_ambiguity_rule": "Silently resolving ambiguous classical Sanskrit taxa to a single botanical binomial is strictly forbidden. When a classical name maps to multiple distinct species (e.g. Brahmi, Shankhapushpi, Daruharidra, Pashanabheda), the system must flag MULTI_SPECIES_AMBIGUOUS, enumerate all candidate species with botanical authorities, and require user clarification or safe abstention.",
+    "tkdl_exclusion_pledge": "No data in this taxonomy is obtained from or referenced to the confidential Traditional Knowledge Digital Library (TKDL). All records are grounded exclusively in public gazetted pharmacopoeias (API, AFI) and BSI checklists."
+  },
+  "entities": [
+    {
+      "entity_id": "bot-brahmi",
+      "sanskrit_name": "Brahmi",
+      "vernacular_name": "Water Hyssop / Indian Pennywort",
+      "accepted_botanical_binomial": null,
+      "botanical_family": "Plantaginaceae / Apiaceae (Divergent)",
+      "recognized_synonyms": [
+        "Brāhmī",
+        "Sarasvati",
+        "Kapotavanka",
+        "Somavalli",
+        "Jalaneemi",
+        "Brahmi booti",
+        "ബ്രാഹ്മി",
+        "ബ്രഹ്മി"
+      ],
+      "plant_part": ["Panchanga (Whole Plant)"],
+      "pcimh_source_ref": "API Part-I, Vol. II, pp. 25-27 (Bacopa monnieri); API Part-I, Vol. IV, pp. 61-63 (Centella asiatica under Mandukaparni)",
+      "bsi_source_ref": "BSI Flora of India Checklist: Bacopa monnieri (L.) Pennell; Centella asiatica (L.) Urb.",
+      "confidence_status": "High",
+      "ambiguity_status": "MULTI_SPECIES_AMBIGUOUS",
+      "candidate_species": [
+        {
+          "binomial": "Bacopa monnieri",
+          "authority": "(L.) Pennell",
+          "family": "Plantaginaceae",
+          "vernacular_names": ["Brahmi", "Jalbrahmi", "Water Hyssop", "Nirbrahmi"],
+          "accepted_sources": ["PCIM&H API Part-I Vol. II", "BSI Flora of India"],
+          "regional_trade_names": {
+            "North India / Bengal": "Recognized as primary classical Brahmi",
+            "Maharashtra": "Jalnavari / Brahmi"
+          },
+          "notes": "Official PCIM&H API Part-I monograph definition for Brahmi. Contains bacosides A and B."
+        },
+        {
+          "binomial": "Centella asiatica",
+          "authority": "(L.) Urb.",
+          "family": "Apiaceae",
+          "vernacular_names": ["Mandukaparni", "Gotu Kola", "Indian Pennywort", "Brahmi (Regional trade)"],
+          "accepted_sources": ["PCIM&H API Part-I Vol. IV (Mandukaparni)", "BSI Flora of India"],
+          "regional_trade_names": {
+            "Kerala / South India": "Frequently traded, labeled, and prepared as Brahmi",
+            "Assam": "Manimuni"
+          },
+          "notes": "Officially designated as Mandukaparni in API Part-I Vol. IV, but extensively used as Brahmi in South Indian and global commercial formulations. Contains asiaticoside and madecassoside."
+        }
+      ],
+      "verification_status": "VERIFIED_DUAL",
+      "notes": "Classical Medhya Rasayana. System must ask user whether formulation specifies Bacopa monnieri or Centella asiatica when analyzing claims or ABS approvals."
+    },
+    {
+      "entity_id": "bot-shankhapushpi",
+      "sanskrit_name": "Shankhapushpi",
+      "vernacular_name": "Shankhapushpi / Morning Glory Herb",
+      "accepted_botanical_binomial": null,
+      "botanical_family": "Convolvulaceae / Fabaceae (Divergent)",
+      "recognized_synonyms": [
+        "Śaṅkhapuṣpī",
+        "Mangalyakusuma",
+        "Ksheerapushpi",
+        "Kambumalini",
+        "Shankhavali"
+      ],
+      "plant_part": ["Panchanga (Whole Plant)"],
+      "pcimh_source_ref": "API Part-I, Vol. II, pp. 147-149 (Convolvulus pluricaulis Choisy)",
+      "bsi_source_ref": "BSI Flora of India: Convolvulus pluricaulis; Evolvulus alsinoides; Clitoria ternatea",
+      "confidence_status": "High",
+      "ambiguity_status": "MULTI_SPECIES_AMBIGUOUS",
+      "candidate_species": [
+        {
+          "binomial": "Convolvulus pluricaulis",
+          "authority": "Choisy",
+          "family": "Convolvulaceae",
+          "vernacular_names": ["Shankhapushpi", "Shankhavali", "Aparajit"],
+          "accepted_sources": ["PCIM&H API Part-I Vol. II", "BSI Flora of India"],
+          "regional_trade_names": {
+            "North India / Gujarat / Rajasthan": "Primary botanical source accepted in API Part-I Vol. II"
+          },
+          "notes": "Official PCIM&H standard for Shankhapushpi."
+        },
+        {
+          "binomial": "Evolvulus alsinoides",
+          "authority": "(L.) L.",
+          "family": "Convolvulaceae",
+          "vernacular_names": ["Vishnukranthi", "Shankhapushpi (South India)", "Little Glory"],
+          "accepted_sources": ["API Part-I Vol. IV (Vishnukranthi)", "BSI Flora of India"],
+          "regional_trade_names": {
+            "Tamil Nadu / Kerala / Karnataka": "Exclusively sourced as classical Shankhapushpi"
+          },
+          "notes": "Recognized in South Indian Ayurvedic traditions and Ayurvedic formulary texts under regional practice."
+        },
+        {
+          "binomial": "Clitoria ternatea",
+          "authority": "L.",
+          "family": "Fabaceae",
+          "vernacular_names": ["Aparajita", "Shankhapushpi (Kerala / Bengal)", "Butterfly Pea"],
+          "accepted_sources": ["API Part-I Vol. II (Aparajita)", "BSI Flora of India"],
+          "regional_trade_names": {
+            "Kerala": "White-flowered variety (Shweta Aparajita) used as Shankhapushpi"
+          },
+          "notes": "Classical synonym confusion due to conch-shaped floral structure (Shankha-akriti)."
+        }
+      ],
+      "verification_status": "VERIFIED_DUAL",
+      "notes": "Classical Medhya Rasayana. Prior-art and ABS checks must request species clarification across Convolvulus pluricaulis, Evolvulus alsinoides, and Clitoria ternatea."
+    },
+    {
+      "entity_id": "bot-daruharidra",
+      "sanskrit_name": "Daruharidra",
+      "vernacular_name": "Indian Barberry / Tree Turmeric",
+      "accepted_botanical_binomial": null,
+      "botanical_family": "Berberidaceae / Menispermaceae (Divergent)",
+      "recognized_synonyms": [
+        "Dāruharidrā",
+        "Darvi",
+        "Katankateri",
+        "Pachampacha",
+        "Daruhaldi"
+      ],
+      "plant_part": ["Kanda / Twak (Stem / Bark)"],
+      "pcimh_source_ref": "API Part-I, Vol. I, pp. 33-34 (Berberis aristata); API Part-I, Vol. IV, pp. 69-71 (Coscinium fenestratum under Maramanjal)",
+      "bsi_source_ref": "BSI Flora of India: Berberis aristata DC.; Coscinium fenestratum (Gaertn.) Colebr.",
+      "confidence_status": "High",
+      "ambiguity_status": "MULTI_SPECIES_AMBIGUOUS",
+      "candidate_species": [
+        {
+          "binomial": "Berberis aristata",
+          "authority": "DC.",
+          "family": "Berberidaceae",
+          "vernacular_names": ["Daruharidra", "Daruhaldi", "Indian Barberry", "Kashmal"],
+          "accepted_sources": ["PCIM&H API Part-I Vol. I", "BSI Flora of India"],
+          "regional_trade_names": {
+            "Himalayan Region / North India": "Standard stem wood and root bark source"
+          },
+          "notes": "Official PCIM&H standard for Daruharidra. High berberine content."
+        },
+        {
+          "binomial": "Coscinium fenestratum",
+          "authority": "(Gaertn.) Colebr.",
+          "family": "Menispermaceae",
+          "vernacular_names": ["Maramanjal", "Tree Turmeric", "False Calumba", "Darvi (South)"],
+          "accepted_sources": ["PCIM&H API Part-I Vol. IV", "BSI Flora of India", "IUCN Red List (Critically Endangered)"],
+          "regional_trade_names": {
+            "Western Ghats / South India": "Standard classical substitute for Daruharidra"
+          },
+          "notes": "Critically endangered species in India with strict NBA access and export controls."
+        }
+      ],
+      "verification_status": "VERIFIED_DUAL",
+      "notes": "Crucial distinction for ABS compliance: Coscinium fenestratum faces intense regulatory and conservation oversight compared to Berberis aristata."
+    },
+    {
+      "entity_id": "bot-vidanga",
+      "sanskrit_name": "Vidanga",
+      "vernacular_name": "False Black Pepper / Embelia Fruit",
+      "accepted_botanical_binomial": "Embelia ribes",
+      "botanical_family": "Primulaceae (formerly Myrsinaceae)",
+      "recognized_synonyms": [
+        "Viḍaṅga",
+        "Jantughna",
+        "Krimighna",
+        "Vellaka",
+        "Amogha",
+        "Baibidang",
+        "Vavding"
+      ],
+      "plant_part": ["Phala (Dried Mature Fruit)"],
+      "pcimh_source_ref": "API Part-I, Vol. I, pp. 123-124 (Embelia ribes Burm.f.)",
+      "bsi_source_ref": "BSI Flora of India: Embelia ribes Burm.f.; Embelia tsjeriam-cottam (Roem. & Schult.) A.DC.",
+      "confidence_status": "High",
+      "ambiguity_status": "MULTI_SPECIES_AMBIGUOUS",
+      "candidate_species": [
+        {
+          "binomial": "Embelia ribes",
+          "authority": "Burm.f.",
+          "family": "Primulaceae",
+          "vernacular_names": ["Vidanga", "Vaividang", "False Black Pepper"],
+          "accepted_sources": ["PCIM&H API Part-I Vol. I", "BSI Flora of India"],
+          "regional_trade_names": {
+            "National": "Official statutory pharmacopoeial standard"
+          },
+          "notes": "Official standard; vulnerable in wild habitats; high embelin content."
+        },
+        {
+          "binomial": "Embelia tsjeriam-cottam",
+          "authority": "(Roem. & Schult.) A.DC.",
+          "family": "Primulaceae",
+          "vernacular_names": ["Bhabhirang", "Vidanga substitute", "Cottam"],
+          "accepted_sources": ["BSI Flora of India", "PCIM&H Technical Notes"],
+          "regional_trade_names": {
+            "Central and Southern India": "Predominant commercial substitute in raw drug markets"
+          },
+          "notes": "Admitted commercial substitute due to acute shortage of Embelia ribes."
+        }
+      ],
+      "verification_status": "VERIFIED_DUAL",
+      "notes": "Classical anthelmintic (Krimighna). Common adulteration/substitution in raw drug markets."
+    },
+    {
+      "entity_id": "bot-pashanabheda",
+      "sanskrit_name": "Pashanabheda",
+      "vernacular_name": "Stone Breaker / Bergenia",
+      "accepted_botanical_binomial": null,
+      "botanical_family": "Saxifragaceae / Amaranthaceae (Divergent)",
+      "recognized_synonyms": [
+        "Pāṣāṇabheda",
+        "Ashmabhedaka",
+        "Shilagarbha",
+        "Nagabhid",
+        "Pakhanbhed"
+      ],
+      "plant_part": ["Mula / Kanda (Rhizome / Root)"],
+      "pcimh_source_ref": "API Part-I, Vol. I, pp. 91-92 (Bergenia ciliata); API Part-I, Vol. III, pp. 45-47 (Aerva lanata)",
+      "bsi_source_ref": "BSI Flora of India: Bergenia ciliata (Haw.) Sternb.; Aerva lanata (L.) Juss.",
+      "confidence_status": "High",
+      "ambiguity_status": "MULTI_SPECIES_AMBIGUOUS",
+      "candidate_species": [
+        {
+          "binomial": "Bergenia ciliata",
+          "authority": "(Haw.) Sternb.",
+          "family": "Saxifragaceae",
+          "vernacular_names": ["Pashanabheda", "Pakhanbhed", "Himalayan Bergenia"],
+          "accepted_sources": ["PCIM&H API Part-I Vol. I", "BSI Flora of India"],
+          "regional_trade_names": {
+            "North India / Himalayas": "Official standard in API Part-I Vol. I"
+          },
+          "notes": "High bergenin content; classical lithotriptic (Ashmarihara)."
+        },
+        {
+          "binomial": "Aerva lanata",
+          "authority": "(L.) Juss.",
+          "family": "Amaranthaceae",
+          "vernacular_names": ["Gorakhaganja", "Cherula", "Pashanabheda (South)"],
+          "accepted_sources": ["PCIM&H API Part-I Vol. III (Gorakshaganja)", "BSI Flora of India"],
+          "regional_trade_names": {
+            "Kerala / Tamil Nadu": "Widely used and dispensed as Pashanabheda"
+          },
+          "notes": "Established South Indian traditional botanical source."
+        }
+      ],
+      "verification_status": "VERIFIED_DUAL",
+      "notes": "Classical formulation constituent for urinary calculi (Ashmari). Multi-species divergence must be documented."
+    },
+    {
+      "entity_id": "bot-haritaki",
+      "sanskrit_name": "Haritaki",
+      "vernacular_name": "Chebulic Myrobalan / Harad",
+      "accepted_botanical_binomial": "Terminalia chebula",
+      "botanical_family": "Combretaceae",
+      "recognized_synonyms": [
+        "Harītakī",
+        "Abhaya",
+        "Pathya",
+        "Kayastha",
+        "Shiva",
+        "Chetaki",
+        "Vijaya",
+        "Harad",
+        "Kadukkai"
+      ],
+      "plant_part": ["Phala Twak (Pericarp of dried mature fruit)"],
+      "pcimh_source_ref": "API Part-I, Vol. I, pp. 47-48",
+      "bsi_source_ref": "BSI Flora of India, Vol. 9: Terminalia chebula Retz.",
+      "confidence_status": "High",
+      "ambiguity_status": "UNAMBIGUOUS",
+      "candidate_species": [
+        {
+          "binomial": "Terminalia chebula",
+          "authority": "Retz.",
+          "family": "Combretaceae",
+          "vernacular_names": ["Harad", "Haritaki", "Black Myrobalan", "Kadukkai", "Karakkaya"],
+          "accepted_sources": ["PCIM&H API Part-I Vol. I", "BSI Flora of India"],
+          "regional_trade_names": {
+            "National": "Terminalia chebula Retz."
+          },
+          "notes": "Foundational constituent of Triphala Churna. Rasayana."
+        }
+      ],
+      "verification_status": "VERIFIED_DUAL",
+      "notes": "Unambiguous botanical identity across PCIM&H and BSI."
+    },
+    {
+      "entity_id": "bot-bibhitaki",
+      "sanskrit_name": "Bibhitaki",
+      "vernacular_name": "Belliric Myrobalan / Baheda",
+      "accepted_botanical_binomial": "Terminalia bellirica",
+      "botanical_family": "Combretaceae",
+      "recognized_synonyms": [
+        "Vibhītakī",
+        "Bibhītaka",
+        "Aksha",
+        "Baheda",
+        "Kalidruma",
+        "Karshaphala",
+        "Thanikkay"
+      ],
+      "plant_part": ["Phala Twak (Pericarp of dried mature fruit)"],
+      "pcimh_source_ref": "API Part-I, Vol. I, pp. 27-28",
+      "bsi_source_ref": "BSI Flora of India, Vol. 9: Terminalia bellirica (Gaertn.) Roxb.",
+      "confidence_status": "High",
+      "ambiguity_status": "UNAMBIGUOUS",
+      "candidate_species": [
+        {
+          "binomial": "Terminalia bellirica",
+          "authority": "(Gaertn.) Roxb.",
+          "family": "Combretaceae",
+          "vernacular_names": ["Baheda", "Bibhitaki", "Belleric Myrobalan", "Thanikkay"],
+          "accepted_sources": ["PCIM&H API Part-I Vol. I", "BSI Flora of India"],
+          "regional_trade_names": {
+            "National": "Terminalia bellirica (Gaertn.) Roxb."
+          },
+          "notes": "Second constituent of Triphala Churna."
+        }
+      ],
+      "verification_status": "VERIFIED_DUAL",
+      "notes": "Unambiguous botanical identity."
+    },
+    {
+      "entity_id": "bot-amalaki",
+      "sanskrit_name": "Amalaki",
+      "vernacular_name": "Indian Gooseberry / Amla",
+      "accepted_botanical_binomial": "Phyllanthus emblica",
+      "botanical_family": "Phyllanthaceae (formerly Euphorbiaceae)",
+      "recognized_synonyms": [
+        "Āmalakī",
+        "Dhatri",
+        "Amritaphala",
+        "Vayastha",
+        "Amla",
+        "Aonla",
+        "Nellikkay"
+      ],
+      "plant_part": ["Phala (Fresh/Dried Fruit Pericarp)"],
+      "pcimh_source_ref": "API Part-I, Vol. I, pp. 5-6 (Phyllanthus emblica L. / Emblica officinalis Gaertn.)",
+      "bsi_source_ref": "BSI Flora of India: Phyllanthus emblica L. (syn. Emblica officinalis Gaertn.)",
+      "confidence_status": "High",
+      "ambiguity_status": "UNAMBIGUOUS",
+      "candidate_species": [
+        {
+          "binomial": "Phyllanthus emblica",
+          "authority": "L.",
+          "family": "Phyllanthaceae",
+          "vernacular_names": ["Amla", "Indian Gooseberry", "Nellikkay", "Amalaki"],
+          "accepted_sources": ["PCIM&H API Part-I Vol. I", "BSI Flora of India"],
+          "regional_trade_names": {
+            "National": "Phyllanthus emblica L."
+          },
+          "notes": "Botanical synonym Emblica officinalis Gaertn. is widely used in older literature; accepted name is Phyllanthus emblica L."
+        }
+      ],
+      "verification_status": "VERIFIED_DUAL",
+      "notes": "Third constituent of Triphala Churna. Richest classical source of Vitamin C and polyphenols."
+    },
+    {
+      "entity_id": "bot-shunthi",
+      "sanskrit_name": "Shunthi",
+      "vernacular_name": "Dried Ginger / Sonth",
+      "accepted_botanical_binomial": "Zingiber officinale",
+      "botanical_family": "Zingiberaceae",
+      "recognized_synonyms": [
+        "Śuṇṭhī",
+        "Sunthi",
+        "Nagara",
+        "Mahoushadha",
+        "Vishvabheshaja",
+        "Vishva",
+        "Sonth",
+        "Adrak (Dry)",
+        "Chukku"
+      ],
+      "plant_part": ["Ardraka / Shushka Kanda (Dried Rhizome)"],
+      "pcimh_source_ref": "API Part-I, Vol. I, pp. 103-104",
+      "bsi_source_ref": "BSI Flora of India: Zingiber officinale Roscoe",
+      "confidence_status": "High",
+      "ambiguity_status": "UNAMBIGUOUS",
+      "candidate_species": [
+        {
+          "binomial": "Zingiber officinale",
+          "authority": "Roscoe",
+          "family": "Zingiberaceae",
+          "vernacular_names": ["Sonth", "Dry Ginger", "Chukku", "Shunthi"],
+          "accepted_sources": ["PCIM&H API Part-I Vol. I", "BSI Flora of India"],
+          "regional_trade_names": {
+            "National": "Zingiber officinale Roscoe"
+          },
+          "notes": "First member of Trikatu Churna."
+        }
+      ],
+      "verification_status": "VERIFIED_DUAL",
+      "notes": "Unambiguous botanical identity."
+    },
+    {
+      "entity_id": "bot-maricha",
+      "sanskrit_name": "Maricha",
+      "vernacular_name": "Black Pepper / Kali Mirch",
+      "accepted_botanical_binomial": "Piper nigrum",
+      "botanical_family": "Piperaceae",
+      "recognized_synonyms": [
+        "Marica",
+        "Marīca",
+        "Vellaja",
+        "Krishna",
+        "Ushana",
+        "Golmirch",
+        "Kali Mirch",
+        "Kurumulaku"
+      ],
+      "plant_part": ["Phala (Dried Mature Fruit)"],
+      "pcimh_source_ref": "API Part-I, Vol. III, pp. 115-116",
+      "bsi_source_ref": "BSI Flora of India: Piper nigrum L.",
+      "confidence_status": "High",
+      "ambiguity_status": "UNAMBIGUOUS",
+      "candidate_species": [
+        {
+          "binomial": "Piper nigrum",
+          "authority": "L.",
+          "family": "Piperaceae",
+          "vernacular_names": ["Kali Mirch", "Black Pepper", "Kurumulaku"],
+          "accepted_sources": ["PCIM&H API Part-I Vol. III", "BSI Flora of India"],
+          "regional_trade_names": {
+            "National": "Piper nigrum L."
+          },
+          "notes": "Second member of Trikatu Churna. High piperine content."
+        }
+      ],
+      "verification_status": "VERIFIED_DUAL",
+      "notes": "Unambiguous botanical identity."
+    },
+    {
+      "entity_id": "bot-pippali",
+      "sanskrit_name": "Pippali",
+      "vernacular_name": "Long Pepper / Chhoti Pipal",
+      "accepted_botanical_binomial": "Piper longum",
+      "botanical_family": "Piperaceae",
+      "recognized_synonyms": [
+        "Pippalī",
+        "Magadhi",
+        "Kana",
+        "Vaidehi",
+        "Krishnatandula",
+        "Pipal",
+        "Thippali"
+      ],
+      "plant_part": ["Phala (Dried Fruiting Spike)"],
+      "pcimh_source_ref": "API Part-I, Vol. IV, pp. 91-92",
+      "bsi_source_ref": "BSI Flora of India: Piper longum L.",
+      "confidence_status": "High",
+      "ambiguity_status": "UNAMBIGUOUS",
+      "candidate_species": [
+        {
+          "binomial": "Piper longum",
+          "authority": "L.",
+          "family": "Piperaceae",
+          "vernacular_names": ["Pippali", "Long Pepper", "Chhoti Pipal", "Thippali"],
+          "accepted_sources": ["PCIM&H API Part-I Vol. IV", "BSI Flora of India"],
+          "regional_trade_names": {
+            "National": "Piper longum L."
+          },
+          "notes": "Third member of Trikatu Churna. Classical bioenhancer (Yogavahi)."
+        }
+      ],
+      "verification_status": "VERIFIED_DUAL",
+      "notes": "Unambiguous botanical identity."
+    },
+    {
+      "entity_id": "bot-ashwagandha",
+      "sanskrit_name": "Ashwagandha",
+      "vernacular_name": "Indian Ginseng / Winter Cherry",
+      "accepted_botanical_binomial": "Withania somnifera",
+      "botanical_family": "Solanaceae",
+      "recognized_synonyms": [
+        "Aśvagandhā",
+        "Hayagandha",
+        "Vajigandha",
+        "Varahakarni",
+        "Asgandh",
+        "Amukkara"
+      ],
+      "plant_part": ["Mula (Dried Root)"],
+      "pcimh_source_ref": "API Part-I, Vol. I, pp. 19-20",
+      "bsi_source_ref": "BSI Flora of India: Withania somnifera (L.) Dunal",
+      "confidence_status": "High",
+      "ambiguity_status": "UNAMBIGUOUS",
+      "candidate_species": [
+        {
+          "binomial": "Withania somnifera",
+          "authority": "(L.) Dunal",
+          "family": "Solanaceae",
+          "vernacular_names": ["Ashwagandha", "Asgandh", "Winter Cherry", "Amukkara"],
+          "accepted_sources": ["PCIM&H API Part-I Vol. I", "BSI Flora of India"],
+          "regional_trade_names": {
+            "National": "Withania somnifera (L.) Dunal"
+          },
+          "notes": "Contains withanolides. Major Balya and Rasayana herb."
+        }
+      ],
+      "verification_status": "VERIFIED_DUAL",
+      "notes": "Unambiguous botanical identity."
+    },
+    {
+      "entity_id": "bot-guduchi",
+      "sanskrit_name": "Guduchi",
+      "vernacular_name": "Heart-leaved Moonseed / Giloy",
+      "accepted_botanical_binomial": "Tinospora cordifolia",
+      "botanical_family": "Menispermaceae",
+      "recognized_synonyms": [
+        "Guḍūcī",
+        "Amrita",
+        "Chhinnaruha",
+        "Chakralakshanika",
+        "Giloy",
+        "Gurcha",
+        "Amrutavalli"
+      ],
+      "plant_part": ["Kanda (Dried Stem)"],
+      "pcimh_source_ref": "API Part-I, Vol. I, pp. 41-42",
+      "bsi_source_ref": "BSI Flora of India: Tinospora cordifolia (Willd.) Miers",
+      "confidence_status": "High",
+      "ambiguity_status": "UNAMBIGUOUS",
+      "candidate_species": [
+        {
+          "binomial": "Tinospora cordifolia",
+          "authority": "(Willd.) Miers",
+          "family": "Menispermaceae",
+          "vernacular_names": ["Giloy", "Guduchi", "Amrita", "Heart-leaved Moonseed"],
+          "accepted_sources": ["PCIM&H API Part-I Vol. I", "BSI Flora of India"],
+          "regional_trade_names": {
+            "National": "Tinospora cordifolia (Willd.) Miers"
+          },
+          "notes": "Classical Rasayana, Vayasthapana, and Jvarahara."
+        }
+      ],
+      "verification_status": "VERIFIED_DUAL",
+      "notes": "Unambiguous botanical identity."
+    },
+    {
+      "entity_id": "bot-tulasi",
+      "sanskrit_name": "Tulasi",
+      "vernacular_name": "Holy Basil / Sacred Basil",
+      "accepted_botanical_binomial": "Ocimum tenuiflorum",
+      "botanical_family": "Lamiaceae",
+      "recognized_synonyms": [
+        "Tulasī",
+        "Surasa",
+        "Bahumanjari",
+        "Gauri",
+        "Devadundubhi",
+        "Tulsi",
+        "Krishna Tulsi",
+        "Shyama Tulsi"
+      ],
+      "plant_part": ["Patra / Panchanga (Dried Aerial Parts / Leaves)"],
+      "pcimh_source_ref": "API Part-I, Vol. II, pp. 165-166 (Ocimum sanctum L. / Ocimum tenuiflorum L.)",
+      "bsi_source_ref": "BSI Flora of India: Ocimum tenuiflorum L. (syn. Ocimum sanctum L.)",
+      "confidence_status": "High",
+      "ambiguity_status": "UNAMBIGUOUS",
+      "candidate_species": [
+        {
+          "binomial": "Ocimum tenuiflorum",
+          "authority": "L.",
+          "family": "Lamiaceae",
+          "vernacular_names": ["Tulsi", "Holy Basil", "Krishna Tulsi"],
+          "accepted_sources": ["PCIM&H API Part-I Vol. II", "BSI Flora of India"],
+          "regional_trade_names": {
+            "National": "Ocimum tenuiflorum L. (syn. Ocimum sanctum L.)"
+          },
+          "notes": "Accepted botanical name under BSI and modern taxonomy is Ocimum tenuiflorum L."
+        }
+      ],
+      "verification_status": "VERIFIED_DUAL",
+      "notes": "Unambiguous botanical identity."
+    },
+    {
+      "entity_id": "bot-nimba",
+      "sanskrit_name": "Nimba",
+      "vernacular_name": "Neem Tree / Margosa",
+      "accepted_botanical_binomial": "Azadirachta indica",
+      "botanical_family": "Meliaceae",
+      "recognized_synonyms": [
+        "Pichumarda",
+        "Arishta",
+        "Hinguniryasa",
+        "Neem",
+        "Veppamaram"
+      ],
+      "plant_part": ["Twak / Patra / Beeja (Stem Bark / Leaves / Seeds)"],
+      "pcimh_source_ref": "API Part-I, Vol. II, pp. 129-130",
+      "bsi_source_ref": "BSI Flora of India: Azadirachta indica A.Juss.",
+      "confidence_status": "High",
+      "ambiguity_status": "UNAMBIGUOUS",
+      "candidate_species": [
+        {
+          "binomial": "Azadirachta indica",
+          "authority": "A.Juss.",
+          "family": "Meliaceae",
+          "vernacular_names": ["Neem", "Margosa", "Veppu"],
+          "accepted_sources": ["PCIM&H API Part-I Vol. II", "BSI Flora of India"],
+          "regional_trade_names": {
+            "National": "Azadirachta indica A.Juss."
+          },
+          "notes": "Classical Tikta Dravya; Kushtaghna and Krimighna."
+        }
+      ],
+      "verification_status": "VERIFIED_DUAL",
+      "notes": "Unambiguous botanical identity."
+    },
+    {
+      "entity_id": "bot-guggulu",
+      "sanskrit_name": "Guggulu",
+      "vernacular_name": "Indian Bdellium / Commiphora Gum",
+      "accepted_botanical_binomial": "Commiphora wightii",
+      "botanical_family": "Burseraceae",
+      "recognized_synonyms": [
+        "Guggul",
+        "Puram",
+        "Mahishaksha",
+        "Kaushika",
+        "Devadhupa"
+      ],
+      "plant_part": ["Niryasa (Oleo-gum-resin Exudate)"],
+      "pcimh_source_ref": "API Part-I, Vol. I, pp. 43-44 (Commiphora wightii (Arn.) Bhandari / Commiphora mukul Hook. ex Stocks)",
+      "bsi_source_ref": "BSI Flora of India: Commiphora wightii (Arn.) Bhandari",
+      "confidence_status": "High",
+      "ambiguity_status": "UNAMBIGUOUS",
+      "candidate_species": [
+        {
+          "binomial": "Commiphora wightii",
+          "authority": "(Arn.) Bhandari",
+          "family": "Burseraceae",
+          "vernacular_names": ["Guggulu", "Guggul", "Indian Bdellium"],
+          "accepted_sources": ["PCIM&H API Part-I Vol. I", "BSI Flora of India", "IUCN Red List (Critically Endangered)"],
+          "regional_trade_names": {
+            "National": "Commiphora wightii (Arn.) Bhandari"
+          },
+          "notes": "Critically endangered biological resource; special conservation and ABS compliance oversight."
+        }
+      ],
+      "verification_status": "VERIFIED_DUAL",
+      "notes": "Unambiguous botanical identity."
+    },
+    {
+      "entity_id": "bot-yashtimadhu",
+      "sanskrit_name": "Yashtimadhu",
+      "vernacular_name": "Liquorice / Mulethi",
+      "accepted_botanical_binomial": "Glycyrrhiza glabra",
+      "botanical_family": "Fabaceae",
+      "recognized_synonyms": [
+        "Yaṣṭimadhu",
+        "Madhuka",
+        "Klitaka",
+        "Jalasparsha",
+        "Mulethi",
+        "Jethimadh",
+        "Athimathuram"
+      ],
+      "plant_part": ["Mula / Stolon (Dried Root and Stolon)"],
+      "pcimh_source_ref": "API Part-I, Vol. I, pp. 127-128",
+      "bsi_source_ref": "BSI Flora of India: Glycyrrhiza glabra L.",
+      "confidence_status": "High",
+      "ambiguity_status": "UNAMBIGUOUS",
+      "candidate_species": [
+        {
+          "binomial": "Glycyrrhiza glabra",
+          "authority": "L.",
+          "family": "Fabaceae",
+          "vernacular_names": ["Mulethi", "Liquorice", "Licorice", "Athimathuram"],
+          "accepted_sources": ["PCIM&H API Part-I Vol. I", "BSI Flora of India"],
+          "regional_trade_names": {
+            "National": "Glycyrrhiza glabra L."
+          },
+          "notes": "Classical Kanthya, Varnya, and Rasayana herb."
+        }
+      ],
+      "verification_status": "VERIFIED_DUAL",
+      "notes": "Unambiguous botanical identity."
+    },
+    {
+      "entity_id": "bot-katuki",
+      "sanskrit_name": "Katuki",
+      "vernacular_name": "Picrorhiza / Kutki",
+      "accepted_botanical_binomial": "Picrorhiza kurroa",
+      "botanical_family": "Plantaginaceae (formerly Scrophulariaceae)",
+      "recognized_synonyms": [
+        "Kaṭukī",
+        "Tikta",
+        "Kutaki",
+        "Matsyashakla",
+        "Chakrangi",
+        "Karu"
+      ],
+      "plant_part": ["Mula / Kanda (Dried Rhizome and Root)"],
+      "pcimh_source_ref": "API Part-I, Vol. II, pp. 85-86",
+      "bsi_source_ref": "BSI Flora of India: Picrorhiza kurroa Royle ex Benth.",
+      "confidence_status": "High",
+      "ambiguity_status": "UNAMBIGUOUS",
+      "candidate_species": [
+        {
+          "binomial": "Picrorhiza kurroa",
+          "authority": "Royle ex Benth.",
+          "family": "Plantaginaceae",
+          "vernacular_names": ["Kutki", "Picrorhiza", "Karu"],
+          "accepted_sources": ["PCIM&H API Part-I Vol. II", "BSI Flora of India", "CITES Appendix II"],
+          "regional_trade_names": {
+            "National": "Picrorhiza kurroa Royle ex Benth."
+          },
+          "notes": "CITES Appendix II listed; strict export and ABS regulations apply."
+        }
+      ],
+      "verification_status": "VERIFIED_DUAL",
+      "notes": "Unambiguous botanical identity. High regulatory sensitivity."
+    },
+    {
+      "entity_id": "bot-vasaka",
+      "sanskrit_name": "Vasaka",
+      "vernacular_name": "Malabar Nut / Adhatoda",
+      "accepted_botanical_binomial": "Justicia adhatoda",
+      "botanical_family": "Acanthaceae",
+      "recognized_synonyms": [
+        "Vāsā",
+        "Vasa",
+        "Simhasya",
+        "Vajidanta",
+        "Arush",
+        "Adusa",
+        "Adhatoda"
+      ],
+      "plant_part": ["Patra (Dried Leaf)"],
+      "pcimh_source_ref": "API Part-I, Vol. I, pp. 121-122 (Adhatoda vasica Nees / Justicia adhatoda L.)",
+      "bsi_source_ref": "BSI Flora of India: Justicia adhatoda L. (syn. Adhatoda vasica Nees)",
+      "confidence_status": "High",
+      "ambiguity_status": "UNAMBIGUOUS",
+      "candidate_species": [
+        {
+          "binomial": "Justicia adhatoda",
+          "authority": "L.",
+          "family": "Acanthaceae",
+          "vernacular_names": ["Adusa", "Vasa", "Malabar Nut"],
+          "accepted_sources": ["PCIM&H API Part-I Vol. I", "BSI Flora of India"],
+          "regional_trade_names": {
+            "National": "Justicia adhatoda L. (syn. Adhatoda vasica Nees)"
+          },
+          "notes": "High vasicine content; classical bronchodilator for Kasa and Shwasa."
+        }
+      ],
+      "verification_status": "VERIFIED_DUAL",
+      "notes": "Unambiguous botanical identity."
+    },
+    {
+      "entity_id": "bot-shatavari",
+      "sanskrit_name": "Shatavari",
+      "vernacular_name": "Wild Asparagus / Shatavar",
+      "accepted_botanical_binomial": "Asparagus racemosus",
+      "botanical_family": "Asparagaceae (formerly Liliaceae)",
+      "recognized_synonyms": [
+        "Śatāvarī",
+        "Bahusuta",
+        "Atirasa",
+        "Shatapadi",
+        "Shatawari",
+        "Satavar"
+      ],
+      "plant_part": ["Mula (Tuberous Root)"],
+      "pcimh_source_ref": "API Part-I, Vol. IV, pp. 108-109",
+      "bsi_source_ref": "BSI Flora of India: Asparagus racemosus Willd.",
+      "confidence_status": "High",
+      "ambiguity_status": "UNAMBIGUOUS",
+      "candidate_species": [
+        {
+          "binomial": "Asparagus racemosus",
+          "authority": "Willd.",
+          "family": "Asparagaceae",
+          "vernacular_names": ["Shatavari", "Satavar", "Wild Asparagus"],
+          "accepted_sources": ["PCIM&H API Part-I Vol. IV", "BSI Flora of India"],
+          "regional_trade_names": {
+            "National": "Asparagus racemosus Willd."
+          },
+          "notes": "Contains shatavarins; classical Stanyajanana and Balya."
+        }
+      ],
+      "verification_status": "VERIFIED_DUAL",
+      "notes": "Unambiguous botanical identity."
+    },
+    {
+      "entity_id": "bot-hingu",
+      "sanskrit_name": "Hingu",
+      "vernacular_name": "Asafoetida / Heeng",
+      "accepted_botanical_binomial": "Ferula foetida",
+      "botanical_family": "Apiaceae",
+      "recognized_synonyms": [
+        "Ramatha",
+        "Sahsravedhi",
+        "Jatuka",
+        "Heeng",
+        "Hing",
+        "Asafoetida"
+      ],
+      "plant_part": ["Niryasa (Oleo-gum-resin)"],
+      "pcimh_source_ref": "API Part-I, Vol. I, pp. 49-50 (Ferula foetida St.-Lag. / Ferula assa-foetida L.)",
+      "bsi_source_ref": "BSI Flora of India: Ferula foetida St.-Lag.",
+      "confidence_status": "High",
+      "ambiguity_status": "UNAMBIGUOUS",
+      "candidate_species": [
+        {
+          "binomial": "Ferula foetida",
+          "authority": "St.-Lag.",
+          "family": "Apiaceae",
+          "vernacular_names": ["Heeng", "Asafoetida"],
+          "accepted_sources": ["PCIM&H API Part-I Vol. I", "BSI Flora of India"],
+          "regional_trade_names": {
+            "National": "Ferula foetida St.-Lag."
+          },
+          "notes": "Classical Deepana, Pachana, and Anulomana."
+        }
+      ],
+      "verification_status": "VERIFIED_DUAL",
+      "notes": "Unambiguous botanical identity."
+    }
+  ]
+}
+

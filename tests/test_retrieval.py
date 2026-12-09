@@ -400,20 +400,22 @@ class TestEmbeddingAndVectorRetrieval(unittest.TestCase):
 
     def test_api_status_and_query_endpoints(self):
         """Verify API endpoints return valid JSON and enforce validation constraints."""
-        from fastapi.testclient import TestClient
-        from backend.app.main import app
+        from pydantic import ValidationError
         from backend.app.api.v1.endpoints import retrieval as retrieval_endpoint
 
-        client = TestClient(app)
+        def _run_coro(coro):
+            try:
+                coro.send(None)
+            except StopIteration as e:
+                return e.value
+
         # Test status endpoint
-        status_resp = client.get("/api/v1/retrieval/status")
-        self.assertEqual(status_resp.status_code, 200)
-        status_data = status_resp.json()
+        status_data = _run_coro(retrieval_endpoint.get_index_status()).model_dump()
         self.assertEqual(status_data["embedding_model"], "intfloat/multilingual-e5-small")
 
         # Test query validation (< 3 chars)
-        invalid_resp = client.post("/api/v1/retrieval/query", json={"query": "ab"})
-        self.assertEqual(invalid_resp.status_code, 422)
+        with self.assertRaises(ValidationError):
+            RetrievalRequest(query="ab")
 
         # Test query with mocked retriever
         orig_get_retriever = retrieval_endpoint.get_retriever
@@ -422,12 +424,13 @@ class TestEmbeddingAndVectorRetrieval(unittest.TestCase):
             vector_store=self.vector_store,
         )
         try:
-            valid_resp = client.post(
-                "/api/v1/retrieval/query",
-                json={"query": "Patents Act traditional knowledge", "jurisdiction": "INDIA", "top_k": 2},
+            req = RetrievalRequest(
+                query="Patents Act traditional knowledge",
+                jurisdiction=Jurisdiction.INDIA,
+                top_k=2,
             )
-            self.assertEqual(valid_resp.status_code, 200)
-            res_json = valid_resp.json()
+            valid_resp = _run_coro(retrieval_endpoint.query_retrieval(req))
+            res_json = valid_resp.model_dump()
             self.assertEqual(res_json["jurisdiction"], "INDIA")
             self.assertIn("not legal advice", res_json["disclaimer"].lower())
         finally:

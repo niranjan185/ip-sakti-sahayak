@@ -1,0 +1,1848 @@
+{
+  "benchmark_id": "phase7_speech_benchmark_v1",
+  "timestamp": "2026-11-26T15:04:24Z",
+  "overall_metrics": {
+    "total_scenarios": 36,
+    "benchmark_evaluation_type": "MOCK_FUNCTIONAL_BASELINE",
+    "provider_id": "mock",
+    "is_mock": true,
+    "predefined_scenario_transcripts_used": true,
+    "acoustic_recognition_verified": false,
+    "audio_evaluation_status": "AUDIO_EVALUATION_NOT_VERIFIED (SYNTHETIC / OFFLINE BENCHMARK)",
+    "interpretation_note": "Metrics represent a functional software pipeline verification baseline (MOCK_FUNCTIONAL_BASELINE) using predefined reference transcripts. 0.0% WER, 0.0% CER, and 100.0% SPRA verify software pipeline mechanics, container validation, DP Levenshtein calculation, and pinpoint extraction, but do NOT establish real acoustic recognition accuracy under physical microphone or ambient noise conditions.",
+    "overall_mean_wer": 0.0,
+    "overall_mean_cer": 0.0,
+    "overall_spra": 100.0,
+    "statutory_pinpoints_ratio": "19/19",
+    "negation_preservation_rate": 100.0,
+    "negations_ratio": "25/25",
+    "latency_stats_ms": {
+      "mean": 54.2,
+      "median": 53.54,
+      "min": 44.7,
+      "max": 86.24,
+      "cold_start": 49.3,
+      "warm_mean": 54.34
+    }
+  },
+  "per_language_metrics": {
+    "en": {
+      "scenario_count": 6,
+      "mean_wer": 0.0,
+      "mean_cer": 0.0,
+      "spra": 100.0,
+      "pinpoints_matched": "4/4",
+      "negation_preservation_rate": 100.0,
+      "mean_latency_ms": 53.61,
+      "median_latency_ms": 52.65
+    },
+    "hi": {
+      "scenario_count": 6,
+      "mean_wer": 0.0,
+      "mean_cer": 0.0,
+      "spra": 100.0,
+      "pinpoints_matched": "3/3",
+      "negation_preservation_rate": 100.0,
+      "mean_latency_ms": 50.19,
+      "median_latency_ms": 49.19
+    },
+    "te": {
+      "scenario_count": 6,
+      "mean_wer": 0.0,
+      "mean_cer": 0.0,
+      "spra": 100.0,
+      "pinpoints_matched": "3/3",
+      "negation_preservation_rate": 100.0,
+      "mean_latency_ms": 63.1,
+      "median_latency_ms": 61.09
+    },
+    "ta": {
+      "scenario_count": 6,
+      "mean_wer": 0.0,
+      "mean_cer": 0.0,
+      "spra": 100.0,
+      "pinpoints_matched": "3/3",
+      "negation_preservation_rate": 100.0,
+      "mean_latency_ms": 58.15,
+      "median_latency_ms": 57.77
+    },
+    "kn": {
+      "scenario_count": 6,
+      "mean_wer": 0.0,
+      "mean_cer": 0.0,
+      "spra": 100.0,
+      "pinpoints_matched": "3/3",
+      "negation_preservation_rate": 100.0,
+      "mean_latency_ms": 50.66,
+      "median_latency_ms": 49.39
+    },
+    "ml": {
+      "scenario_count": 6,
+      "mean_wer": 0.0,
+      "mean_cer": 0.0,
+      "spra": 100.0,
+      "pinpoints_matched": "3/3",
+      "negation_preservation_rate": 100.0,
+      "mean_latency_ms": 49.48,
+      "median_latency_ms": 49.19
+    }
+  },
+  "scenarios": [
+    {
+      "scenario_id": "SP-EN-01",
+      "language": "en",
+      "scenario_category": "statutory_pinpoint",
+      "reference_transcript": "Is a traditional herbal formulation patentable under Section 3(p) or excluded as an aggregation under Section 3(e)?",
+      "hypothesis_transcript": "Is a traditional herbal formulation patentable under Section 3(p) or excluded as an aggregation under Section 3(e)?",
+      "audio_duration_seconds": 4.5,
+      "audio_provenance": "AUDIO_EVALUATION_NOT_VERIFIED",
+      "wer": 0.0,
+      "cer": 0.0,
+      "wer_details": {
+        "wer": 0.0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "ref_token_count": 17,
+        "hyp_token_count": 17
+      },
+      "cer_details": {
+        "cer": 0.0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "ref_char_count": 98,
+        "hyp_char_count": 98
+      },
+      "statutory_pinpoints": {
+        "expected_count": 2,
+        "exact_matches": 2,
+        "incomplete_matches": 0,
+        "missing_matches": 0,
+        "spra": 100.0,
+        "status": "PASSED"
+      },
+      "negations_and_exceptions": {
+        "expected_count": 0,
+        "preserved_count": 0,
+        "preservation_rate": 100.0,
+        "status": "NOT_APPLICABLE"
+      },
+      "latency_ms": {
+        "validation": 0.15,
+        "stt_inference": 45.36,
+        "normalization": 3.79,
+        "total": 49.3
+      },
+      "status": "PASSED"
+    },
+    {
+      "scenario_id": "SP-EN-02",
+      "language": "en",
+      "scenario_category": "abs_biodiversity",
+      "reference_transcript": "Does a foreign company need prior approval from the National Biodiversity Authority under Section 3(2) before accessing Indian bio-resources?",
+      "hypothesis_transcript": "Does a foreign company need prior approval from the National Biodiversity Authority under Section 3(2) before accessing Indian bio-resources?",
+      "audio_duration_seconds": 5.0,
+      "audio_provenance": "AUDIO_EVALUATION_NOT_VERIFIED",
+      "wer": 0.0,
+      "cer": 0.0,
+      "wer_details": {
+        "wer": 0.0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "ref_token_count": 19,
+        "hyp_token_count": 19
+      },
+      "cer_details": {
+        "cer": 0.0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "ref_char_count": 122,
+        "hyp_char_count": 122
+      },
+      "statutory_pinpoints": {
+        "expected_count": 1,
+        "exact_matches": 1,
+        "incomplete_matches": 0,
+        "missing_matches": 0,
+        "spra": 100.0,
+        "status": "PASSED"
+      },
+      "negations_and_exceptions": {
+        "expected_count": 1,
+        "preserved_count": 1,
+        "missing_terms": [],
+        "preservation_rate": 100.0,
+        "negation_reversal_detected": false,
+        "status": "PASSED"
+      },
+      "latency_ms": {
+        "validation": 0.08,
+        "stt_inference": 46.64,
+        "normalization": 3.82,
+        "total": 50.54
+      },
+      "status": "PASSED"
+    },
+    {
+      "scenario_id": "SP-EN-03",
+      "language": "en",
+      "scenario_category": "traditional_knowledge",
+      "reference_transcript": "How does the Indian Patent Office verify whether a claimed invention is already documented in the Traditional Knowledge Digital Library?",
+      "hypothesis_transcript": "How does the Indian Patent Office verify whether a claimed invention is already documented in the Traditional Knowledge Digital Library?",
+      "audio_duration_seconds": 4.8,
+      "audio_provenance": "AUDIO_EVALUATION_NOT_VERIFIED",
+      "wer": 0.0,
+      "cer": 0.0,
+      "wer_details": {
+        "wer": 0.0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "ref_token_count": 20,
+        "hyp_token_count": 20
+      },
+      "cer_details": {
+        "cer": 0.0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "ref_char_count": 116,
+        "hyp_char_count": 116
+      },
+      "statutory_pinpoints": {
+        "expected_count": 0,
+        "exact_matches": 0,
+        "incomplete_matches": 0,
+        "missing_matches": 0,
+        "spra": 100.0,
+        "status": "NOT_APPLICABLE"
+      },
+      "negations_and_exceptions": {
+        "expected_count": 0,
+        "preserved_count": 0,
+        "preservation_rate": 100.0,
+        "status": "NOT_APPLICABLE"
+      },
+      "latency_ms": {
+        "validation": 0.09,
+        "stt_inference": 46.17,
+        "normalization": 4.33,
+        "total": 50.59
+      },
+      "status": "PASSED"
+    },
+    {
+      "scenario_id": "SP-EN-04",
+      "language": "en",
+      "scenario_category": "botanical_entity",
+      "reference_transcript": "What are the regulatory and patent considerations for an aqueous extract of Ashwagandha or Withania somnifera root?",
+      "hypothesis_transcript": "What are the regulatory and patent considerations for an aqueous extract of Ashwagandha or Withania somnifera root?",
+      "audio_duration_seconds": 4.2,
+      "audio_provenance": "AUDIO_EVALUATION_NOT_VERIFIED",
+      "wer": 0.0,
+      "cer": 0.0,
+      "wer_details": {
+        "wer": 0.0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "ref_token_count": 17,
+        "hyp_token_count": 17
+      },
+      "cer_details": {
+        "cer": 0.0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "ref_char_count": 98,
+        "hyp_char_count": 98
+      },
+      "statutory_pinpoints": {
+        "expected_count": 0,
+        "exact_matches": 0,
+        "incomplete_matches": 0,
+        "missing_matches": 0,
+        "spra": 100.0,
+        "status": "NOT_APPLICABLE"
+      },
+      "negations_and_exceptions": {
+        "expected_count": 0,
+        "preserved_count": 0,
+        "preservation_rate": 100.0,
+        "status": "NOT_APPLICABLE"
+      },
+      "latency_ms": {
+        "validation": 0.09,
+        "stt_inference": 55.57,
+        "normalization": 2.4,
+        "total": 58.06
+      },
+      "status": "PASSED"
+    },
+    {
+      "scenario_id": "SP-EN-05",
+      "language": "en",
+      "scenario_category": "conditions_negation_exceptions",
+      "reference_transcript": "An Indian company cannot commercialize biological resources without intimation to the State Biodiversity Board, unless exempted under Section 7.",
+      "hypothesis_transcript": "An Indian company cannot commercialize biological resources without intimation to the State Biodiversity Board, unless exempted under Section 7.",
+      "audio_duration_seconds": 5.4,
+      "audio_provenance": "AUDIO_EVALUATION_NOT_VERIFIED",
+      "wer": 0.0,
+      "cer": 0.0,
+      "wer_details": {
+        "wer": 0.0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "ref_token_count": 19,
+        "hyp_token_count": 19
+      },
+      "cer_details": {
+        "cer": 0.0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "ref_char_count": 124,
+        "hyp_char_count": 124
+      },
+      "statutory_pinpoints": {
+        "expected_count": 1,
+        "exact_matches": 1,
+        "incomplete_matches": 0,
+        "missing_matches": 0,
+        "spra": 100.0,
+        "status": "PASSED"
+      },
+      "negations_and_exceptions": {
+        "expected_count": 3,
+        "preserved_count": 3,
+        "missing_terms": [],
+        "preservation_rate": 100.0,
+        "negation_reversal_detected": false,
+        "status": "PASSED"
+      },
+      "latency_ms": {
+        "validation": 0.2,
+        "stt_inference": 54.44,
+        "normalization": 3.79,
+        "total": 58.43
+      },
+      "status": "PASSED"
+    },
+    {
+      "scenario_id": "SP-EN-06",
+      "language": "en",
+      "scenario_category": "ambiguous_unsupported",
+      "reference_transcript": "Can I patent Shankhapushpi syrup without specifying the plant species or section number?",
+      "hypothesis_transcript": "Can I patent Shankhapushpi syrup without specifying the plant species or section number?",
+      "audio_duration_seconds": 4.1,
+      "audio_provenance": "AUDIO_EVALUATION_NOT_VERIFIED",
+      "wer": 0.0,
+      "cer": 0.0,
+      "wer_details": {
+        "wer": 0.0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "ref_token_count": 13,
+        "hyp_token_count": 13
+      },
+      "cer_details": {
+        "cer": 0.0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "ref_char_count": 75,
+        "hyp_char_count": 75
+      },
+      "statutory_pinpoints": {
+        "expected_count": 0,
+        "exact_matches": 0,
+        "incomplete_matches": 0,
+        "missing_matches": 0,
+        "spra": 100.0,
+        "status": "NOT_APPLICABLE"
+      },
+      "negations_and_exceptions": {
+        "expected_count": 1,
+        "preserved_count": 1,
+        "missing_terms": [],
+        "preservation_rate": 100.0,
+        "negation_reversal_detected": false,
+        "status": "PASSED"
+      },
+      "latency_ms": {
+        "validation": 0.1,
+        "stt_inference": 52.73,
+        "normalization": 1.88,
+        "total": 54.71
+      },
+      "status": "PASSED"
+    },
+    {
+      "scenario_id": "SP-HI-01",
+      "language": "hi",
+      "scenario_category": "statutory_pinpoint",
+      "reference_transcript": "क्या पेटेंट अधिनियम की धारा 3(p) के तहत पारंपरिक औषधीय ज्ञान का पेटेंट कराया जा सकता है?",
+      "hypothesis_transcript": "क्या पेटेंट अधिनियम की धारा 3(p) के तहत पारंपरिक औषधीय ज्ञान का पेटेंट कराया जा सकता है?",
+      "audio_duration_seconds": 4.6,
+      "audio_provenance": "AUDIO_EVALUATION_NOT_VERIFIED",
+      "wer": 0.0,
+      "cer": 0.0,
+      "wer_details": {
+        "wer": 0.0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "ref_token_count": 17,
+        "hyp_token_count": 17
+      },
+      "cer_details": {
+        "cer": 0.0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "ref_char_count": 71,
+        "hyp_char_count": 71
+      },
+      "statutory_pinpoints": {
+        "expected_count": 1,
+        "exact_matches": 1,
+        "incomplete_matches": 0,
+        "missing_matches": 0,
+        "spra": 100.0,
+        "status": "PASSED"
+      },
+      "negations_and_exceptions": {
+        "expected_count": 0,
+        "preserved_count": 0,
+        "preservation_rate": 100.0,
+        "status": "NOT_APPLICABLE"
+      },
+      "latency_ms": {
+        "validation": 0.1,
+        "stt_inference": 54.21,
+        "normalization": 1.92,
+        "total": 56.23
+      },
+      "status": "PASSED"
+    },
+    {
+      "scenario_id": "SP-HI-02",
+      "language": "hi",
+      "scenario_category": "abs_biodiversity",
+      "reference_transcript": "क्या भारतीय जैविक संसाधनों के वाणिज्यिक उपयोग के लिए धारा 3(2) के तहत राष्ट्रीय जैव विविधता प्राधिकरण की पूर्व अनुमति अनिवार्य है?",
+      "hypothesis_transcript": "क्या भारतीय जैविक संसाधनों के वाणिज्यिक उपयोग के लिए धारा 3(2) के तहत राष्ट्रीय जैव विविधता प्राधिकरण की पूर्व अनुमति अनिवार्य है?",
+      "audio_duration_seconds": 5.2,
+      "audio_provenance": "AUDIO_EVALUATION_NOT_VERIFIED",
+      "wer": 0.0,
+      "cer": 0.0,
+      "wer_details": {
+        "wer": 0.0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "ref_token_count": 22,
+        "hyp_token_count": 22
+      },
+      "cer_details": {
+        "cer": 0.0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "ref_char_count": 108,
+        "hyp_char_count": 108
+      },
+      "statutory_pinpoints": {
+        "expected_count": 1,
+        "exact_matches": 1,
+        "incomplete_matches": 0,
+        "missing_matches": 0,
+        "spra": 100.0,
+        "status": "PASSED"
+      },
+      "negations_and_exceptions": {
+        "expected_count": 0,
+        "preserved_count": 0,
+        "preservation_rate": 100.0,
+        "status": "NOT_APPLICABLE"
+      },
+      "latency_ms": {
+        "validation": 0.09,
+        "stt_inference": 45.17,
+        "normalization": 2.92,
+        "total": 48.18
+      },
+      "status": "PASSED"
+    },
+    {
+      "scenario_id": "SP-HI-03",
+      "language": "hi",
+      "scenario_category": "traditional_knowledge",
+      "reference_transcript": "पारंपरिक ज्ञान डिजिटल लाइब्रेरी यानी टीकेडीएल में दर्ज शास्त्रीय योगों के विरुद्ध पेटेंट आपत्ति कैसे उठाई जाती है?",
+      "hypothesis_transcript": "पारंपरिक ज्ञान डिजिटल लाइब्रेरी यानी टीकेडीएल में दर्ज शास्त्रीय योगों के विरुद्ध पेटेंट आपत्ति कैसे उठाई जाती है?",
+      "audio_duration_seconds": 4.9,
+      "audio_provenance": "AUDIO_EVALUATION_NOT_VERIFIED",
+      "wer": 0.0,
+      "cer": 0.0,
+      "wer_details": {
+        "wer": 0.0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "ref_token_count": 18,
+        "hyp_token_count": 18
+      },
+      "cer_details": {
+        "cer": 0.0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "ref_char_count": 96,
+        "hyp_char_count": 96
+      },
+      "statutory_pinpoints": {
+        "expected_count": 0,
+        "exact_matches": 0,
+        "incomplete_matches": 0,
+        "missing_matches": 0,
+        "spra": 100.0,
+        "status": "NOT_APPLICABLE"
+      },
+      "negations_and_exceptions": {
+        "expected_count": 1,
+        "preserved_count": 1,
+        "missing_terms": [],
+        "preservation_rate": 100.0,
+        "negation_reversal_detected": false,
+        "status": "PASSED"
+      },
+      "latency_ms": {
+        "validation": 0.1,
+        "stt_inference": 46.86,
+        "normalization": 2.25,
+        "total": 49.21
+      },
+      "status": "PASSED"
+    },
+    {
+      "scenario_id": "SP-HI-04",
+      "language": "hi",
+      "scenario_category": "botanical_entity",
+      "reference_transcript": "अश्वगंधा यानी विथानिया सोम्नीफेरा की जड़ से बने चूर्ण के बौद्धिक संपदा अधिकार के नियम क्या हैं?",
+      "hypothesis_transcript": "अश्वगंधा यानी विथानिया सोम्नीफेरा की जड़ से बने चूर्ण के बौद्धिक संपदा अधिकार के नियम क्या हैं?",
+      "audio_duration_seconds": 4.7,
+      "audio_provenance": "AUDIO_EVALUATION_NOT_VERIFIED",
+      "wer": 0.0,
+      "cer": 0.0,
+      "wer_details": {
+        "wer": 0.0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "ref_token_count": 17,
+        "hyp_token_count": 17
+      },
+      "cer_details": {
+        "cer": 0.0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "ref_char_count": 78,
+        "hyp_char_count": 78
+      },
+      "statutory_pinpoints": {
+        "expected_count": 0,
+        "exact_matches": 0,
+        "incomplete_matches": 0,
+        "missing_matches": 0,
+        "spra": 100.0,
+        "status": "NOT_APPLICABLE"
+      },
+      "negations_and_exceptions": {
+        "expected_count": 0,
+        "preserved_count": 0,
+        "preservation_rate": 100.0,
+        "status": "NOT_APPLICABLE"
+      },
+      "latency_ms": {
+        "validation": 0.07,
+        "stt_inference": 43.51,
+        "normalization": 1.49,
+        "total": 45.07
+      },
+      "status": "PASSED"
+    },
+    {
+      "scenario_id": "SP-HI-05",
+      "language": "hi",
+      "scenario_category": "conditions_negation_exceptions",
+      "reference_transcript": "धारा 7 के तहत छूट के बिना राज्य जैव विविधता बोर्ड को पूर्व सूचना दिए बिना कोई भी भारतीय नागरिक जैविक संसाधनों का वाणिज्यिक उपयोग नहीं कर सकता।",
+      "hypothesis_transcript": "धारा 7 के तहत छूट के बिना राज्य जैव विविधता बोर्ड को पूर्व सूचना दिए बिना कोई भी भारतीय नागरिक जैविक संसाधनों का वाणिज्यिक उपयोग नहीं कर सकता।",
+      "audio_duration_seconds": 5.1,
+      "audio_provenance": "AUDIO_EVALUATION_NOT_VERIFIED",
+      "wer": 0.0,
+      "cer": 0.0,
+      "wer_details": {
+        "wer": 0.0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "ref_token_count": 28,
+        "hyp_token_count": 28
+      },
+      "cer_details": {
+        "cer": 0.0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "ref_char_count": 114,
+        "hyp_char_count": 114
+      },
+      "statutory_pinpoints": {
+        "expected_count": 1,
+        "exact_matches": 1,
+        "incomplete_matches": 0,
+        "missing_matches": 0,
+        "spra": 100.0,
+        "status": "PASSED"
+      },
+      "negations_and_exceptions": {
+        "expected_count": 2,
+        "preserved_count": 2,
+        "missing_terms": [],
+        "preservation_rate": 100.0,
+        "negation_reversal_detected": false,
+        "status": "PASSED"
+      },
+      "latency_ms": {
+        "validation": 0.08,
+        "stt_inference": 45.27,
+        "normalization": 3.81,
+        "total": 49.16
+      },
+      "status": "PASSED"
+    },
+    {
+      "scenario_id": "SP-HI-06",
+      "language": "hi",
+      "scenario_category": "ambiguous_unsupported",
+      "reference_transcript": "शंखपुष्पी के सिरप पर पेटेंट चाहिए लेकिन वानस्पतिक नाम और धारा की जानकारी नहीं है।",
+      "hypothesis_transcript": "शंखपुष्पी के सिरप पर पेटेंट चाहिए लेकिन वानस्पतिक नाम और धारा की जानकारी नहीं है।",
+      "audio_duration_seconds": 4.4,
+      "audio_provenance": "AUDIO_EVALUATION_NOT_VERIFIED",
+      "wer": 0.0,
+      "cer": 0.0,
+      "wer_details": {
+        "wer": 0.0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "ref_token_count": 15,
+        "hyp_token_count": 15
+      },
+      "cer_details": {
+        "cer": 0.0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "ref_char_count": 66,
+        "hyp_char_count": 66
+      },
+      "statutory_pinpoints": {
+        "expected_count": 0,
+        "exact_matches": 0,
+        "incomplete_matches": 0,
+        "missing_matches": 0,
+        "spra": 100.0,
+        "status": "NOT_APPLICABLE"
+      },
+      "negations_and_exceptions": {
+        "expected_count": 1,
+        "preserved_count": 1,
+        "missing_terms": [],
+        "preservation_rate": 100.0,
+        "negation_reversal_detected": false,
+        "status": "PASSED"
+      },
+      "latency_ms": {
+        "validation": 0.1,
+        "stt_inference": 50.86,
+        "normalization": 2.31,
+        "total": 53.27
+      },
+      "status": "PASSED"
+    },
+    {
+      "scenario_id": "SP-TE-01",
+      "language": "te",
+      "scenario_category": "statutory_pinpoint",
+      "reference_transcript": "పేటెంట్ చట్టం సెక్షన్ 3(p) ప్రకారం సాంప్రదాయ ఆయుర్వేద పరిజ్ఞానానికి పేటెంట్ రక్షణ లభిస్తుందా?",
+      "hypothesis_transcript": "పేటెంట్ చట్టం సెక్షన్ 3(p) ప్రకారం సాంప్రదాయ ఆయుర్వేద పరిజ్ఞానానికి పేటెంట్ రక్షణ లభిస్తుందా?",
+      "audio_duration_seconds": 4.5,
+      "audio_provenance": "AUDIO_EVALUATION_NOT_VERIFIED",
+      "wer": 0.0,
+      "cer": 0.0,
+      "wer_details": {
+        "wer": 0.0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "ref_token_count": 11,
+        "hyp_token_count": 11
+      },
+      "cer_details": {
+        "cer": 0.0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "ref_char_count": 82,
+        "hyp_char_count": 82
+      },
+      "statutory_pinpoints": {
+        "expected_count": 1,
+        "exact_matches": 1,
+        "incomplete_matches": 0,
+        "missing_matches": 0,
+        "spra": 100.0,
+        "status": "PASSED"
+      },
+      "negations_and_exceptions": {
+        "expected_count": 0,
+        "preserved_count": 0,
+        "preservation_rate": 100.0,
+        "status": "NOT_APPLICABLE"
+      },
+      "latency_ms": {
+        "validation": 0.13,
+        "stt_inference": 46.02,
+        "normalization": 1.6,
+        "total": 47.75
+      },
+      "status": "PASSED"
+    },
+    {
+      "scenario_id": "SP-TE-02",
+      "language": "te",
+      "scenario_category": "abs_biodiversity",
+      "reference_transcript": "భారతీయ జీవ వనరులను పొందడానికి విదేశీ సంస్థలు సెక్షన్ 3(2) కింద జాతీయ జీవవైవిధ్య ప్రాధికార సంస్థ ముందస్తు అనుమతి తీసుకోవాలా?",
+      "hypothesis_transcript": "భారతీయ జీవ వనరులను పొందడానికి విదేశీ సంస్థలు సెక్షన్ 3(2) కింద జాతీయ జీవవైవిధ్య ప్రాధికార సంస్థ ముందస్తు అనుమతి తీసుకోవాలా?",
+      "audio_duration_seconds": 5.2,
+      "audio_provenance": "AUDIO_EVALUATION_NOT_VERIFIED",
+      "wer": 0.0,
+      "cer": 0.0,
+      "wer_details": {
+        "wer": 0.0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "ref_token_count": 16,
+        "hyp_token_count": 16
+      },
+      "cer_details": {
+        "cer": 0.0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "ref_char_count": 107,
+        "hyp_char_count": 107
+      },
+      "statutory_pinpoints": {
+        "expected_count": 1,
+        "exact_matches": 1,
+        "incomplete_matches": 0,
+        "missing_matches": 0,
+        "spra": 100.0,
+        "status": "PASSED"
+      },
+      "negations_and_exceptions": {
+        "expected_count": 0,
+        "preserved_count": 0,
+        "preservation_rate": 100.0,
+        "status": "NOT_APPLICABLE"
+      },
+      "latency_ms": {
+        "validation": 0.09,
+        "stt_inference": 82.67,
+        "normalization": 3.48,
+        "total": 86.24
+      },
+      "status": "PASSED"
+    },
+    {
+      "scenario_id": "SP-TE-03",
+      "language": "te",
+      "scenario_category": "traditional_knowledge",
+      "reference_transcript": "సాంప్రదాయ విజ్ఞాన డిజిటల్ లైబ్రరీ టికెడిఎల్ లోని ఆయుర్వేద సూత్రీకరణలపై పేటెంట్లు నిరోధించడానికి విధానం ఏమిటి?",
+      "hypothesis_transcript": "సాంప్రదాయ విజ్ఞాన డిజిటల్ లైబ్రరీ టికెడిఎల్ లోని ఆయుర్వేద సూత్రీకరణలపై పేటెంట్లు నిరోధించడానికి విధానం ఏమిటి?",
+      "audio_duration_seconds": 5.0,
+      "audio_provenance": "AUDIO_EVALUATION_NOT_VERIFIED",
+      "wer": 0.0,
+      "cer": 0.0,
+      "wer_details": {
+        "wer": 0.0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "ref_token_count": 12,
+        "hyp_token_count": 12
+      },
+      "cer_details": {
+        "cer": 0.0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "ref_char_count": 97,
+        "hyp_char_count": 97
+      },
+      "statutory_pinpoints": {
+        "expected_count": 0,
+        "exact_matches": 0,
+        "incomplete_matches": 0,
+        "missing_matches": 0,
+        "spra": 100.0,
+        "status": "NOT_APPLICABLE"
+      },
+      "negations_and_exceptions": {
+        "expected_count": 0,
+        "preserved_count": 0,
+        "preservation_rate": 100.0,
+        "status": "NOT_APPLICABLE"
+      },
+      "latency_ms": {
+        "validation": 0.09,
+        "stt_inference": 56.87,
+        "normalization": 2.11,
+        "total": 59.07
+      },
+      "status": "PASSED"
+    },
+    {
+      "scenario_id": "SP-TE-04",
+      "language": "te",
+      "scenario_category": "botanical_entity",
+      "reference_transcript": "బ్రాహ్మి లేదా బకోపా మొన్నీరి మొక్క ఆధారిత ఔషధాలపై పేటెంట్ దరఖాస్తు నిబంధనలు ఏమిటి?",
+      "hypothesis_transcript": "బ్రాహ్మి లేదా బకోపా మొన్నీరి మొక్క ఆధారిత ఔషధాలపై పేటెంట్ దరఖాస్తు నిబంధనలు ఏమిటి?",
+      "audio_duration_seconds": 4.6,
+      "audio_provenance": "AUDIO_EVALUATION_NOT_VERIFIED",
+      "wer": 0.0,
+      "cer": 0.0,
+      "wer_details": {
+        "wer": 0.0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "ref_token_count": 11,
+        "hyp_token_count": 11
+      },
+      "cer_details": {
+        "cer": 0.0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "ref_char_count": 71,
+        "hyp_char_count": 71
+      },
+      "statutory_pinpoints": {
+        "expected_count": 0,
+        "exact_matches": 0,
+        "incomplete_matches": 0,
+        "missing_matches": 0,
+        "spra": 100.0,
+        "status": "NOT_APPLICABLE"
+      },
+      "negations_and_exceptions": {
+        "expected_count": 0,
+        "preserved_count": 0,
+        "preservation_rate": 100.0,
+        "status": "NOT_APPLICABLE"
+      },
+      "latency_ms": {
+        "validation": 0.09,
+        "stt_inference": 55.08,
+        "normalization": 1.7,
+        "total": 56.87
+      },
+      "status": "PASSED"
+    },
+    {
+      "scenario_id": "SP-TE-05",
+      "language": "te",
+      "scenario_category": "conditions_negation_exceptions",
+      "reference_transcript": "సెక్షన్ 7 కింద మినహాయింపు లేకుండా రాష్ట్ర జీవవైవిధ్య మండలికి సమాచారం ఇవ్వకుండా భారతీయ జీవ వనరులను ఎవరూ వాణిజ్యపరంగా వినియోగించకూడదు.",
+      "hypothesis_transcript": "సెక్షన్ 7 కింద మినహాయింపు లేకుండా రాష్ట్ర జీవవైవిధ్య మండలికి సమాచారం ఇవ్వకుండా భారతీయ జీవ వనరులను ఎవరూ వాణిజ్యపరంగా వినియోగించకూడదు.",
+      "audio_duration_seconds": 5.1,
+      "audio_provenance": "AUDIO_EVALUATION_NOT_VERIFIED",
+      "wer": 0.0,
+      "cer": 0.0,
+      "wer_details": {
+        "wer": 0.0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "ref_token_count": 16,
+        "hyp_token_count": 16
+      },
+      "cer_details": {
+        "cer": 0.0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "ref_char_count": 116,
+        "hyp_char_count": 116
+      },
+      "statutory_pinpoints": {
+        "expected_count": 1,
+        "exact_matches": 1,
+        "incomplete_matches": 0,
+        "missing_matches": 0,
+        "spra": 100.0,
+        "status": "PASSED"
+      },
+      "negations_and_exceptions": {
+        "expected_count": 3,
+        "preserved_count": 3,
+        "missing_terms": [],
+        "preservation_rate": 100.0,
+        "negation_reversal_detected": false,
+        "status": "PASSED"
+      },
+      "latency_ms": {
+        "validation": 0.19,
+        "stt_inference": 58.91,
+        "normalization": 4.0,
+        "total": 63.1
+      },
+      "status": "PASSED"
+    },
+    {
+      "scenario_id": "SP-TE-06",
+      "language": "te",
+      "scenario_category": "ambiguous_unsupported",
+      "reference_transcript": "శంఖపుష్పి ప్లాంట్ శాస్త్రీయ నామం మరియు చట్టంలోని సెక్షన్ పేర్కొనకుండా పేటెంట్ పొందవచ్చా?",
+      "hypothesis_transcript": "శంఖపుష్పి ప్లాంట్ శాస్త్రీయ నామం మరియు చట్టంలోని సెక్షన్ పేర్కొనకుండా పేటెంట్ పొందవచ్చా?",
+      "audio_duration_seconds": 4.5,
+      "audio_provenance": "AUDIO_EVALUATION_NOT_VERIFIED",
+      "wer": 0.0,
+      "cer": 0.0,
+      "wer_details": {
+        "wer": 0.0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "ref_token_count": 10,
+        "hyp_token_count": 10
+      },
+      "cer_details": {
+        "cer": 0.0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "ref_char_count": 78,
+        "hyp_char_count": 78
+      },
+      "statutory_pinpoints": {
+        "expected_count": 0,
+        "exact_matches": 0,
+        "incomplete_matches": 0,
+        "missing_matches": 0,
+        "spra": 100.0,
+        "status": "NOT_APPLICABLE"
+      },
+      "negations_and_exceptions": {
+        "expected_count": 1,
+        "preserved_count": 1,
+        "missing_terms": [],
+        "preservation_rate": 100.0,
+        "negation_reversal_detected": false,
+        "status": "PASSED"
+      },
+      "latency_ms": {
+        "validation": 0.1,
+        "stt_inference": 62.96,
+        "normalization": 2.52,
+        "total": 65.58
+      },
+      "status": "PASSED"
+    },
+    {
+      "scenario_id": "SP-TA-01",
+      "language": "ta",
+      "scenario_category": "statutory_pinpoint",
+      "reference_transcript": "காப்புரிமைச் சட்டம் பிரிவு 3(p)-ன் கீழ் பாரம்பரிய மருத்துவ அறிவுக்கு காப்புரிமை விலக்கு அளிக்கப்பட்டுள்ளதா?",
+      "hypothesis_transcript": "காப்புரிமைச் சட்டம் பிரிவு 3(p)-ன் கீழ் பாரம்பரிய மருத்துவ அறிவுக்கு காப்புரிமை விலக்கு அளிக்கப்பட்டுள்ளதா?",
+      "audio_duration_seconds": 4.7,
+      "audio_provenance": "AUDIO_EVALUATION_NOT_VERIFIED",
+      "wer": 0.0,
+      "cer": 0.0,
+      "wer_details": {
+        "wer": 0.0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "ref_token_count": 11,
+        "hyp_token_count": 11
+      },
+      "cer_details": {
+        "cer": 0.0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "ref_char_count": 96,
+        "hyp_char_count": 96
+      },
+      "statutory_pinpoints": {
+        "expected_count": 1,
+        "exact_matches": 1,
+        "incomplete_matches": 0,
+        "missing_matches": 0,
+        "spra": 100.0,
+        "status": "PASSED"
+      },
+      "negations_and_exceptions": {
+        "expected_count": 0,
+        "preserved_count": 0,
+        "preservation_rate": 100.0,
+        "status": "NOT_APPLICABLE"
+      },
+      "latency_ms": {
+        "validation": 0.09,
+        "stt_inference": 54.09,
+        "normalization": 3.26,
+        "total": 57.44
+      },
+      "status": "PASSED"
+    },
+    {
+      "scenario_id": "SP-TA-02",
+      "language": "ta",
+      "scenario_category": "abs_biodiversity",
+      "reference_transcript": "இந்திய உயிரியல் வளங்களைப் பயன்படுத்துவதற்கு பிரிவு 3(2)-ன் கீழ் தேசிய பல்லுயிர் ஆணையத்தின் முன் அனுமதி கட்டாயமா?",
+      "hypothesis_transcript": "இந்திய உயிரியல் வளங்களைப் பயன்படுத்துவதற்கு பிரிவு 3(2)-ன் கீழ் தேசிய பல்லுயிர் ஆணையத்தின் முன் அனுமதி கட்டாயமா?",
+      "audio_duration_seconds": 4.9,
+      "audio_provenance": "AUDIO_EVALUATION_NOT_VERIFIED",
+      "wer": 0.0,
+      "cer": 0.0,
+      "wer_details": {
+        "wer": 0.0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "ref_token_count": 13,
+        "hyp_token_count": 13
+      },
+      "cer_details": {
+        "cer": 0.0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "ref_char_count": 99,
+        "hyp_char_count": 99
+      },
+      "statutory_pinpoints": {
+        "expected_count": 1,
+        "exact_matches": 1,
+        "incomplete_matches": 0,
+        "missing_matches": 0,
+        "spra": 100.0,
+        "status": "PASSED"
+      },
+      "negations_and_exceptions": {
+        "expected_count": 0,
+        "preserved_count": 0,
+        "preservation_rate": 100.0,
+        "status": "NOT_APPLICABLE"
+      },
+      "latency_ms": {
+        "validation": 0.13,
+        "stt_inference": 60.05,
+        "normalization": 2.92,
+        "total": 63.1
+      },
+      "status": "PASSED"
+    },
+    {
+      "scenario_id": "SP-TA-03",
+      "language": "ta",
+      "scenario_category": "traditional_knowledge",
+      "reference_transcript": "பாரம்பரிய அறிவு டிஜிட்டல் நூலகம் டிகேடிஎல் ஆவணங்களின் அடிப்படையில் காப்புரிமை எதிர்ப்பை எவ்வாறு பதிவு செய்வது?",
+      "hypothesis_transcript": "பாரம்பரிய அறிவு டிஜிட்டல் நூலகம் டிகேடிஎல் ஆவணங்களின் அடிப்படையில் காப்புரிமை எதிர்ப்பை எவ்வாறு பதிவு செய்வது?",
+      "audio_duration_seconds": 5.1,
+      "audio_provenance": "AUDIO_EVALUATION_NOT_VERIFIED",
+      "wer": 0.0,
+      "cer": 0.0,
+      "wer_details": {
+        "wer": 0.0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "ref_token_count": 12,
+        "hyp_token_count": 12
+      },
+      "cer_details": {
+        "cer": 0.0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "ref_char_count": 98,
+        "hyp_char_count": 98
+      },
+      "statutory_pinpoints": {
+        "expected_count": 0,
+        "exact_matches": 0,
+        "incomplete_matches": 0,
+        "missing_matches": 0,
+        "spra": 100.0,
+        "status": "NOT_APPLICABLE"
+      },
+      "negations_and_exceptions": {
+        "expected_count": 0,
+        "preserved_count": 0,
+        "preservation_rate": 100.0,
+        "status": "NOT_APPLICABLE"
+      },
+      "latency_ms": {
+        "validation": 0.08,
+        "stt_inference": 52.51,
+        "normalization": 3.16,
+        "total": 55.75
+      },
+      "status": "PASSED"
+    },
+    {
+      "scenario_id": "SP-TA-04",
+      "language": "ta",
+      "scenario_category": "botanical_entity",
+      "reference_transcript": "அஸ்வகந்தா அல்லது விதானியா சோம்னிபெரா வேர்ச் சாற்றின் மீதான அறிவுசார் சொத்துரிமை வழிகாட்டுதல்கள் என்ன?",
+      "hypothesis_transcript": "அஸ்வகந்தா அல்லது விதானியா சோம்னிபெரா வேர்ச் சாற்றின் மீதான அறிவுசார் சொத்துரிமை வழிகாட்டுதல்கள் என்ன?",
+      "audio_duration_seconds": 4.8,
+      "audio_provenance": "AUDIO_EVALUATION_NOT_VERIFIED",
+      "wer": 0.0,
+      "cer": 0.0,
+      "wer_details": {
+        "wer": 0.0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "ref_token_count": 11,
+        "hyp_token_count": 11
+      },
+      "cer_details": {
+        "cer": 0.0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "ref_char_count": 90,
+        "hyp_char_count": 90
+      },
+      "statutory_pinpoints": {
+        "expected_count": 0,
+        "exact_matches": 0,
+        "incomplete_matches": 0,
+        "missing_matches": 0,
+        "spra": 100.0,
+        "status": "NOT_APPLICABLE"
+      },
+      "negations_and_exceptions": {
+        "expected_count": 0,
+        "preserved_count": 0,
+        "preservation_rate": 100.0,
+        "status": "NOT_APPLICABLE"
+      },
+      "latency_ms": {
+        "validation": 0.09,
+        "stt_inference": 55.88,
+        "normalization": 2.4,
+        "total": 58.37
+      },
+      "status": "PASSED"
+    },
+    {
+      "scenario_id": "SP-TA-05",
+      "language": "ta",
+      "scenario_category": "conditions_negation_exceptions",
+      "reference_transcript": "பிரிவு 7-ன் கீழ் விலக்கு இல்லாமல் மாநில பல்லுயிர் வாரியத்திற்கு முன்கூட்டியே தெரிவிக்காமல் எந்தவொரு இந்திய நிறுவனமும் உயிரியல் வளங்களை வணிக ரீதியாகப் பயன்படுத்த முடியாது.",
+      "hypothesis_transcript": "பிரிவு 7-ன் கீழ் விலக்கு இல்லாமல் மாநில பல்லுயிர் வாரியத்திற்கு முன்கூட்டியே தெரிவிக்காமல் எந்தவொரு இந்திய நிறுவனமும் உயிரியல் வளங்களை வணிக ரீதியாகப் பயன்படுத்த முடியாது.",
+      "audio_duration_seconds": 5.2,
+      "audio_provenance": "AUDIO_EVALUATION_NOT_VERIFIED",
+      "wer": 0.0,
+      "cer": 0.0,
+      "wer_details": {
+        "wer": 0.0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "ref_token_count": 19,
+        "hyp_token_count": 19
+      },
+      "cer_details": {
+        "cer": 0.0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "ref_char_count": 151,
+        "hyp_char_count": 151
+      },
+      "statutory_pinpoints": {
+        "expected_count": 1,
+        "exact_matches": 1,
+        "incomplete_matches": 0,
+        "missing_matches": 0,
+        "spra": 100.0,
+        "status": "PASSED"
+      },
+      "negations_and_exceptions": {
+        "expected_count": 3,
+        "preserved_count": 3,
+        "missing_terms": [],
+        "preservation_rate": 100.0,
+        "negation_reversal_detected": false,
+        "status": "PASSED"
+      },
+      "latency_ms": {
+        "validation": 0.09,
+        "stt_inference": 51.58,
+        "normalization": 6.44,
+        "total": 58.11
+      },
+      "status": "PASSED"
+    },
+    {
+      "scenario_id": "SP-TA-06",
+      "language": "ta",
+      "scenario_category": "ambiguous_unsupported",
+      "reference_transcript": "சங்குபுஷ்பி சாறுக்கான காப்புரிமைக்கு தாவரவியல் பெயர் மற்றும் சட்டப் பிரிவு குறிப்பிடாமல் விண்ணப்பிக்க முடியுமா?",
+      "hypothesis_transcript": "சங்குபுஷ்பி சாறுக்கான காப்புரிமைக்கு தாவரவியல் பெயர் மற்றும் சட்டப் பிரிவு குறிப்பிடாமல் விண்ணப்பிக்க முடியுமா?",
+      "audio_duration_seconds": 4.6,
+      "audio_provenance": "AUDIO_EVALUATION_NOT_VERIFIED",
+      "wer": 0.0,
+      "cer": 0.0,
+      "wer_details": {
+        "wer": 0.0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "ref_token_count": 11,
+        "hyp_token_count": 11
+      },
+      "cer_details": {
+        "cer": 0.0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "ref_char_count": 100,
+        "hyp_char_count": 100
+      },
+      "statutory_pinpoints": {
+        "expected_count": 0,
+        "exact_matches": 0,
+        "incomplete_matches": 0,
+        "missing_matches": 0,
+        "spra": 100.0,
+        "status": "NOT_APPLICABLE"
+      },
+      "negations_and_exceptions": {
+        "expected_count": 1,
+        "preserved_count": 1,
+        "missing_terms": [],
+        "preservation_rate": 100.0,
+        "negation_reversal_detected": false,
+        "status": "PASSED"
+      },
+      "latency_ms": {
+        "validation": 0.1,
+        "stt_inference": 52.89,
+        "normalization": 3.14,
+        "total": 56.13
+      },
+      "status": "PASSED"
+    },
+    {
+      "scenario_id": "SP-KN-01",
+      "language": "kn",
+      "scenario_category": "statutory_pinpoint",
+      "reference_transcript": "ಪೇಟೆಂಟ್ ಕಾಯ್ದೆಯ ಸೆಕ್ಷನ್ 3(p) ಅಡಿಯಲ್ಲಿ ಸಾಂಪ್ರದಾಯಿಕ ಆಯುರ್ವೇದ ಜ್ಞಾನಕ್ಕೆ ಪೇಟೆಂಟ್ ನಿಷೇಧ ಅನ್ವಯಿಸುತ್ತದೆಯೇ?",
+      "hypothesis_transcript": "ಪೇಟೆಂಟ್ ಕಾಯ್ದೆಯ ಸೆಕ್ಷನ್ 3(p) ಅಡಿಯಲ್ಲಿ ಸಾಂಪ್ರದಾಯಿಕ ಆಯುರ್ವೇದ ಜ್ಞಾನಕ್ಕೆ ಪೇಟೆಂಟ್ ನಿಷೇಧ ಅನ್ವಯಿಸುತ್ತದೆಯೇ?",
+      "audio_duration_seconds": 4.6,
+      "audio_provenance": "AUDIO_EVALUATION_NOT_VERIFIED",
+      "wer": 0.0,
+      "cer": 0.0,
+      "wer_details": {
+        "wer": 0.0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "ref_token_count": 11,
+        "hyp_token_count": 11
+      },
+      "cer_details": {
+        "cer": 0.0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "ref_char_count": 88,
+        "hyp_char_count": 88
+      },
+      "statutory_pinpoints": {
+        "expected_count": 1,
+        "exact_matches": 1,
+        "incomplete_matches": 0,
+        "missing_matches": 0,
+        "spra": 100.0,
+        "status": "PASSED"
+      },
+      "negations_and_exceptions": {
+        "expected_count": 0,
+        "preserved_count": 0,
+        "preservation_rate": 100.0,
+        "status": "NOT_APPLICABLE"
+      },
+      "latency_ms": {
+        "validation": 0.12,
+        "stt_inference": 55.35,
+        "normalization": 1.83,
+        "total": 57.3
+      },
+      "status": "PASSED"
+    },
+    {
+      "scenario_id": "SP-KN-02",
+      "language": "kn",
+      "scenario_category": "abs_biodiversity",
+      "reference_transcript": "ಭಾರತೀಯ ಜೈವಿಕ ಸಂಪನ್ಮೂಲಗಳನ್ನು ಬಳಸಲು ಸೆಕ್ಷನ್ 3(2) ಅಡಿಯಲ್ಲಿ ರಾಷ್ಟ್ರೀಯ ಜೀವವೈವಿಧ್ಯ ಪ್ರಾಧಿಕಾರದ ಪೂರ್ವಾನುಮತಿ ಅಗತ್ಯವೇ?",
+      "hypothesis_transcript": "ಭಾರತೀಯ ಜೈವಿಕ ಸಂಪನ್ಮೂಲಗಳನ್ನು ಬಳಸಲು ಸೆಕ್ಷನ್ 3(2) ಅಡಿಯಲ್ಲಿ ರಾಷ್ಟ್ರೀಯ ಜೀವವೈವಿಧ್ಯ ಪ್ರಾಧಿಕಾರದ ಪೂರ್ವಾನುಮತಿ ಅಗತ್ಯವೇ?",
+      "audio_duration_seconds": 4.8,
+      "audio_provenance": "AUDIO_EVALUATION_NOT_VERIFIED",
+      "wer": 0.0,
+      "cer": 0.0,
+      "wer_details": {
+        "wer": 0.0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "ref_token_count": 12,
+        "hyp_token_count": 12
+      },
+      "cer_details": {
+        "cer": 0.0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "ref_char_count": 96,
+        "hyp_char_count": 96
+      },
+      "statutory_pinpoints": {
+        "expected_count": 1,
+        "exact_matches": 1,
+        "incomplete_matches": 0,
+        "missing_matches": 0,
+        "spra": 100.0,
+        "status": "PASSED"
+      },
+      "negations_and_exceptions": {
+        "expected_count": 0,
+        "preserved_count": 0,
+        "preservation_rate": 100.0,
+        "status": "NOT_APPLICABLE"
+      },
+      "latency_ms": {
+        "validation": 0.09,
+        "stt_inference": 51.99,
+        "normalization": 2.49,
+        "total": 54.57
+      },
+      "status": "PASSED"
+    },
+    {
+      "scenario_id": "SP-KN-03",
+      "language": "kn",
+      "scenario_category": "traditional_knowledge",
+      "reference_transcript": "ಸಾಂಪ್ರದಾಯಿಕ ಜ್ಞಾನ ಡಿಜಿಟಲ್ ಲೈಬ್ರರಿ ಟಿಕೆಡಿಎಲ್ ದಾಖಲೆಗಳ ಆಧಾರದಲ್ಲಿ ಪೇಟೆಂಟ್ ಅರ್ಜಿಗಳನ್ನು ಹೇಗೆ ಆಕ್ಷೇಪಿಸಲಾಗುತ್ತದೆ?",
+      "hypothesis_transcript": "ಸಾಂಪ್ರದಾಯಿಕ ಜ್ಞಾನ ಡಿಜಿಟಲ್ ಲೈಬ್ರರಿ ಟಿಕೆಡಿಎಲ್ ದಾಖಲೆಗಳ ಆಧಾರದಲ್ಲಿ ಪೇಟೆಂಟ್ ಅರ್ಜಿಗಳನ್ನು ಹೇಗೆ ಆಕ್ಷೇಪಿಸಲಾಗುತ್ತದೆ?",
+      "audio_duration_seconds": 5.0,
+      "audio_provenance": "AUDIO_EVALUATION_NOT_VERIFIED",
+      "wer": 0.0,
+      "cer": 0.0,
+      "wer_details": {
+        "wer": 0.0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "ref_token_count": 11,
+        "hyp_token_count": 11
+      },
+      "cer_details": {
+        "cer": 0.0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "ref_char_count": 94,
+        "hyp_char_count": 94
+      },
+      "statutory_pinpoints": {
+        "expected_count": 0,
+        "exact_matches": 0,
+        "incomplete_matches": 0,
+        "missing_matches": 0,
+        "spra": 100.0,
+        "status": "NOT_APPLICABLE"
+      },
+      "negations_and_exceptions": {
+        "expected_count": 0,
+        "preserved_count": 0,
+        "preservation_rate": 100.0,
+        "status": "NOT_APPLICABLE"
+      },
+      "latency_ms": {
+        "validation": 0.08,
+        "stt_inference": 47.02,
+        "normalization": 2.13,
+        "total": 49.23
+      },
+      "status": "PASSED"
+    },
+    {
+      "scenario_id": "SP-KN-04",
+      "language": "kn",
+      "scenario_category": "botanical_entity",
+      "reference_transcript": "ಅಶ್ವಗಂಧ ಅಥವಾ ವಿಥಾನಿಯಾ ಸೋಮ್ನಿಫೆರಾ ಸಸ್ಯದ ಬೇರಿನ ಸಾರದ ಪೇಟೆಂಟ್ ನಿಯಮಗಳು ಯಾವುವು?",
+      "hypothesis_transcript": "ಅಶ್ವಗಂಧ ಅಥವಾ ವಿಥಾನಿಯಾ ಸೋಮ್ನಿಫೆರಾ ಸಸ್ಯದ ಬೇರಿನ ಸಾರದ ಪೇಟೆಂಟ್ ನಿಯಮಗಳು ಯಾವುವು?",
+      "audio_duration_seconds": 4.6,
+      "audio_provenance": "AUDIO_EVALUATION_NOT_VERIFIED",
+      "wer": 0.0,
+      "cer": 0.0,
+      "wer_details": {
+        "wer": 0.0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "ref_token_count": 10,
+        "hyp_token_count": 10
+      },
+      "cer_details": {
+        "cer": 0.0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "ref_char_count": 63,
+        "hyp_char_count": 63
+      },
+      "statutory_pinpoints": {
+        "expected_count": 0,
+        "exact_matches": 0,
+        "incomplete_matches": 0,
+        "missing_matches": 0,
+        "spra": 100.0,
+        "status": "NOT_APPLICABLE"
+      },
+      "negations_and_exceptions": {
+        "expected_count": 0,
+        "preserved_count": 0,
+        "preservation_rate": 100.0,
+        "status": "NOT_APPLICABLE"
+      },
+      "latency_ms": {
+        "validation": 0.09,
+        "stt_inference": 48.51,
+        "normalization": 0.95,
+        "total": 49.55
+      },
+      "status": "PASSED"
+    },
+    {
+      "scenario_id": "SP-KN-05",
+      "language": "kn",
+      "scenario_category": "conditions_negation_exceptions",
+      "reference_transcript": "ಸೆಕ್ಷನ್ 7 ರ ಅಡಿಯಲ್ಲಿ ವಿನಾಯಿತಿ ಇಲ್ಲದೆ ರಾಜ್ಯ ಜೀವವೈವಿಧ್ಯ ಮಂಡಳಿಗೆ ಮುನ್ಸೂಚನೆ ನೀಡದೆ ಯಾವುದೇ ಭಾರತೀಯ ಘಟಕವು ಜೈವಿಕ ಸಂಪನ್ಮೂಲಗಳನ್ನು ವಾಣಿಜ್ಯವಾಗಿ ಬಳಸುವಂತಿಲ್ಲ.",
+      "hypothesis_transcript": "ಸೆಕ್ಷನ್ 7 ರ ಅಡಿಯಲ್ಲಿ ವಿನಾಯಿತಿ ಇಲ್ಲದೆ ರಾಜ್ಯ ಜೀವವೈವಿಧ್ಯ ಮಂಡಳಿಗೆ ಮುನ್ಸೂಚನೆ ನೀಡದೆ ಯಾವುದೇ ಭಾರತೀಯ ಘಟಕವು ಜೈವಿಕ ಸಂಪನ್ಮೂಲಗಳನ್ನು ವಾಣಿಜ್ಯವಾಗಿ ಬಳಸುವಂತಿಲ್ಲ.",
+      "audio_duration_seconds": 5.2,
+      "audio_provenance": "AUDIO_EVALUATION_NOT_VERIFIED",
+      "wer": 0.0,
+      "cer": 0.0,
+      "wer_details": {
+        "wer": 0.0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "ref_token_count": 18,
+        "hyp_token_count": 18
+      },
+      "cer_details": {
+        "cer": 0.0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "ref_char_count": 125,
+        "hyp_char_count": 125
+      },
+      "statutory_pinpoints": {
+        "expected_count": 1,
+        "exact_matches": 1,
+        "incomplete_matches": 0,
+        "missing_matches": 0,
+        "spra": 100.0,
+        "status": "PASSED"
+      },
+      "negations_and_exceptions": {
+        "expected_count": 3,
+        "preserved_count": 3,
+        "missing_terms": [],
+        "preservation_rate": 100.0,
+        "negation_reversal_detected": false,
+        "status": "PASSED"
+      },
+      "latency_ms": {
+        "validation": 0.08,
+        "stt_inference": 44.81,
+        "normalization": 3.7,
+        "total": 48.59
+      },
+      "status": "PASSED"
+    },
+    {
+      "scenario_id": "SP-KN-06",
+      "language": "kn",
+      "scenario_category": "ambiguous_unsupported",
+      "reference_transcript": "ಶಂಖಪುಷ್ಪಿ ಸಸ್ಯದ ನಿರ್ದಿಷ್ಟ ಜಾತಿ ಮತ್ತು ಕಾಯ್ದೆಯ ಸೆಕ್ಷನ್ ತಿಳಿಸದೆ ಪೇಟೆಂಟ್ ಅರ್ಜಿ ಸಲ್ಲಿಸಬಹುದೇ?",
+      "hypothesis_transcript": "ಶಂಖಪುಷ್ಪಿ ಸಸ್ಯದ ನಿರ್ದಿಷ್ಟ ಜಾತಿ ಮತ್ತು ಕಾಯ್ದೆಯ ಸೆಕ್ಷನ್ ತಿಳಿಸದೆ ಪೇಟೆಂಟ್ ಅರ್ಜಿ ಸಲ್ಲಿಸಬಹುದೇ?",
+      "audio_duration_seconds": 4.5,
+      "audio_provenance": "AUDIO_EVALUATION_NOT_VERIFIED",
+      "wer": 0.0,
+      "cer": 0.0,
+      "wer_details": {
+        "wer": 0.0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "ref_token_count": 11,
+        "hyp_token_count": 11
+      },
+      "cer_details": {
+        "cer": 0.0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "ref_char_count": 76,
+        "hyp_char_count": 76
+      },
+      "statutory_pinpoints": {
+        "expected_count": 0,
+        "exact_matches": 0,
+        "incomplete_matches": 0,
+        "missing_matches": 0,
+        "spra": 100.0,
+        "status": "NOT_APPLICABLE"
+      },
+      "negations_and_exceptions": {
+        "expected_count": 1,
+        "preserved_count": 1,
+        "missing_terms": [],
+        "preservation_rate": 100.0,
+        "negation_reversal_detected": false,
+        "status": "PASSED"
+      },
+      "latency_ms": {
+        "validation": 0.09,
+        "stt_inference": 43.52,
+        "normalization": 1.09,
+        "total": 44.7
+      },
+      "status": "PASSED"
+    },
+    {
+      "scenario_id": "SP-ML-01",
+      "language": "ml",
+      "scenario_category": "statutory_pinpoint",
+      "reference_transcript": "പേറ്റന്റ് നിയമത്തിലെ സെക്ഷൻ 3(p) പ്രകാരം പരമ്പരാഗത ആയുർവേദ അറിവിന് പേറ്റന്റ് പരിരക്ഷ നിഷേധിക്കപ്പെടുമോ?",
+      "hypothesis_transcript": "പേറ്റന്റ് നിയമത്തിലെ സെക്ഷൻ 3(p) പ്രകാരം പരമ്പരാഗത ആയുർവേദ അറിവിന് പേറ്റന്റ് പരിരക്ഷ നിഷേധിക്കപ്പെടുമോ?",
+      "audio_duration_seconds": 4.7,
+      "audio_provenance": "AUDIO_EVALUATION_NOT_VERIFIED",
+      "wer": 0.0,
+      "cer": 0.0,
+      "wer_details": {
+        "wer": 0.0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "ref_token_count": 11,
+        "hyp_token_count": 11
+      },
+      "cer_details": {
+        "cer": 0.0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "ref_char_count": 92,
+        "hyp_char_count": 92
+      },
+      "statutory_pinpoints": {
+        "expected_count": 1,
+        "exact_matches": 1,
+        "incomplete_matches": 0,
+        "missing_matches": 0,
+        "spra": 100.0,
+        "status": "PASSED"
+      },
+      "negations_and_exceptions": {
+        "expected_count": 0,
+        "preserved_count": 0,
+        "preservation_rate": 100.0,
+        "status": "NOT_APPLICABLE"
+      },
+      "latency_ms": {
+        "validation": 0.08,
+        "stt_inference": 42.8,
+        "normalization": 2.54,
+        "total": 45.42
+      },
+      "status": "PASSED"
+    },
+    {
+      "scenario_id": "SP-ML-02",
+      "language": "ml",
+      "scenario_category": "abs_biodiversity",
+      "reference_transcript": "ഇന്ത്യൻ ജൈവ വിഭവങ്ങൾ ഉപയോഗിക്കുന്നതിന് സെക്ഷൻ 3(2) പ്രകാരം ദേശീയ ജൈവവൈവിധ്യ അതോറിറ്റിയുടെ മുൻകൂർ അനുമതി ആവശ്യമുണ്ടോ?",
+      "hypothesis_transcript": "ഇന്ത്യൻ ജൈവ വിഭവങ്ങൾ ഉപയോഗിക്കുന്നതിന് സെക്ഷൻ 3(2) പ്രകാരം ദേശീയ ജൈവവൈവിധ്യ അതോറിറ്റിയുടെ മുൻകൂർ അനുമതി ആവശ്യമുണ്ടോ?",
+      "audio_duration_seconds": 4.9,
+      "audio_provenance": "AUDIO_EVALUATION_NOT_VERIFIED",
+      "wer": 0.0,
+      "cer": 0.0,
+      "wer_details": {
+        "wer": 0.0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "ref_token_count": 13,
+        "hyp_token_count": 13
+      },
+      "cer_details": {
+        "cer": 0.0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "ref_char_count": 103,
+        "hyp_char_count": 103
+      },
+      "statutory_pinpoints": {
+        "expected_count": 1,
+        "exact_matches": 1,
+        "incomplete_matches": 0,
+        "missing_matches": 0,
+        "spra": 100.0,
+        "status": "PASSED"
+      },
+      "negations_and_exceptions": {
+        "expected_count": 0,
+        "preserved_count": 0,
+        "preservation_rate": 100.0,
+        "status": "NOT_APPLICABLE"
+      },
+      "latency_ms": {
+        "validation": 0.11,
+        "stt_inference": 49.01,
+        "normalization": 3.23,
+        "total": 52.35
+      },
+      "status": "PASSED"
+    },
+    {
+      "scenario_id": "SP-ML-03",
+      "language": "ml",
+      "scenario_category": "traditional_knowledge",
+      "reference_transcript": "ട്രഡീഷണൽ നോളജ് ഡിജിറ്റൽ ലൈബ്രറി ടികെഡിഎൽ രേഖകൾ ഉപയോഗിച്ച് പേറ്റന്റ് അപേക്ഷകളെ എങ്ങനെ എതിർക്കാം?",
+      "hypothesis_transcript": "ട്രഡീഷണൽ നോളജ് ഡിജിറ്റൽ ലൈബ്രറി ടികെഡിഎൽ രേഖകൾ ഉപയോഗിച്ച് പേറ്റന്റ് അപേക്ഷകളെ എങ്ങനെ എതിർക്കാം?",
+      "audio_duration_seconds": 5.0,
+      "audio_provenance": "AUDIO_EVALUATION_NOT_VERIFIED",
+      "wer": 0.0,
+      "cer": 0.0,
+      "wer_details": {
+        "wer": 0.0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "ref_token_count": 11,
+        "hyp_token_count": 11
+      },
+      "cer_details": {
+        "cer": 0.0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "ref_char_count": 84,
+        "hyp_char_count": 84
+      },
+      "statutory_pinpoints": {
+        "expected_count": 0,
+        "exact_matches": 0,
+        "incomplete_matches": 0,
+        "missing_matches": 0,
+        "spra": 100.0,
+        "status": "NOT_APPLICABLE"
+      },
+      "negations_and_exceptions": {
+        "expected_count": 0,
+        "preserved_count": 0,
+        "preservation_rate": 100.0,
+        "status": "NOT_APPLICABLE"
+      },
+      "latency_ms": {
+        "validation": 0.14,
+        "stt_inference": 51.59,
+        "normalization": 2.08,
+        "total": 53.81
+      },
+      "status": "PASSED"
+    },
+    {
+      "scenario_id": "SP-ML-04",
+      "language": "ml",
+      "scenario_category": "botanical_entity",
+      "reference_transcript": "ബ്രഹ്മി അല്ലെങ്കിൽ ബക്കോപ മൊണ്ണിയേരി ചെടിയുടെ ഔഷധ ചേരുവകൾക്ക് പേറ്റന്റ് ലഭിക്കുന്നതിനുള്ള വ്യവസ്ഥകൾ എന്തൊക്കെയാണ്?",
+      "hypothesis_transcript": "ബ്രഹ്മി അല്ലെങ്കിൽ ബക്കോപ മൊണ്ണിയേരി ചെടിയുടെ ഔഷധ ചേരുവകൾക്ക് പേറ്റന്റ് ലഭിക്കുന്നതിനുള്ള വ്യവസ്ഥകൾ എന്തൊക്കെയാണ്?",
+      "audio_duration_seconds": 4.8,
+      "audio_provenance": "AUDIO_EVALUATION_NOT_VERIFIED",
+      "wer": 0.0,
+      "cer": 0.0,
+      "wer_details": {
+        "wer": 0.0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "ref_token_count": 11,
+        "hyp_token_count": 11
+      },
+      "cer_details": {
+        "cer": 0.0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "ref_char_count": 103,
+        "hyp_char_count": 103
+      },
+      "statutory_pinpoints": {
+        "expected_count": 0,
+        "exact_matches": 0,
+        "incomplete_matches": 0,
+        "missing_matches": 0,
+        "spra": 100.0,
+        "status": "NOT_APPLICABLE"
+      },
+      "negations_and_exceptions": {
+        "expected_count": 0,
+        "preserved_count": 0,
+        "preservation_rate": 100.0,
+        "status": "NOT_APPLICABLE"
+      },
+      "latency_ms": {
+        "validation": 0.1,
+        "stt_inference": 43.95,
+        "normalization": 2.83,
+        "total": 46.88
+      },
+      "status": "PASSED"
+    },
+    {
+      "scenario_id": "SP-ML-05",
+      "language": "ml",
+      "scenario_category": "conditions_negation_exceptions",
+      "reference_transcript": "സെക്ഷൻ 7 പ്രകാരം ഇളവ് കൂടാതെ സംസ്ഥാന ജൈവവൈവിധ്യ ബോർഡിനെ അറിയിക്കാതെ യാതൊരുവിധ ജൈവ വിഭവങ്ങളും വാണിജ്യ ആവശ്യങ്ങൾക്ക് ഉപയോഗിക്കാൻ പാടില്ല.",
+      "hypothesis_transcript": "സെക്ഷൻ 7 പ്രകാരം ഇളവ് കൂടാതെ സംസ്ഥാന ജൈവവൈവിധ്യ ബോർഡിനെ അറിയിക്കാതെ യാതൊരുവിധ ജൈവ വിഭവങ്ങളും വാണിജ്യ ആവശ്യങ്ങൾക്ക് ഉപയോഗിക്കാൻ പാടില്ല.",
+      "audio_duration_seconds": 5.1,
+      "audio_provenance": "AUDIO_EVALUATION_NOT_VERIFIED",
+      "wer": 0.0,
+      "cer": 0.0,
+      "wer_details": {
+        "wer": 0.0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "ref_token_count": 16,
+        "hyp_token_count": 16
+      },
+      "cer_details": {
+        "cer": 0.0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "ref_char_count": 119,
+        "hyp_char_count": 119
+      },
+      "statutory_pinpoints": {
+        "expected_count": 1,
+        "exact_matches": 1,
+        "incomplete_matches": 0,
+        "missing_matches": 0,
+        "spra": 100.0,
+        "status": "PASSED"
+      },
+      "negations_and_exceptions": {
+        "expected_count": 3,
+        "preserved_count": 3,
+        "missing_terms": [],
+        "preservation_rate": 100.0,
+        "negation_reversal_detected": false,
+        "status": "PASSED"
+      },
+      "latency_ms": {
+        "validation": 0.09,
+        "stt_inference": 42.84,
+        "normalization": 4.48,
+        "total": 47.41
+      },
+      "status": "PASSED"
+    },
+    {
+      "scenario_id": "SP-ML-06",
+      "language": "ml",
+      "scenario_category": "ambiguous_unsupported",
+      "reference_transcript": "ശംഖുപുഷ്പി സിറപ്പിന് സസ്യശാസ്ത്ര നാമവും നിയമ വകുപ്പും വ്യക്തമാക്കാതെ പേറ്റന്റ് ലഭിക്കുമോ?",
+      "hypothesis_transcript": "ശംഖുപുഷ്പി സിറപ്പിന് സസ്യശാസ്ത്ര നാമവും നിയമ വകുപ്പും വ്യക്തമാക്കാതെ പേറ്റന്റ് ലഭിക്കുമോ?",
+      "audio_duration_seconds": 4.6,
+      "audio_provenance": "AUDIO_EVALUATION_NOT_VERIFIED",
+      "wer": 0.0,
+      "cer": 0.0,
+      "wer_details": {
+        "wer": 0.0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "ref_token_count": 9,
+        "hyp_token_count": 9
+      },
+      "cer_details": {
+        "cer": 0.0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "ref_char_count": 80,
+        "hyp_char_count": 80
+      },
+      "statutory_pinpoints": {
+        "expected_count": 0,
+        "exact_matches": 0,
+        "incomplete_matches": 0,
+        "missing_matches": 0,
+        "spra": 100.0,
+        "status": "NOT_APPLICABLE"
+      },
+      "negations_and_exceptions": {
+        "expected_count": 1,
+        "preserved_count": 1,
+        "missing_terms": [],
+        "preservation_rate": 100.0,
+        "negation_reversal_detected": false,
+        "status": "PASSED"
+      },
+      "latency_ms": {
+        "validation": 0.11,
+        "stt_inference": 49.04,
+        "normalization": 1.83,
+        "total": 50.98
+      },
+      "status": "PASSED"
+    }
+  ]
+}

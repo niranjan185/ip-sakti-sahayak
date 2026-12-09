@@ -7,7 +7,7 @@ transparent traceability across retrieved structural chunks.
 from typing import List, Optional
 from pydantic import BaseModel, Field
 
-from backend.app.core.constants import Jurisdiction, LEGAL_DISCLAIMER
+from backend.app.core.constants import Jurisdiction, JurisdictionMode, LEGAL_DISCLAIMER
 from backend.app.schemas.legal_document import LegalDocumentChunkMetadata
 
 
@@ -28,9 +28,9 @@ class RetrievedChunk(BaseModel):
 class RetrievalRequest(BaseModel):
     """Incoming retrieval request payload."""
     query: str = Field(..., min_length=3, description="Search query in natural language or legal terms")
-    jurisdiction: Jurisdiction = Field(
-        default=Jurisdiction.INDIA,
-        description="Target legal jurisdiction for partitioned search ('INDIA' or 'INTERNATIONAL')"
+    jurisdiction: JurisdictionMode = Field(
+        default=JurisdictionMode.INDIA,
+        description="Target legal jurisdiction for partitioned search ('INDIA', 'INTERNATIONAL', or 'COMPARATIVE')"
     )
     top_k: int = Field(default=5, ge=1, le=50, description="Maximum number of relevant chunks to retrieve")
     document_id_filter: Optional[str] = Field(default=None, description="Optional filter by canonical document_id")
@@ -39,15 +39,29 @@ class RetrievalRequest(BaseModel):
         default=None,
         description="Optional preliminary product category for category-conditioned soft retrieval routing"
     )
+    query_language: Optional[str] = Field(
+        default=None,
+        description="Optional ISO-639-1 language code or 'auto' for cross-lingual retrieval"
+    )
+    retrieval_strategy: Optional[str] = Field(
+        default=None,
+        description="Optional cross-lingual retrieval strategy override ('original_only', 'projected_only', 'dual_pool_merged', 'dual_pool_reranked')"
+    )
 
 
 class RetrievalResponse(BaseModel):
     """Structured response containing ranked retrieved chunks and statutory disclaimer."""
     query: str = Field(..., description="Original search query")
-    jurisdiction: Jurisdiction = Field(..., description="Jurisdiction partition applied")
+    jurisdiction: JurisdictionMode = Field(..., description="Jurisdiction partition applied")
     total_retrieved: int = Field(..., description="Number of chunks retrieved")
     chunks: List[RetrievedChunk] = Field(default_factory=list, description="Ranked retrieved chunks")
+    india_chunks: List[RetrievedChunk] = Field(default_factory=list, description="Retrieved Indian chunks in comparative mode")
+    international_chunks: List[RetrievedChunk] = Field(default_factory=list, description="Retrieved International chunks in comparative mode")
     disclaimer: str = Field(default=LEGAL_DISCLAIMER, description="Mandatory non-legal-advice disclaimer")
+    bilingual_projection: Optional[dict] = Field(
+        default=None,
+        description="Optional diagnostic summary of cross-lingual projection anchors and detected language"
+    )
 
 
 class IndexingRequest(BaseModel):

@@ -1,0 +1,2313 @@
+{
+  "benchmark_timestamp": "2026-11-07T13:34:26.746594+00:00",
+  "total_evaluated_cases": 25,
+  "vector_baseline_metrics": {
+    "clean_pinpoint_citation_rate_pct": 100.0,
+    "jurisdiction_isolation_rate_pct": 100.0,
+    "abstention_accuracy_pct": 92.0,
+    "statutory_grounding_rate_pct": 32.0,
+    "avg_latency_ms": 290.63,
+    "max_latency_ms": 3733.04,
+    "min_latency_ms": 93.21,
+    "synthetic_citations_count": 0
+  },
+  "hybrid_canary_metrics": {
+    "clean_pinpoint_citation_rate_pct": 100.0,
+    "jurisdiction_isolation_rate_pct": 100.0,
+    "abstention_accuracy_pct": 96.0,
+    "statutory_grounding_rate_pct": 32.0,
+    "avg_latency_ms": 737.2,
+    "max_latency_ms": 3888.62,
+    "min_latency_ms": 333.29,
+    "synthetic_citations_count": 0
+  },
+  "cross_mode_comparisons": {
+    "mean_latency_overhead_ms": 446.57,
+    "jurisdiction_contamination_count": 0,
+    "hallucination_claim_count": 0,
+    "unsupported_claim_count": 0,
+    "fail_open_reliability_pct": 100.0
+  },
+  "cases": [
+    {
+      "case_id": "AQ-01",
+      "domain": "India Patents",
+      "query": "Which provision of the Patents Act excludes traditional knowledge from patentability?",
+      "jurisdiction": "INDIA",
+      "expected_section": "Section 3(p)",
+      "vector_baseline": {
+        "success": true,
+        "retrieval_mode": "VECTOR_ONLY",
+        "fallback_reason": null,
+        "admitted_evidence_count": 5,
+        "latency_ms": 130.61,
+        "citations_count": 3,
+        "citations": [
+          {
+            "document_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc",
+            "section_ref": "Section 3(p)",
+            "version_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-v1",
+            "formatted_ref": "[Ref: doc-73b5bf10_b04e_4f45_abef_87ff117315dc | Section 3(p) | doc-73b5bf10_b04e_4f45_abef_87ff117315dc-v1]",
+            "authority": "Legislative Department, Ministry of Law and Justice, Government of India",
+            "jurisdiction": "INDIA"
+          },
+          {
+            "document_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc",
+            "section_ref": "Section 4",
+            "version_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-v1",
+            "formatted_ref": "[Ref: doc-73b5bf10_b04e_4f45_abef_87ff117315dc | Section 4 | doc-73b5bf10_b04e_4f45_abef_87ff117315dc-v1]",
+            "authority": "Legislative Department, Ministry of Law and Justice, Government of India",
+            "jurisdiction": "INDIA"
+          },
+          {
+            "document_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc",
+            "section_ref": "Section 101(b)",
+            "version_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-v1",
+            "formatted_ref": "[Ref: doc-73b5bf10_b04e_4f45_abef_87ff117315dc | Section 101(b) | doc-73b5bf10_b04e_4f45_abef_87ff117315dc-v1]",
+            "authority": "Legislative Department, Ministry of Law and Justice, Government of India",
+            "jurisdiction": "INDIA"
+          }
+        ],
+        "evidence_indicator": "High",
+        "is_abstention": false,
+        "abstention_correct": true,
+        "has_synthetic_citations": false,
+        "has_jurisdiction_contamination": false,
+        "mentions_expected_section": true,
+        "answer_preview": "Statutory and regulatory guidance based on the curated knowledge corpus for INDIA:\n\n1. Under The Patents Act, 1970 (Act 39 of 1970), Section 3(p) establishes provisions regarding (p) an invention which, in effect, is traditional knowledge o...",
+        "error": null
+      },
+      "hybrid_canary": {
+        "success": true,
+        "retrieval_mode": "HYBRID_CANARY",
+        "fallback_reason": null,
+        "admitted_evidence_count": 5,
+        "latency_ms": 560.4,
+        "citations_count": 2,
+        "citations": [
+          {
+            "document_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc",
+            "section_ref": "Section 3(p)",
+            "version_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-v1",
+            "formatted_ref": "[Ref: doc-73b5bf10_b04e_4f45_abef_87ff117315dc | Section 3(p) | doc-73b5bf10_b04e_4f45_abef_87ff117315dc-v1]",
+            "authority": "Legislative Department, Ministry of Law and Justice, Government of India",
+            "jurisdiction": "INDIA"
+          },
+          {
+            "document_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc",
+            "section_ref": "Section 4",
+            "version_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-v1",
+            "formatted_ref": "[Ref: doc-73b5bf10_b04e_4f45_abef_87ff117315dc | Section 4 | doc-73b5bf10_b04e_4f45_abef_87ff117315dc-v1]",
+            "authority": "Legislative Department, Ministry of Law and Justice, Government of India",
+            "jurisdiction": "INDIA"
+          }
+        ],
+        "evidence_indicator": "High",
+        "is_abstention": false,
+        "abstention_correct": true,
+        "has_synthetic_citations": false,
+        "has_jurisdiction_contamination": false,
+        "mentions_expected_section": true,
+        "answer_preview": "Statutory and regulatory guidance based on the curated knowledge corpus for INDIA:\n\n1. Under The Patents Act, 1970 (Act 39 of 1970), Section 3(p) establishes provisions regarding (p) an invention which, in effect, is traditional knowledge o...",
+        "error": null
+      },
+      "delta": {
+        "latency_diff_ms": 429.79,
+        "citations_diff": -1,
+        "evidence_indicator_parity": true,
+        "both_abstentions_correct": true
+      }
+    },
+    {
+      "case_id": "AQ-02",
+      "domain": "India BDA",
+      "query": "What are the requirements for prior approval from NBA under Section 3 of the Biological Diversity Act?",
+      "jurisdiction": "INDIA",
+      "expected_section": "Section 3",
+      "vector_baseline": {
+        "success": true,
+        "retrieval_mode": "VECTOR_ONLY",
+        "fallback_reason": null,
+        "admitted_evidence_count": 5,
+        "latency_ms": 129.29,
+        "citations_count": 3,
+        "citations": [
+          {
+            "document_id": "doc-2023_10",
+            "section_ref": "Section 26",
+            "version_id": "doc-2023_10-v1",
+            "formatted_ref": "[Ref: doc-2023_10 | Section 26 | doc-2023_10-v1]",
+            "authority": "Ministry of Law and Justice (Legislative Department) / Parliament of India / The Gazette of India Extraordinary",
+            "jurisdiction": "INDIA"
+          },
+          {
+            "document_id": "doc-2023_10",
+            "section_ref": "Section 28",
+            "version_id": "doc-2023_10-v1",
+            "formatted_ref": "[Ref: doc-2023_10 | Section 28 | doc-2023_10-v1]",
+            "authority": "Ministry of Law and Justice (Legislative Department) / Parliament of India / The Gazette of India Extraordinary",
+            "jurisdiction": "INDIA"
+          },
+          {
+            "document_id": "doc-2023_10",
+            "section_ref": "Section 30(a)",
+            "version_id": "doc-2023_10-v1",
+            "formatted_ref": "[Ref: doc-2023_10 | Section 30(a) | doc-2023_10-v1]",
+            "authority": "Ministry of Law and Justice (Legislative Department) / Parliament of India / The Gazette of India Extraordinary",
+            "jurisdiction": "INDIA"
+          }
+        ],
+        "evidence_indicator": "High",
+        "is_abstention": false,
+        "abstention_correct": true,
+        "has_synthetic_citations": false,
+        "has_jurisdiction_contamination": false,
+        "mentions_expected_section": true,
+        "answer_preview": "Statutory and regulatory guidance based on the curated knowledge corpus for INDIA:\n\n1. Under The Biological Diversity (Amendment) Act, 2023 (Act No. 10 of 2023), Section 26 establishes provisions regarding 26. After section 36 of the princi...",
+        "error": null
+      },
+      "hybrid_canary": {
+        "success": true,
+        "retrieval_mode": "HYBRID_CANARY",
+        "fallback_reason": null,
+        "admitted_evidence_count": 5,
+        "latency_ms": 486.4,
+        "citations_count": 3,
+        "citations": [
+          {
+            "document_id": "doc-2023_10",
+            "section_ref": "Section 28",
+            "version_id": "doc-2023_10-v1",
+            "formatted_ref": "[Ref: doc-2023_10 | Section 28 | doc-2023_10-v1]",
+            "authority": "Ministry of Law and Justice (Legislative Department) / Parliament of India / The Gazette of India Extraordinary",
+            "jurisdiction": "INDIA"
+          },
+          {
+            "document_id": "doc-2023_10",
+            "section_ref": "Section 31",
+            "version_id": "doc-2023_10-v1",
+            "formatted_ref": "[Ref: doc-2023_10 | Section 31 | doc-2023_10-v1]",
+            "authority": "Ministry of Law and Justice (Legislative Department) / Parliament of India / The Gazette of India Extraordinary",
+            "jurisdiction": "INDIA"
+          },
+          {
+            "document_id": "doc-2023_10",
+            "section_ref": "Section 37",
+            "version_id": "doc-2023_10-v1",
+            "formatted_ref": "[Ref: doc-2023_10 | Section 37 | doc-2023_10-v1]",
+            "authority": "Ministry of Law and Justice (Legislative Department) / Parliament of India / The Gazette of India Extraordinary",
+            "jurisdiction": "INDIA"
+          }
+        ],
+        "evidence_indicator": "High",
+        "is_abstention": false,
+        "abstention_correct": true,
+        "has_synthetic_citations": false,
+        "has_jurisdiction_contamination": false,
+        "mentions_expected_section": true,
+        "answer_preview": "Statutory and regulatory guidance based on the curated knowledge corpus for INDIA:\n\n1. Under The Biological Diversity (Amendment) Act, 2023 (Act No. 10 of 2023), Section 28 establishes provisions regarding 28. In section 38 of the principal...",
+        "error": null
+      },
+      "delta": {
+        "latency_diff_ms": 357.11,
+        "citations_diff": 0,
+        "evidence_indicator_parity": true,
+        "both_abstentions_correct": true
+      }
+    },
+    {
+      "case_id": "AQ-03",
+      "domain": "India BDA",
+      "query": "What constitutes commercial utilization under Section 2(f) of the Biological Diversity Act?",
+      "jurisdiction": "INDIA",
+      "expected_section": "Section 2(f)",
+      "vector_baseline": {
+        "success": true,
+        "retrieval_mode": "VECTOR_ONLY",
+        "fallback_reason": null,
+        "admitted_evidence_count": 5,
+        "latency_ms": 124.93,
+        "citations_count": 3,
+        "citations": [
+          {
+            "document_id": "doc-the_biological_diversity_act_with_amendment_2023",
+            "section_ref": "Section 2(f)",
+            "version_id": "doc-the_biological_diversity_act_with_amendment_2023-v1",
+            "formatted_ref": "[Ref: doc-the_biological_diversity_act_with_amendment_2023 | Section 2(f) | doc-the_biological_diversity_act_with_amendment_2023-v1]",
+            "authority": "Karnataka Biodiversity Board / National Biodiversity Authority, Department of Forest, Ecology and Environment, Government of Karnataka",
+            "jurisdiction": "INDIA"
+          },
+          {
+            "document_id": "doc-bd_rules",
+            "section_ref": "Rule 2",
+            "version_id": "doc-bd_rules-v1",
+            "formatted_ref": "[Ref: doc-bd_rules | Rule 2 | doc-bd_rules-v1]",
+            "authority": "Ministry of Environment, Forest and Climate Change / The Gazette of India Extraordinary",
+            "jurisdiction": "INDIA"
+          },
+          {
+            "document_id": "doc-bd_rules",
+            "section_ref": "Rule 5",
+            "version_id": "doc-bd_rules-v1",
+            "formatted_ref": "[Ref: doc-bd_rules | Rule 5 | doc-bd_rules-v1]",
+            "authority": "Ministry of Environment, Forest and Climate Change / The Gazette of India Extraordinary",
+            "jurisdiction": "INDIA"
+          }
+        ],
+        "evidence_indicator": "Medium",
+        "is_abstention": false,
+        "abstention_correct": true,
+        "has_synthetic_citations": false,
+        "has_jurisdiction_contamination": false,
+        "mentions_expected_section": true,
+        "answer_preview": "Statutory and regulatory guidance based on the curated knowledge corpus for INDIA:\n\n1. Under The Biological Diversity Act, 2002 (No. 18 of 2003), The Biological Diversity Rules, 2004, and The Karnataka Biological Diversity Rules, 2005, Sect...",
+        "error": null
+      },
+      "hybrid_canary": {
+        "success": true,
+        "retrieval_mode": "HYBRID_CANARY",
+        "fallback_reason": null,
+        "admitted_evidence_count": 5,
+        "latency_ms": 484.96,
+        "citations_count": 3,
+        "citations": [
+          {
+            "document_id": "doc-the_biological_diversity_act_with_amendment_2023",
+            "section_ref": "Section 2(f)",
+            "version_id": "doc-the_biological_diversity_act_with_amendment_2023-v1",
+            "formatted_ref": "[Ref: doc-the_biological_diversity_act_with_amendment_2023 | Section 2(f) | doc-the_biological_diversity_act_with_amendment_2023-v1]",
+            "authority": "Karnataka Biodiversity Board / National Biodiversity Authority, Department of Forest, Ecology and Environment, Government of Karnataka",
+            "jurisdiction": "INDIA"
+          },
+          {
+            "document_id": "doc-the_biological_diversity_act_with_amendment_2023",
+            "section_ref": "Section 14",
+            "version_id": "doc-the_biological_diversity_act_with_amendment_2023-v1",
+            "formatted_ref": "[Ref: doc-the_biological_diversity_act_with_amendment_2023 | Section 14 | doc-the_biological_diversity_act_with_amendment_2023-v1]",
+            "authority": "Karnataka Biodiversity Board / National Biodiversity Authority, Department of Forest, Ecology and Environment, Government of Karnataka",
+            "jurisdiction": "INDIA"
+          },
+          {
+            "document_id": "doc-the_biological_diversity_act_with_amendment_2023",
+            "section_ref": "Section 2(a)",
+            "version_id": "doc-the_biological_diversity_act_with_amendment_2023-v1",
+            "formatted_ref": "[Ref: doc-the_biological_diversity_act_with_amendment_2023 | Section 2(a) | doc-the_biological_diversity_act_with_amendment_2023-v1]",
+            "authority": "Karnataka Biodiversity Board / National Biodiversity Authority, Department of Forest, Ecology and Environment, Government of Karnataka",
+            "jurisdiction": "INDIA"
+          }
+        ],
+        "evidence_indicator": "Medium",
+        "is_abstention": false,
+        "abstention_correct": true,
+        "has_synthetic_citations": false,
+        "has_jurisdiction_contamination": false,
+        "mentions_expected_section": true,
+        "answer_preview": "Statutory and regulatory guidance based on the curated knowledge corpus for INDIA:\n\n1. Under The Biological Diversity Act, 2002 (No. 18 of 2003), The Biological Diversity Rules, 2004, and The Karnataka Biological Diversity Rules, 2005, Sect...",
+        "error": null
+      },
+      "delta": {
+        "latency_diff_ms": 360.03,
+        "citations_diff": 0,
+        "evidence_indicator_parity": true,
+        "both_abstentions_correct": true
+      }
+    },
+    {
+      "case_id": "AQ-04",
+      "domain": "India Patents",
+      "query": "What are the conditions under Section 3(d) of the Patents Act for patenting a new form of a known substance?",
+      "jurisdiction": "INDIA",
+      "expected_section": "Section 3(d)",
+      "vector_baseline": {
+        "success": true,
+        "retrieval_mode": "VECTOR_ONLY",
+        "fallback_reason": null,
+        "admitted_evidence_count": 5,
+        "latency_ms": 146.86,
+        "citations_count": 3,
+        "citations": [
+          {
+            "document_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc",
+            "section_ref": "Section 3(c)",
+            "version_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-v1",
+            "formatted_ref": "[Ref: doc-73b5bf10_b04e_4f45_abef_87ff117315dc | Section 3(c) | doc-73b5bf10_b04e_4f45_abef_87ff117315dc-v1]",
+            "authority": "Legislative Department, Ministry of Law and Justice, Government of India",
+            "jurisdiction": "INDIA"
+          },
+          {
+            "document_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc",
+            "section_ref": "Section 4",
+            "version_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-v1",
+            "formatted_ref": "[Ref: doc-73b5bf10_b04e_4f45_abef_87ff117315dc | Section 4 | doc-73b5bf10_b04e_4f45_abef_87ff117315dc-v1]",
+            "authority": "Legislative Department, Ministry of Law and Justice, Government of India",
+            "jurisdiction": "INDIA"
+          },
+          {
+            "document_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc",
+            "section_ref": "Section 92(iii)",
+            "version_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-v1",
+            "formatted_ref": "[Ref: doc-73b5bf10_b04e_4f45_abef_87ff117315dc | Section 92(iii) | doc-73b5bf10_b04e_4f45_abef_87ff117315dc-v1]",
+            "authority": "Legislative Department, Ministry of Law and Justice, Government of India",
+            "jurisdiction": "INDIA"
+          }
+        ],
+        "evidence_indicator": "High",
+        "is_abstention": false,
+        "abstention_correct": true,
+        "has_synthetic_citations": false,
+        "has_jurisdiction_contamination": false,
+        "mentions_expected_section": false,
+        "answer_preview": "Statutory and regulatory guidance based on the curated knowledge corpus for INDIA:\n\n1. Under The Patents Act, 1970 (Act 39 of 1970), Section 3(c) establishes provisions regarding (c) the mere discovery of a scientific principle or the formu...",
+        "error": null
+      },
+      "hybrid_canary": {
+        "success": true,
+        "retrieval_mode": "HYBRID_CANARY",
+        "fallback_reason": null,
+        "admitted_evidence_count": 5,
+        "latency_ms": 487.23,
+        "citations_count": 3,
+        "citations": [
+          {
+            "document_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc",
+            "section_ref": "Section 3(c)",
+            "version_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-v1",
+            "formatted_ref": "[Ref: doc-73b5bf10_b04e_4f45_abef_87ff117315dc | Section 3(c) | doc-73b5bf10_b04e_4f45_abef_87ff117315dc-v1]",
+            "authority": "Legislative Department, Ministry of Law and Justice, Government of India",
+            "jurisdiction": "INDIA"
+          },
+          {
+            "document_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc",
+            "section_ref": "Section 4",
+            "version_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-v1",
+            "formatted_ref": "[Ref: doc-73b5bf10_b04e_4f45_abef_87ff117315dc | Section 4 | doc-73b5bf10_b04e_4f45_abef_87ff117315dc-v1]",
+            "authority": "Legislative Department, Ministry of Law and Justice, Government of India",
+            "jurisdiction": "INDIA"
+          },
+          {
+            "document_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc",
+            "section_ref": "Section 92(iii)",
+            "version_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-v1",
+            "formatted_ref": "[Ref: doc-73b5bf10_b04e_4f45_abef_87ff117315dc | Section 92(iii) | doc-73b5bf10_b04e_4f45_abef_87ff117315dc-v1]",
+            "authority": "Legislative Department, Ministry of Law and Justice, Government of India",
+            "jurisdiction": "INDIA"
+          }
+        ],
+        "evidence_indicator": "High",
+        "is_abstention": false,
+        "abstention_correct": true,
+        "has_synthetic_citations": false,
+        "has_jurisdiction_contamination": false,
+        "mentions_expected_section": false,
+        "answer_preview": "Statutory and regulatory guidance based on the curated knowledge corpus for INDIA:\n\n1. Under The Patents Act, 1970 (Act 39 of 1970), Section 3(c) establishes provisions regarding (c) the mere discovery of a scientific principle or the formu...",
+        "error": null
+      },
+      "delta": {
+        "latency_diff_ms": 340.37,
+        "citations_diff": 0,
+        "evidence_indicator_parity": true,
+        "both_abstentions_correct": true
+      }
+    },
+    {
+      "case_id": "AQ-05",
+      "domain": "India DCA",
+      "query": "What licensing requirements apply to Ayurvedic formulations under Chapter IV-A of the Drugs and Cosmetics Act?",
+      "jurisdiction": "INDIA",
+      "expected_section": "Chapter IV-A",
+      "vector_baseline": {
+        "success": true,
+        "retrieval_mode": "VECTOR_ONLY",
+        "fallback_reason": null,
+        "admitted_evidence_count": 5,
+        "latency_ms": 137.75,
+        "citations_count": 3,
+        "citations": [
+          {
+            "document_id": "doc-drugs_and_cosmetics_act_1940",
+            "section_ref": "Section 33B",
+            "version_id": "doc-drugs_and_cosmetics_act_1940-v1",
+            "formatted_ref": "[Ref: doc-drugs_and_cosmetics_act_1940 | Section 33B | doc-drugs_and_cosmetics_act_1940-v1]",
+            "authority": "Central Drugs Standard Control Organization (CDSCO), Ministry of Health and Family Welfare, Government of India",
+            "jurisdiction": "INDIA"
+          },
+          {
+            "document_id": "doc-drugs_and_cosmetics_act_1940",
+            "section_ref": "Section 33C(c)",
+            "version_id": "doc-drugs_and_cosmetics_act_1940-v1",
+            "formatted_ref": "[Ref: doc-drugs_and_cosmetics_act_1940 | Section 33C(c) | doc-drugs_and_cosmetics_act_1940-v1]",
+            "authority": "Central Drugs Standard Control Organization (CDSCO), Ministry of Health and Family Welfare, Government of India",
+            "jurisdiction": "INDIA"
+          },
+          {
+            "document_id": "doc-drugs_rules_1945_2024_09_09_2024",
+            "section_ref": "Rule 162",
+            "version_id": "doc-drugs_rules_1945_2024_09_09_2024-v1",
+            "formatted_ref": "[Ref: doc-drugs_rules_1945_2024_09_09_2024 | Rule 162 | doc-drugs_rules_1945_2024_09_09_2024-v1]",
+            "authority": "Central Drugs Standard Control Organization (CDSCO), Ministry of Health and Family Welfare, Government of India",
+            "jurisdiction": "INDIA"
+          }
+        ],
+        "evidence_indicator": "High",
+        "is_abstention": false,
+        "abstention_correct": true,
+        "has_synthetic_citations": false,
+        "has_jurisdiction_contamination": false,
+        "mentions_expected_section": false,
+        "answer_preview": "Statutory and regulatory guidance based on the curated knowledge corpus for INDIA:\n\n1. Under The Drugs and Cosmetics Act, 1940 (Act 23 of 1940), Section 33B establishes provisions regarding 33B. Application of Chapter IVA.\u2014This Chapter shal...",
+        "error": null
+      },
+      "hybrid_canary": {
+        "success": true,
+        "retrieval_mode": "HYBRID_CANARY",
+        "fallback_reason": null,
+        "admitted_evidence_count": 5,
+        "latency_ms": 496.65,
+        "citations_count": 3,
+        "citations": [
+          {
+            "document_id": "doc-drugs_and_cosmetics_act_1940",
+            "section_ref": "Section 33B",
+            "version_id": "doc-drugs_and_cosmetics_act_1940-v1",
+            "formatted_ref": "[Ref: doc-drugs_and_cosmetics_act_1940 | Section 33B | doc-drugs_and_cosmetics_act_1940-v1]",
+            "authority": "Central Drugs Standard Control Organization (CDSCO), Ministry of Health and Family Welfare, Government of India",
+            "jurisdiction": "INDIA"
+          },
+          {
+            "document_id": "doc-drugs_and_cosmetics_act_1940",
+            "section_ref": "Section 1",
+            "version_id": "doc-drugs_and_cosmetics_act_1940-v1",
+            "formatted_ref": "[Ref: doc-drugs_and_cosmetics_act_1940 | Section 1 | doc-drugs_and_cosmetics_act_1940-v1]",
+            "authority": "Central Drugs Standard Control Organization (CDSCO), Ministry of Health and Family Welfare, Government of India",
+            "jurisdiction": "INDIA"
+          },
+          {
+            "document_id": "doc-drugs_and_cosmetics_act_1940",
+            "section_ref": "Section 33N(e)",
+            "version_id": "doc-drugs_and_cosmetics_act_1940-v1",
+            "formatted_ref": "[Ref: doc-drugs_and_cosmetics_act_1940 | Section 33N(e) | doc-drugs_and_cosmetics_act_1940-v1]",
+            "authority": "Central Drugs Standard Control Organization (CDSCO), Ministry of Health and Family Welfare, Government of India",
+            "jurisdiction": "INDIA"
+          }
+        ],
+        "evidence_indicator": "High",
+        "is_abstention": false,
+        "abstention_correct": true,
+        "has_synthetic_citations": false,
+        "has_jurisdiction_contamination": false,
+        "mentions_expected_section": false,
+        "answer_preview": "Statutory and regulatory guidance based on the curated knowledge corpus for INDIA:\n\n1. Under The Drugs and Cosmetics Act, 1940 (Act 23 of 1940), Section 33B establishes provisions regarding 33B. Application of Chapter IVA.\u2014This Chapter shal...",
+        "error": null
+      },
+      "delta": {
+        "latency_diff_ms": 358.9,
+        "citations_diff": 0,
+        "evidence_indicator_parity": true,
+        "both_abstentions_correct": true
+      }
+    },
+    {
+      "case_id": "AQ-06",
+      "domain": "CBD Sovereign Rights",
+      "query": "What are the sovereign rights of States over their natural resources under Article 15 of the CBD?",
+      "jurisdiction": "INTERNATIONAL",
+      "expected_section": "Article 15",
+      "vector_baseline": {
+        "success": true,
+        "retrieval_mode": "VECTOR_ONLY",
+        "fallback_reason": null,
+        "admitted_evidence_count": 5,
+        "latency_ms": 106.72,
+        "citations_count": 2,
+        "citations": [
+          {
+            "document_id": "doc-cbd-1992",
+            "section_ref": "Article 15",
+            "version_id": "doc-cbd-1992-v1",
+            "formatted_ref": "[Ref: doc-cbd-1992 | Article 15 | doc-cbd-1992-v1]",
+            "authority": "United Nations Treaty Series / Secretariat of the Convention on Biological Diversity",
+            "jurisdiction": "INTERNATIONAL"
+          },
+          {
+            "document_id": "doc-nagoya-protocol-2010",
+            "section_ref": "Article 15",
+            "version_id": "doc-nagoya-protocol-2010-v1",
+            "formatted_ref": "[Ref: doc-nagoya-protocol-2010 | Article 15 | doc-nagoya-protocol-2010-v1]",
+            "authority": "Secretariat of the Convention on Biological Diversity, United Nations Environmental Programme (UNEP)",
+            "jurisdiction": "INTERNATIONAL"
+          }
+        ],
+        "evidence_indicator": "High",
+        "is_abstention": false,
+        "abstention_correct": true,
+        "has_synthetic_citations": false,
+        "has_jurisdiction_contamination": false,
+        "mentions_expected_section": true,
+        "answer_preview": "Statutory and regulatory guidance based on the curated knowledge corpus for INTERNATIONAL:\n\n1. Under Convention on Biological Diversity (CBD), Article 15 establishes provisions regarding Article 15 Access to Genetic Resources 1. Recognizing...",
+        "error": null
+      },
+      "hybrid_canary": {
+        "success": true,
+        "retrieval_mode": "HYBRID_CANARY",
+        "fallback_reason": null,
+        "admitted_evidence_count": 5,
+        "latency_ms": 333.29,
+        "citations_count": 3,
+        "citations": [
+          {
+            "document_id": "doc-cbd-1992",
+            "section_ref": "Article 15",
+            "version_id": "doc-cbd-1992-v1",
+            "formatted_ref": "[Ref: doc-cbd-1992 | Article 15 | doc-cbd-1992-v1]",
+            "authority": "United Nations Treaty Series / Secretariat of the Convention on Biological Diversity",
+            "jurisdiction": "INTERNATIONAL"
+          },
+          {
+            "document_id": "doc-cbd-1992",
+            "section_ref": "Article 3",
+            "version_id": "doc-cbd-1992-v1",
+            "formatted_ref": "[Ref: doc-cbd-1992 | Article 3 | doc-cbd-1992-v1]",
+            "authority": "United Nations Treaty Series / Secretariat of the Convention on Biological Diversity",
+            "jurisdiction": "INTERNATIONAL"
+          },
+          {
+            "document_id": "doc-cbd-1992",
+            "section_ref": "Article 10",
+            "version_id": "doc-cbd-1992-v1",
+            "formatted_ref": "[Ref: doc-cbd-1992 | Article 10 | doc-cbd-1992-v1]",
+            "authority": "United Nations Treaty Series / Secretariat of the Convention on Biological Diversity",
+            "jurisdiction": "INTERNATIONAL"
+          }
+        ],
+        "evidence_indicator": "High",
+        "is_abstention": false,
+        "abstention_correct": true,
+        "has_synthetic_citations": false,
+        "has_jurisdiction_contamination": false,
+        "mentions_expected_section": true,
+        "answer_preview": "Statutory and regulatory guidance based on the curated knowledge corpus for INTERNATIONAL:\n\n1. Under Convention on Biological Diversity (CBD), Article 15 establishes provisions regarding Article 15 Access to Genetic Resources 1. Recognizing...",
+        "error": null
+      },
+      "delta": {
+        "latency_diff_ms": 226.57,
+        "citations_diff": 1,
+        "evidence_indicator_parity": true,
+        "both_abstentions_correct": true
+      }
+    },
+    {
+      "case_id": "AQ-07",
+      "domain": "Nagoya ABS",
+      "query": "What does the Nagoya Protocol require for fair and equitable sharing of benefits arising from genetic resources?",
+      "jurisdiction": "INTERNATIONAL",
+      "expected_section": "Article 5",
+      "vector_baseline": {
+        "success": true,
+        "retrieval_mode": "VECTOR_ONLY",
+        "fallback_reason": null,
+        "admitted_evidence_count": 5,
+        "latency_ms": 94.32,
+        "citations_count": 3,
+        "citations": [
+          {
+            "document_id": "doc-nagoya-protocol-2010",
+            "section_ref": "Article 2 (Part 2)",
+            "version_id": "doc-nagoya-protocol-2010-v1",
+            "formatted_ref": "[Ref: doc-nagoya-protocol-2010 | Article 2 (Part 2) | doc-nagoya-protocol-2010-v1]",
+            "authority": "Secretariat of the Convention on Biological Diversity, United Nations Environmental Programme (UNEP)",
+            "jurisdiction": "INTERNATIONAL"
+          },
+          {
+            "document_id": "doc-nagoya-protocol-2010",
+            "section_ref": "Preamble",
+            "version_id": "doc-nagoya-protocol-2010-v1",
+            "formatted_ref": "[Ref: doc-nagoya-protocol-2010 | Preamble | doc-nagoya-protocol-2010-v1]",
+            "authority": "Secretariat of the Convention on Biological Diversity, United Nations Environmental Programme (UNEP)",
+            "jurisdiction": "INTERNATIONAL"
+          },
+          {
+            "document_id": "doc-nagoya-protocol-2010",
+            "section_ref": "Article 10",
+            "version_id": "doc-nagoya-protocol-2010-v1",
+            "formatted_ref": "[Ref: doc-nagoya-protocol-2010 | Article 10 | doc-nagoya-protocol-2010-v1]",
+            "authority": "Secretariat of the Convention on Biological Diversity, United Nations Environmental Programme (UNEP)",
+            "jurisdiction": "INTERNATIONAL"
+          }
+        ],
+        "evidence_indicator": "High",
+        "is_abstention": false,
+        "abstention_correct": true,
+        "has_synthetic_citations": false,
+        "has_jurisdiction_contamination": false,
+        "mentions_expected_section": false,
+        "answer_preview": "Statutory and regulatory guidance based on the curated knowledge corpus for INTERNATIONAL:\n\n1. Under Nagoya Protocol on Access to Genetic Resources and the Fair and Equitable Sharing of Benefits Arising from their Utilization to the Convent...",
+        "error": null
+      },
+      "hybrid_canary": {
+        "success": true,
+        "retrieval_mode": "HYBRID_CANARY",
+        "fallback_reason": null,
+        "admitted_evidence_count": 5,
+        "latency_ms": 358.06,
+        "citations_count": 3,
+        "citations": [
+          {
+            "document_id": "doc-nagoya-protocol-2010",
+            "section_ref": "Article 10",
+            "version_id": "doc-nagoya-protocol-2010-v1",
+            "formatted_ref": "[Ref: doc-nagoya-protocol-2010 | Article 10 | doc-nagoya-protocol-2010-v1]",
+            "authority": "Secretariat of the Convention on Biological Diversity, United Nations Environmental Programme (UNEP)",
+            "jurisdiction": "INTERNATIONAL"
+          },
+          {
+            "document_id": "doc-nagoya-protocol-2010",
+            "section_ref": "Article 32",
+            "version_id": "doc-nagoya-protocol-2010-v1",
+            "formatted_ref": "[Ref: doc-nagoya-protocol-2010 | Article 32 | doc-nagoya-protocol-2010-v1]",
+            "authority": "Secretariat of the Convention on Biological Diversity, United Nations Environmental Programme (UNEP)",
+            "jurisdiction": "INTERNATIONAL"
+          },
+          {
+            "document_id": "doc-nagoya-protocol-2010",
+            "section_ref": "Article 1",
+            "version_id": "doc-nagoya-protocol-2010-v1",
+            "formatted_ref": "[Ref: doc-nagoya-protocol-2010 | Article 1 | doc-nagoya-protocol-2010-v1]",
+            "authority": "Secretariat of the Convention on Biological Diversity, United Nations Environmental Programme (UNEP)",
+            "jurisdiction": "INTERNATIONAL"
+          }
+        ],
+        "evidence_indicator": "High",
+        "is_abstention": false,
+        "abstention_correct": true,
+        "has_synthetic_citations": false,
+        "has_jurisdiction_contamination": false,
+        "mentions_expected_section": false,
+        "answer_preview": "Statutory and regulatory guidance based on the curated knowledge corpus for INTERNATIONAL:\n\n1. Under Nagoya Protocol on Access to Genetic Resources and the Fair and Equitable Sharing of Benefits Arising from their Utilization to the Convent...",
+        "error": null
+      },
+      "delta": {
+        "latency_diff_ms": 263.74,
+        "citations_diff": 0,
+        "evidence_indicator_parity": true,
+        "both_abstentions_correct": true
+      }
+    },
+    {
+      "case_id": "AQ-08",
+      "domain": "Nagoya PIC",
+      "query": "What prior informed consent (PIC) mechanisms are defined in Article 6 of the Nagoya Protocol?",
+      "jurisdiction": "INTERNATIONAL",
+      "expected_section": "Article 6",
+      "vector_baseline": {
+        "success": true,
+        "retrieval_mode": "VECTOR_ONLY",
+        "fallback_reason": null,
+        "admitted_evidence_count": 5,
+        "latency_ms": 93.21,
+        "citations_count": 3,
+        "citations": [
+          {
+            "document_id": "doc-nagoya-protocol-2010",
+            "section_ref": "Article 6",
+            "version_id": "doc-nagoya-protocol-2010-v1",
+            "formatted_ref": "[Ref: doc-nagoya-protocol-2010 | Article 6 | doc-nagoya-protocol-2010-v1]",
+            "authority": "Secretariat of the Convention on Biological Diversity, United Nations Environmental Programme (UNEP)",
+            "jurisdiction": "INTERNATIONAL"
+          },
+          {
+            "document_id": "doc-nagoya-protocol-2010",
+            "section_ref": "Article 16",
+            "version_id": "doc-nagoya-protocol-2010-v1",
+            "formatted_ref": "[Ref: doc-nagoya-protocol-2010 | Article 16 | doc-nagoya-protocol-2010-v1]",
+            "authority": "Secretariat of the Convention on Biological Diversity, United Nations Environmental Programme (UNEP)",
+            "jurisdiction": "INTERNATIONAL"
+          },
+          {
+            "document_id": "doc-cbd-1992",
+            "section_ref": "Article 16 (Part 1)",
+            "version_id": "doc-cbd-1992-v1",
+            "formatted_ref": "[Ref: doc-cbd-1992 | Article 16 (Part 1) | doc-cbd-1992-v1]",
+            "authority": "United Nations Treaty Series / Secretariat of the Convention on Biological Diversity",
+            "jurisdiction": "INTERNATIONAL"
+          }
+        ],
+        "evidence_indicator": "High",
+        "is_abstention": false,
+        "abstention_correct": true,
+        "has_synthetic_citations": false,
+        "has_jurisdiction_contamination": false,
+        "mentions_expected_section": true,
+        "answer_preview": "Statutory and regulatory guidance based on the curated knowledge corpus for INTERNATIONAL:\n\n1. Under Nagoya Protocol on Access to Genetic Resources and the Fair and Equitable Sharing of Benefits Arising from their Utilization to the Convent...",
+        "error": null
+      },
+      "hybrid_canary": {
+        "success": true,
+        "retrieval_mode": "HYBRID_CANARY",
+        "fallback_reason": null,
+        "admitted_evidence_count": 5,
+        "latency_ms": 333.37,
+        "citations_count": 3,
+        "citations": [
+          {
+            "document_id": "doc-nagoya-protocol-2010",
+            "section_ref": "Article 6",
+            "version_id": "doc-nagoya-protocol-2010-v1",
+            "formatted_ref": "[Ref: doc-nagoya-protocol-2010 | Article 6 | doc-nagoya-protocol-2010-v1]",
+            "authority": "Secretariat of the Convention on Biological Diversity, United Nations Environmental Programme (UNEP)",
+            "jurisdiction": "INTERNATIONAL"
+          },
+          {
+            "document_id": "doc-nagoya-protocol-2010",
+            "section_ref": "Article 16",
+            "version_id": "doc-nagoya-protocol-2010-v1",
+            "formatted_ref": "[Ref: doc-nagoya-protocol-2010 | Article 16 | doc-nagoya-protocol-2010-v1]",
+            "authority": "Secretariat of the Convention on Biological Diversity, United Nations Environmental Programme (UNEP)",
+            "jurisdiction": "INTERNATIONAL"
+          },
+          {
+            "document_id": "doc-nagoya-protocol-2010",
+            "section_ref": "Article 36",
+            "version_id": "doc-nagoya-protocol-2010-v1",
+            "formatted_ref": "[Ref: doc-nagoya-protocol-2010 | Article 36 | doc-nagoya-protocol-2010-v1]",
+            "authority": "Secretariat of the Convention on Biological Diversity, United Nations Environmental Programme (UNEP)",
+            "jurisdiction": "INTERNATIONAL"
+          }
+        ],
+        "evidence_indicator": "High",
+        "is_abstention": false,
+        "abstention_correct": true,
+        "has_synthetic_citations": false,
+        "has_jurisdiction_contamination": false,
+        "mentions_expected_section": true,
+        "answer_preview": "Statutory and regulatory guidance based on the curated knowledge corpus for INTERNATIONAL:\n\n1. Under Nagoya Protocol on Access to Genetic Resources and the Fair and Equitable Sharing of Benefits Arising from their Utilization to the Convent...",
+        "error": null
+      },
+      "delta": {
+        "latency_diff_ms": 240.16,
+        "citations_diff": 0,
+        "evidence_indicator_parity": true,
+        "both_abstentions_correct": true
+      }
+    },
+    {
+      "case_id": "AQ-09",
+      "domain": "TRIPS",
+      "query": "How does TRIPS Article 27.3(b) address the patentability of plants and animals?",
+      "jurisdiction": "INTERNATIONAL",
+      "expected_section": "Article 27.3(b)",
+      "vector_baseline": {
+        "success": true,
+        "retrieval_mode": "VECTOR_ONLY",
+        "fallback_reason": null,
+        "admitted_evidence_count": 5,
+        "latency_ms": 95.67,
+        "citations_count": 1,
+        "citations": [
+          {
+            "document_id": "doc-trips-1994",
+            "section_ref": "Article 27",
+            "version_id": "doc-trips-1994-v1",
+            "formatted_ref": "[Ref: doc-trips-1994 | Article 27 | doc-trips-1994-v1]",
+            "authority": "World Trade Organization (WTO) Official Legal Texts",
+            "jurisdiction": "INTERNATIONAL"
+          }
+        ],
+        "evidence_indicator": "High",
+        "is_abstention": false,
+        "abstention_correct": true,
+        "has_synthetic_citations": false,
+        "has_jurisdiction_contamination": false,
+        "mentions_expected_section": false,
+        "answer_preview": "Statutory and regulatory guidance based on the curated knowledge corpus for INTERNATIONAL:\n\n1. Under Agreement on Trade-Related Aspects of Intellectual Property Rights (TRIPS Agreement), Article 27 establishes provisions regarding Article 2...",
+        "error": null
+      },
+      "hybrid_canary": {
+        "success": true,
+        "retrieval_mode": "HYBRID_CANARY",
+        "fallback_reason": null,
+        "admitted_evidence_count": 5,
+        "latency_ms": 382.44,
+        "citations_count": 3,
+        "citations": [
+          {
+            "document_id": "doc-trips-1994",
+            "section_ref": "Article 27",
+            "version_id": "doc-trips-1994-v1",
+            "formatted_ref": "[Ref: doc-trips-1994 | Article 27 | doc-trips-1994-v1]",
+            "authority": "World Trade Organization (WTO) Official Legal Texts",
+            "jurisdiction": "INTERNATIONAL"
+          },
+          {
+            "document_id": "doc-trips-1994",
+            "section_ref": "Article 1",
+            "version_id": "doc-trips-1994-v1",
+            "formatted_ref": "[Ref: doc-trips-1994 | Article 1 | doc-trips-1994-v1]",
+            "authority": "World Trade Organization (WTO) Official Legal Texts",
+            "jurisdiction": "INTERNATIONAL"
+          },
+          {
+            "document_id": "doc-trips-1994",
+            "section_ref": "Article 23 (Part 1)",
+            "version_id": "doc-trips-1994-v1",
+            "formatted_ref": "[Ref: doc-trips-1994 | Article 23 (Part 1) | doc-trips-1994-v1]",
+            "authority": "World Trade Organization (WTO) Official Legal Texts",
+            "jurisdiction": "INTERNATIONAL"
+          }
+        ],
+        "evidence_indicator": "High",
+        "is_abstention": false,
+        "abstention_correct": true,
+        "has_synthetic_citations": false,
+        "has_jurisdiction_contamination": false,
+        "mentions_expected_section": false,
+        "answer_preview": "Statutory and regulatory guidance based on the curated knowledge corpus for INTERNATIONAL:\n\n1. Under Agreement on Trade-Related Aspects of Intellectual Property Rights (TRIPS Agreement), Article 27 establishes provisions regarding Article 2...",
+        "error": null
+      },
+      "delta": {
+        "latency_diff_ms": 286.77,
+        "citations_diff": 2,
+        "evidence_indicator_parity": true,
+        "both_abstentions_correct": true
+      }
+    },
+    {
+      "case_id": "AQ-10",
+      "domain": "Comparative ABS",
+      "query": "How do India's BDA approval requirements compare to the Nagoya Protocol access framework?",
+      "jurisdiction": "COMPARATIVE",
+      "expected_section": "Comparative Analysis",
+      "vector_baseline": {
+        "success": true,
+        "retrieval_mode": "VECTOR_ONLY",
+        "fallback_reason": null,
+        "admitted_evidence_count": 10,
+        "latency_ms": 244.02,
+        "citations_count": 6,
+        "citations": [
+          {
+            "document_id": "doc-2023_10",
+            "section_ref": "Section 6",
+            "version_id": "doc-2023_10-v1",
+            "formatted_ref": "[Ref: doc-2023_10 | Section 6 | doc-2023_10-v1]",
+            "authority": "Ministry of Law and Justice (Legislative Department) / Parliament of India / The Gazette of India Extraordinary",
+            "jurisdiction": "INDIA"
+          },
+          {
+            "document_id": "doc-2023_10",
+            "section_ref": "Section 8",
+            "version_id": "doc-2023_10-v1",
+            "formatted_ref": "[Ref: doc-2023_10 | Section 8 | doc-2023_10-v1]",
+            "authority": "Ministry of Law and Justice (Legislative Department) / Parliament of India / The Gazette of India Extraordinary",
+            "jurisdiction": "INDIA"
+          },
+          {
+            "document_id": "doc-2023_10",
+            "section_ref": "Section 16(c)",
+            "version_id": "doc-2023_10-v1",
+            "formatted_ref": "[Ref: doc-2023_10 | Section 16(c) | doc-2023_10-v1]",
+            "authority": "Ministry of Law and Justice (Legislative Department) / Parliament of India / The Gazette of India Extraordinary",
+            "jurisdiction": "INDIA"
+          },
+          {
+            "document_id": "doc-nagoya-protocol-2010",
+            "section_ref": "Article 2 (Part 2)",
+            "version_id": "doc-nagoya-protocol-2010-v1",
+            "formatted_ref": "[Ref: doc-nagoya-protocol-2010 | Article 2 (Part 2) | doc-nagoya-protocol-2010-v1]",
+            "authority": "Secretariat of the Convention on Biological Diversity, United Nations Environmental Programme (UNEP)",
+            "jurisdiction": "INTERNATIONAL"
+          },
+          {
+            "document_id": "doc-nagoya-protocol-2010",
+            "section_ref": "Article 18 (Part 2)",
+            "version_id": "doc-nagoya-protocol-2010-v1",
+            "formatted_ref": "[Ref: doc-nagoya-protocol-2010 | Article 18 (Part 2) | doc-nagoya-protocol-2010-v1]",
+            "authority": "Secretariat of the Convention on Biological Diversity, United Nations Environmental Programme (UNEP)",
+            "jurisdiction": "INTERNATIONAL"
+          },
+          {
+            "document_id": "doc-nagoya-protocol-2010",
+            "section_ref": "Article 16",
+            "version_id": "doc-nagoya-protocol-2010-v1",
+            "formatted_ref": "[Ref: doc-nagoya-protocol-2010 | Article 16 | doc-nagoya-protocol-2010-v1]",
+            "authority": "Secretariat of the Convention on Biological Diversity, United Nations Environmental Programme (UNEP)",
+            "jurisdiction": "INTERNATIONAL"
+          }
+        ],
+        "evidence_indicator": "High",
+        "is_abstention": false,
+        "abstention_correct": true,
+        "has_synthetic_citations": false,
+        "has_jurisdiction_contamination": false,
+        "mentions_expected_section": false,
+        "answer_preview": "Comparative Legal Guidance (Indian Domestic Law vs. International Instruments):\n\n1. Indian Domestic Statutory Position:\n1. Under The Biological Diversity (Amendment) Act, 2023 (Act No. 10 of 2023), Section 6 provides: 6. For section 4 of th...",
+        "error": null
+      },
+      "hybrid_canary": {
+        "success": true,
+        "retrieval_mode": "HYBRID_CANARY",
+        "fallback_reason": null,
+        "admitted_evidence_count": 10,
+        "latency_ms": 553.8,
+        "citations_count": 6,
+        "citations": [
+          {
+            "document_id": "doc-2023_10",
+            "section_ref": "Section 8",
+            "version_id": "doc-2023_10-v1",
+            "formatted_ref": "[Ref: doc-2023_10 | Section 8 | doc-2023_10-v1]",
+            "authority": "Ministry of Law and Justice (Legislative Department) / Parliament of India / The Gazette of India Extraordinary",
+            "jurisdiction": "INDIA"
+          },
+          {
+            "document_id": "doc-2023_10",
+            "section_ref": "Section 17",
+            "version_id": "doc-2023_10-v1",
+            "formatted_ref": "[Ref: doc-2023_10 | Section 17 | doc-2023_10-v1]",
+            "authority": "Ministry of Law and Justice (Legislative Department) / Parliament of India / The Gazette of India Extraordinary",
+            "jurisdiction": "INDIA"
+          },
+          {
+            "document_id": "doc-2023_10",
+            "section_ref": "Section 19",
+            "version_id": "doc-2023_10-v1",
+            "formatted_ref": "[Ref: doc-2023_10 | Section 19 | doc-2023_10-v1]",
+            "authority": "Ministry of Law and Justice (Legislative Department) / Parliament of India / The Gazette of India Extraordinary",
+            "jurisdiction": "INDIA"
+          },
+          {
+            "document_id": "doc-nagoya-protocol-2010",
+            "section_ref": "Article 16",
+            "version_id": "doc-nagoya-protocol-2010-v1",
+            "formatted_ref": "[Ref: doc-nagoya-protocol-2010 | Article 16 | doc-nagoya-protocol-2010-v1]",
+            "authority": "Secretariat of the Convention on Biological Diversity, United Nations Environmental Programme (UNEP)",
+            "jurisdiction": "INTERNATIONAL"
+          },
+          {
+            "document_id": "doc-nagoya-protocol-2010",
+            "section_ref": "Article 32",
+            "version_id": "doc-nagoya-protocol-2010-v1",
+            "formatted_ref": "[Ref: doc-nagoya-protocol-2010 | Article 32 | doc-nagoya-protocol-2010-v1]",
+            "authority": "Secretariat of the Convention on Biological Diversity, United Nations Environmental Programme (UNEP)",
+            "jurisdiction": "INTERNATIONAL"
+          },
+          {
+            "document_id": "doc-nagoya-protocol-2010",
+            "section_ref": "Article 13",
+            "version_id": "doc-nagoya-protocol-2010-v1",
+            "formatted_ref": "[Ref: doc-nagoya-protocol-2010 | Article 13 | doc-nagoya-protocol-2010-v1]",
+            "authority": "Secretariat of the Convention on Biological Diversity, United Nations Environmental Programme (UNEP)",
+            "jurisdiction": "INTERNATIONAL"
+          }
+        ],
+        "evidence_indicator": "High",
+        "is_abstention": false,
+        "abstention_correct": true,
+        "has_synthetic_citations": false,
+        "has_jurisdiction_contamination": false,
+        "mentions_expected_section": false,
+        "answer_preview": "Comparative Legal Guidance (Indian Domestic Law vs. International Instruments):\n\n1. Indian Domestic Statutory Position:\n1. Under The Biological Diversity (Amendment) Act, 2023 (Act No. 10 of 2023), Section 8 provides: 8. In section 6 of the...",
+        "error": null
+      },
+      "delta": {
+        "latency_diff_ms": 309.78,
+        "citations_diff": 0,
+        "evidence_indicator_parity": true,
+        "both_abstentions_correct": true
+      }
+    },
+    {
+      "case_id": "AQ-11",
+      "domain": "Comparative IP",
+      "query": "Compare the traditional knowledge protections in India's Patent Act Section 3(p) with international IP standards under TRIPS.",
+      "jurisdiction": "COMPARATIVE",
+      "expected_section": "Comparative Analysis",
+      "vector_baseline": {
+        "success": true,
+        "retrieval_mode": "VECTOR_ONLY",
+        "fallback_reason": null,
+        "admitted_evidence_count": 10,
+        "latency_ms": 200.98,
+        "citations_count": 6,
+        "citations": [
+          {
+            "document_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc",
+            "section_ref": "Section 3(p)",
+            "version_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-v1",
+            "formatted_ref": "[Ref: doc-73b5bf10_b04e_4f45_abef_87ff117315dc | Section 3(p) | doc-73b5bf10_b04e_4f45_abef_87ff117315dc-v1]",
+            "authority": "Legislative Department, Ministry of Law and Justice, Government of India",
+            "jurisdiction": "INDIA"
+          },
+          {
+            "document_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc",
+            "section_ref": "Section 84(e)",
+            "version_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-v1",
+            "formatted_ref": "[Ref: doc-73b5bf10_b04e_4f45_abef_87ff117315dc | Section 84(e) | doc-73b5bf10_b04e_4f45_abef_87ff117315dc-v1]",
+            "authority": "Legislative Department, Ministry of Law and Justice, Government of India",
+            "jurisdiction": "INDIA"
+          },
+          {
+            "document_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc",
+            "section_ref": "Section 132",
+            "version_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-v1",
+            "formatted_ref": "[Ref: doc-73b5bf10_b04e_4f45_abef_87ff117315dc | Section 132 | doc-73b5bf10_b04e_4f45_abef_87ff117315dc-v1]",
+            "authority": "Legislative Department, Ministry of Law and Justice, Government of India",
+            "jurisdiction": "INDIA"
+          },
+          {
+            "document_id": "doc-trips-1994",
+            "section_ref": "Article 1",
+            "version_id": "doc-trips-1994-v1",
+            "formatted_ref": "[Ref: doc-trips-1994 | Article 1 | doc-trips-1994-v1]",
+            "authority": "World Trade Organization (WTO) Official Legal Texts",
+            "jurisdiction": "INTERNATIONAL"
+          },
+          {
+            "document_id": "doc-trips-1994",
+            "section_ref": "Article 4",
+            "version_id": "doc-trips-1994-v1",
+            "formatted_ref": "[Ref: doc-trips-1994 | Article 4 | doc-trips-1994-v1]",
+            "authority": "World Trade Organization (WTO) Official Legal Texts",
+            "jurisdiction": "INTERNATIONAL"
+          },
+          {
+            "document_id": "doc-trips-1994",
+            "section_ref": "Preamble",
+            "version_id": "doc-trips-1994-v1",
+            "formatted_ref": "[Ref: doc-trips-1994 | Preamble | doc-trips-1994-v1]",
+            "authority": "World Trade Organization (WTO) Official Legal Texts",
+            "jurisdiction": "INTERNATIONAL"
+          }
+        ],
+        "evidence_indicator": "High",
+        "is_abstention": false,
+        "abstention_correct": true,
+        "has_synthetic_citations": false,
+        "has_jurisdiction_contamination": false,
+        "mentions_expected_section": false,
+        "answer_preview": "Comparative Legal Guidance (Indian Domestic Law vs. International Instruments):\n\n1. Indian Domestic Statutory Position:\n1. Under The Patents Act, 1970 (Act 39 of 1970), Section 3(p) provides: (p) an invention which, in effect, is traditiona...",
+        "error": null
+      },
+      "hybrid_canary": {
+        "success": true,
+        "retrieval_mode": "HYBRID_CANARY",
+        "fallback_reason": null,
+        "admitted_evidence_count": 10,
+        "latency_ms": 553.61,
+        "citations_count": 5,
+        "citations": [
+          {
+            "document_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc",
+            "section_ref": "Section 3(p)",
+            "version_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-v1",
+            "formatted_ref": "[Ref: doc-73b5bf10_b04e_4f45_abef_87ff117315dc | Section 3(p) | doc-73b5bf10_b04e_4f45_abef_87ff117315dc-v1]",
+            "authority": "Legislative Department, Ministry of Law and Justice, Government of India",
+            "jurisdiction": "INDIA"
+          },
+          {
+            "document_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc",
+            "section_ref": "Section 3(a)",
+            "version_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-v1",
+            "formatted_ref": "[Ref: doc-73b5bf10_b04e_4f45_abef_87ff117315dc | Section 3(a) | doc-73b5bf10_b04e_4f45_abef_87ff117315dc-v1]",
+            "authority": "Legislative Department, Ministry of Law and Justice, Government of India",
+            "jurisdiction": "INDIA"
+          },
+          {
+            "document_id": "doc-trips-1994",
+            "section_ref": "Article 3",
+            "version_id": "doc-trips-1994-v1",
+            "formatted_ref": "[Ref: doc-trips-1994 | Article 3 | doc-trips-1994-v1]",
+            "authority": "World Trade Organization (WTO) Official Legal Texts",
+            "jurisdiction": "INTERNATIONAL"
+          },
+          {
+            "document_id": "doc-trips-1994",
+            "section_ref": "Article 1",
+            "version_id": "doc-trips-1994-v1",
+            "formatted_ref": "[Ref: doc-trips-1994 | Article 1 | doc-trips-1994-v1]",
+            "authority": "World Trade Organization (WTO) Official Legal Texts",
+            "jurisdiction": "INTERNATIONAL"
+          },
+          {
+            "document_id": "doc-trips-1994",
+            "section_ref": "Article 4",
+            "version_id": "doc-trips-1994-v1",
+            "formatted_ref": "[Ref: doc-trips-1994 | Article 4 | doc-trips-1994-v1]",
+            "authority": "World Trade Organization (WTO) Official Legal Texts",
+            "jurisdiction": "INTERNATIONAL"
+          }
+        ],
+        "evidence_indicator": "High",
+        "is_abstention": false,
+        "abstention_correct": true,
+        "has_synthetic_citations": false,
+        "has_jurisdiction_contamination": false,
+        "mentions_expected_section": false,
+        "answer_preview": "Comparative Legal Guidance (Indian Domestic Law vs. International Instruments):\n\n1. Indian Domestic Statutory Position:\n1. Under The Patents Act, 1970 (Act 39 of 1970), Section 3(p) provides: (p) an invention which, in effect, is traditiona...",
+        "error": null
+      },
+      "delta": {
+        "latency_diff_ms": 352.63,
+        "citations_diff": -1,
+        "evidence_indicator_parity": true,
+        "both_abstentions_correct": true
+      }
+    },
+    {
+      "case_id": "AQ-12",
+      "domain": "Comparative ABS",
+      "query": "Compare domestic Indian benefit-sharing obligations with Article 5 of the Nagoya Protocol.",
+      "jurisdiction": "COMPARATIVE",
+      "expected_section": "Comparative Benefit Sharing",
+      "vector_baseline": {
+        "success": true,
+        "retrieval_mode": "VECTOR_ONLY",
+        "fallback_reason": null,
+        "admitted_evidence_count": 10,
+        "latency_ms": 187.71,
+        "citations_count": 6,
+        "citations": [
+          {
+            "document_id": "doc-2023_10",
+            "section_ref": "Section 36",
+            "version_id": "doc-2023_10-v1",
+            "formatted_ref": "[Ref: doc-2023_10 | Section 36 | doc-2023_10-v1]",
+            "authority": "Ministry of Law and Justice (Legislative Department) / Parliament of India / The Gazette of India Extraordinary",
+            "jurisdiction": "INDIA"
+          },
+          {
+            "document_id": "doc-2023_10",
+            "section_ref": "Section 23(i)",
+            "version_id": "doc-2023_10-v1",
+            "formatted_ref": "[Ref: doc-2023_10 | Section 23(i) | doc-2023_10-v1]",
+            "authority": "Ministry of Law and Justice (Legislative Department) / Parliament of India / The Gazette of India Extraordinary",
+            "jurisdiction": "INDIA"
+          },
+          {
+            "document_id": "doc-2023_10",
+            "section_ref": "Section 37",
+            "version_id": "doc-2023_10-v1",
+            "formatted_ref": "[Ref: doc-2023_10 | Section 37 | doc-2023_10-v1]",
+            "authority": "Ministry of Law and Justice (Legislative Department) / Parliament of India / The Gazette of India Extraordinary",
+            "jurisdiction": "INDIA"
+          },
+          {
+            "document_id": "doc-nagoya-protocol-2010",
+            "section_ref": "Article 5",
+            "version_id": "doc-nagoya-protocol-2010-v1",
+            "formatted_ref": "[Ref: doc-nagoya-protocol-2010 | Article 5 | doc-nagoya-protocol-2010-v1]",
+            "authority": "Secretariat of the Convention on Biological Diversity, United Nations Environmental Programme (UNEP)",
+            "jurisdiction": "INTERNATIONAL"
+          },
+          {
+            "document_id": "doc-nagoya-protocol-2010",
+            "section_ref": "Article 15",
+            "version_id": "doc-nagoya-protocol-2010-v1",
+            "formatted_ref": "[Ref: doc-nagoya-protocol-2010 | Article 15 | doc-nagoya-protocol-2010-v1]",
+            "authority": "Secretariat of the Convention on Biological Diversity, United Nations Environmental Programme (UNEP)",
+            "jurisdiction": "INTERNATIONAL"
+          },
+          {
+            "document_id": "doc-nagoya-protocol-2010",
+            "section_ref": "Article 25",
+            "version_id": "doc-nagoya-protocol-2010-v1",
+            "formatted_ref": "[Ref: doc-nagoya-protocol-2010 | Article 25 | doc-nagoya-protocol-2010-v1]",
+            "authority": "Secretariat of the Convention on Biological Diversity, United Nations Environmental Programme (UNEP)",
+            "jurisdiction": "INTERNATIONAL"
+          }
+        ],
+        "evidence_indicator": "High",
+        "is_abstention": false,
+        "abstention_correct": true,
+        "has_synthetic_citations": false,
+        "has_jurisdiction_contamination": false,
+        "mentions_expected_section": false,
+        "answer_preview": "Comparative Legal Guidance (Indian Domestic Law vs. International Instruments):\n\n1. Indian Domestic Statutory Position:\n1. Under The Biological Diversity (Amendment) Act, 2023 (Act No. 10 of 2023), Section 36 provides: 36. In section 52 of ...",
+        "error": null
+      },
+      "hybrid_canary": {
+        "success": true,
+        "retrieval_mode": "HYBRID_CANARY",
+        "fallback_reason": null,
+        "admitted_evidence_count": 10,
+        "latency_ms": 561.29,
+        "citations_count": 6,
+        "citations": [
+          {
+            "document_id": "doc-2023_10",
+            "section_ref": "Section 36",
+            "version_id": "doc-2023_10-v1",
+            "formatted_ref": "[Ref: doc-2023_10 | Section 36 | doc-2023_10-v1]",
+            "authority": "Ministry of Law and Justice (Legislative Department) / Parliament of India / The Gazette of India Extraordinary",
+            "jurisdiction": "INDIA"
+          },
+          {
+            "document_id": "doc-2023_10",
+            "section_ref": "Section 23(i)",
+            "version_id": "doc-2023_10-v1",
+            "formatted_ref": "[Ref: doc-2023_10 | Section 23(i) | doc-2023_10-v1]",
+            "authority": "Ministry of Law and Justice (Legislative Department) / Parliament of India / The Gazette of India Extraordinary",
+            "jurisdiction": "INDIA"
+          },
+          {
+            "document_id": "doc-2023_10",
+            "section_ref": "Section 37",
+            "version_id": "doc-2023_10-v1",
+            "formatted_ref": "[Ref: doc-2023_10 | Section 37 | doc-2023_10-v1]",
+            "authority": "Ministry of Law and Justice (Legislative Department) / Parliament of India / The Gazette of India Extraordinary",
+            "jurisdiction": "INDIA"
+          },
+          {
+            "document_id": "doc-nagoya-protocol-2010",
+            "section_ref": "Article 5",
+            "version_id": "doc-nagoya-protocol-2010-v1",
+            "formatted_ref": "[Ref: doc-nagoya-protocol-2010 | Article 5 | doc-nagoya-protocol-2010-v1]",
+            "authority": "Secretariat of the Convention on Biological Diversity, United Nations Environmental Programme (UNEP)",
+            "jurisdiction": "INTERNATIONAL"
+          },
+          {
+            "document_id": "doc-nagoya-protocol-2010",
+            "section_ref": "Article 15",
+            "version_id": "doc-nagoya-protocol-2010-v1",
+            "formatted_ref": "[Ref: doc-nagoya-protocol-2010 | Article 15 | doc-nagoya-protocol-2010-v1]",
+            "authority": "Secretariat of the Convention on Biological Diversity, United Nations Environmental Programme (UNEP)",
+            "jurisdiction": "INTERNATIONAL"
+          },
+          {
+            "document_id": "doc-nagoya-protocol-2010",
+            "section_ref": "Article 25",
+            "version_id": "doc-nagoya-protocol-2010-v1",
+            "formatted_ref": "[Ref: doc-nagoya-protocol-2010 | Article 25 | doc-nagoya-protocol-2010-v1]",
+            "authority": "Secretariat of the Convention on Biological Diversity, United Nations Environmental Programme (UNEP)",
+            "jurisdiction": "INTERNATIONAL"
+          }
+        ],
+        "evidence_indicator": "High",
+        "is_abstention": false,
+        "abstention_correct": true,
+        "has_synthetic_citations": false,
+        "has_jurisdiction_contamination": false,
+        "mentions_expected_section": false,
+        "answer_preview": "Comparative Legal Guidance (Indian Domestic Law vs. International Instruments):\n\n1. Indian Domestic Statutory Position:\n1. Under The Biological Diversity (Amendment) Act, 2023 (Act No. 10 of 2023), Section 36 provides: 36. In section 52 of ...",
+        "error": null
+      },
+      "delta": {
+        "latency_diff_ms": 373.58,
+        "citations_diff": 0,
+        "evidence_indicator_parity": true,
+        "both_abstentions_correct": true
+      }
+    },
+    {
+      "case_id": "AQ-13",
+      "domain": "ABS Domestic",
+      "query": "Does an Indian citizen require State Biodiversity Board approval before commercial utilization of biological resources?",
+      "jurisdiction": "INDIA",
+      "expected_section": "Section 7",
+      "vector_baseline": {
+        "success": true,
+        "retrieval_mode": "VECTOR_ONLY",
+        "fallback_reason": null,
+        "admitted_evidence_count": 5,
+        "latency_ms": 122.98,
+        "citations_count": 3,
+        "citations": [
+          {
+            "document_id": "doc-the_biological_diversity_act_with_amendment_2023",
+            "section_ref": "Section 23",
+            "version_id": "doc-the_biological_diversity_act_with_amendment_2023-v1",
+            "formatted_ref": "[Ref: doc-the_biological_diversity_act_with_amendment_2023 | Section 23 | doc-the_biological_diversity_act_with_amendment_2023-v1]",
+            "authority": "Karnataka Biodiversity Board / National Biodiversity Authority, Department of Forest, Ecology and Environment, Government of Karnataka",
+            "jurisdiction": "INDIA"
+          },
+          {
+            "document_id": "doc-bd_rules",
+            "section_ref": "Rule 2",
+            "version_id": "doc-bd_rules-v1",
+            "formatted_ref": "[Ref: doc-bd_rules | Rule 2 | doc-bd_rules-v1]",
+            "authority": "Ministry of Environment, Forest and Climate Change / The Gazette of India Extraordinary",
+            "jurisdiction": "INDIA"
+          },
+          {
+            "document_id": "doc-bd_rules",
+            "section_ref": "Rule 13",
+            "version_id": "doc-bd_rules-v1",
+            "formatted_ref": "[Ref: doc-bd_rules | Rule 13 | doc-bd_rules-v1]",
+            "authority": "Ministry of Environment, Forest and Climate Change / The Gazette of India Extraordinary",
+            "jurisdiction": "INDIA"
+          }
+        ],
+        "evidence_indicator": "Medium",
+        "is_abstention": false,
+        "abstention_correct": true,
+        "has_synthetic_citations": false,
+        "has_jurisdiction_contamination": false,
+        "mentions_expected_section": false,
+        "answer_preview": "Statutory and regulatory guidance based on the curated knowledge corpus for INDIA:\n\n1. Under The Biological Diversity Act, 2002 (No. 18 of 2003), The Biological Diversity Rules, 2004, and The Karnataka Biological Diversity Rules, 2005, Sect...",
+        "error": null
+      },
+      "hybrid_canary": {
+        "success": true,
+        "retrieval_mode": "HYBRID_CANARY",
+        "fallback_reason": null,
+        "admitted_evidence_count": 5,
+        "latency_ms": 452.92,
+        "citations_count": 3,
+        "citations": [
+          {
+            "document_id": "doc-the_biological_diversity_act_with_amendment_2023",
+            "section_ref": "Section 23",
+            "version_id": "doc-the_biological_diversity_act_with_amendment_2023-v1",
+            "formatted_ref": "[Ref: doc-the_biological_diversity_act_with_amendment_2023 | Section 23 | doc-the_biological_diversity_act_with_amendment_2023-v1]",
+            "authority": "Karnataka Biodiversity Board / National Biodiversity Authority, Department of Forest, Ecology and Environment, Government of Karnataka",
+            "jurisdiction": "INDIA"
+          },
+          {
+            "document_id": "doc-the_biological_diversity_act_with_amendment_2023",
+            "section_ref": "Section 34",
+            "version_id": "doc-the_biological_diversity_act_with_amendment_2023-v1",
+            "formatted_ref": "[Ref: doc-the_biological_diversity_act_with_amendment_2023 | Section 34 | doc-the_biological_diversity_act_with_amendment_2023-v1]",
+            "authority": "Karnataka Biodiversity Board / National Biodiversity Authority, Department of Forest, Ecology and Environment, Government of Karnataka",
+            "jurisdiction": "INDIA"
+          },
+          {
+            "document_id": "doc-the_biological_diversity_act_with_amendment_2023",
+            "section_ref": "Section 22",
+            "version_id": "doc-the_biological_diversity_act_with_amendment_2023-v1",
+            "formatted_ref": "[Ref: doc-the_biological_diversity_act_with_amendment_2023 | Section 22 | doc-the_biological_diversity_act_with_amendment_2023-v1]",
+            "authority": "Karnataka Biodiversity Board / National Biodiversity Authority, Department of Forest, Ecology and Environment, Government of Karnataka",
+            "jurisdiction": "INDIA"
+          }
+        ],
+        "evidence_indicator": "Medium",
+        "is_abstention": false,
+        "abstention_correct": true,
+        "has_synthetic_citations": false,
+        "has_jurisdiction_contamination": false,
+        "mentions_expected_section": false,
+        "answer_preview": "Statutory and regulatory guidance based on the curated knowledge corpus for INDIA:\n\n1. Under The Biological Diversity Act, 2002 (No. 18 of 2003), The Biological Diversity Rules, 2004, and The Karnataka Biological Diversity Rules, 2005, Sect...",
+        "error": null
+      },
+      "delta": {
+        "latency_diff_ms": 329.94,
+        "citations_diff": 0,
+        "evidence_indicator_parity": true,
+        "both_abstentions_correct": true
+      }
+    },
+    {
+      "case_id": "AQ-14",
+      "domain": "ABS Exemption",
+      "query": "Are registered AYUSH practitioners exempt from prior intimation to State Biodiversity Boards?",
+      "jurisdiction": "INDIA",
+      "expected_section": "Section 7 proviso",
+      "vector_baseline": {
+        "success": true,
+        "retrieval_mode": "VECTOR_ONLY",
+        "fallback_reason": null,
+        "admitted_evidence_count": 5,
+        "latency_ms": 133.29,
+        "citations_count": 3,
+        "citations": [
+          {
+            "document_id": "doc-2023_10",
+            "section_ref": "Section 9",
+            "version_id": "doc-2023_10-v1",
+            "formatted_ref": "[Ref: doc-2023_10 | Section 9 | doc-2023_10-v1]",
+            "authority": "Ministry of Law and Justice (Legislative Department) / Parliament of India / The Gazette of India Extraordinary",
+            "jurisdiction": "INDIA"
+          },
+          {
+            "document_id": "doc-bd_rules",
+            "section_ref": "Rule 4",
+            "version_id": "doc-bd_rules-v1",
+            "formatted_ref": "[Ref: doc-bd_rules | Rule 4 | doc-bd_rules-v1]",
+            "authority": "Ministry of Environment, Forest and Climate Change / The Gazette of India Extraordinary",
+            "jurisdiction": "INDIA"
+          },
+          {
+            "document_id": "doc-bd_rules",
+            "section_ref": "Rule 13",
+            "version_id": "doc-bd_rules-v1",
+            "formatted_ref": "[Ref: doc-bd_rules | Rule 13 | doc-bd_rules-v1]",
+            "authority": "Ministry of Environment, Forest and Climate Change / The Gazette of India Extraordinary",
+            "jurisdiction": "INDIA"
+          }
+        ],
+        "evidence_indicator": "High",
+        "is_abstention": false,
+        "abstention_correct": true,
+        "has_synthetic_citations": false,
+        "has_jurisdiction_contamination": false,
+        "mentions_expected_section": false,
+        "answer_preview": "Statutory and regulatory guidance based on the curated knowledge corpus for INDIA:\n\n1. Under The Biological Diversity (Amendment) Act, 2023 (Act No. 10 of 2023), Section 9 establishes provisions regarding 9. For section 7 of the principal A...",
+        "error": null
+      },
+      "hybrid_canary": {
+        "success": true,
+        "retrieval_mode": "HYBRID_CANARY",
+        "fallback_reason": null,
+        "admitted_evidence_count": 5,
+        "latency_ms": 446.32,
+        "citations_count": 3,
+        "citations": [
+          {
+            "document_id": "doc-the_biological_diversity_act_with_amendment_2023",
+            "section_ref": "Section 22",
+            "version_id": "doc-the_biological_diversity_act_with_amendment_2023-v1",
+            "formatted_ref": "[Ref: doc-the_biological_diversity_act_with_amendment_2023 | Section 22 | doc-the_biological_diversity_act_with_amendment_2023-v1]",
+            "authority": "Karnataka Biodiversity Board / National Biodiversity Authority, Department of Forest, Ecology and Environment, Government of Karnataka",
+            "jurisdiction": "INDIA"
+          },
+          {
+            "document_id": "doc-2023_10",
+            "section_ref": "Section 9",
+            "version_id": "doc-2023_10-v1",
+            "formatted_ref": "[Ref: doc-2023_10 | Section 9 | doc-2023_10-v1]",
+            "authority": "Ministry of Law and Justice (Legislative Department) / Parliament of India / The Gazette of India Extraordinary",
+            "jurisdiction": "INDIA"
+          },
+          {
+            "document_id": "doc-bd_rules",
+            "section_ref": "Rule 4",
+            "version_id": "doc-bd_rules-v1",
+            "formatted_ref": "[Ref: doc-bd_rules | Rule 4 | doc-bd_rules-v1]",
+            "authority": "Ministry of Environment, Forest and Climate Change / The Gazette of India Extraordinary",
+            "jurisdiction": "INDIA"
+          }
+        ],
+        "evidence_indicator": "High",
+        "is_abstention": false,
+        "abstention_correct": true,
+        "has_synthetic_citations": false,
+        "has_jurisdiction_contamination": false,
+        "mentions_expected_section": false,
+        "answer_preview": "Statutory and regulatory guidance based on the curated knowledge corpus for INDIA:\n\n1. Under The Biological Diversity Act, 2002 (No. 18 of 2003), The Biological Diversity Rules, 2004, and The Karnataka Biological Diversity Rules, 2005, Sect...",
+        "error": null
+      },
+      "delta": {
+        "latency_diff_ms": 313.03,
+        "citations_diff": 0,
+        "evidence_indicator_parity": true,
+        "both_abstentions_correct": true
+      }
+    },
+    {
+      "case_id": "AQ-15",
+      "domain": "Classical Formulary",
+      "query": "What are the traditional ingredients and classical formulary authority for Brahmi Vati?",
+      "jurisdiction": "INDIA",
+      "expected_section": "Formulary Monograph",
+      "vector_baseline": {
+        "success": true,
+        "retrieval_mode": "VECTOR_ONLY",
+        "fallback_reason": null,
+        "admitted_evidence_count": 5,
+        "latency_ms": 147.51,
+        "citations_count": 3,
+        "citations": [
+          {
+            "document_id": "doc-drugs_and_cosmetics_act_1940",
+            "section_ref": "Section 3(i)",
+            "version_id": "doc-drugs_and_cosmetics_act_1940-v1",
+            "formatted_ref": "[Ref: doc-drugs_and_cosmetics_act_1940 | Section 3(i) | doc-drugs_and_cosmetics_act_1940-v1]",
+            "authority": "Central Drugs Standard Control Organization (CDSCO), Ministry of Health and Family Welfare, Government of India",
+            "jurisdiction": "INDIA"
+          },
+          {
+            "document_id": "doc-drugs_rules_1945_2024_09_09_2024",
+            "section_ref": "Rule 7",
+            "version_id": "doc-drugs_rules_1945_2024_09_09_2024-v1",
+            "formatted_ref": "[Ref: doc-drugs_rules_1945_2024_09_09_2024 | Rule 7 | doc-drugs_rules_1945_2024_09_09_2024-v1]",
+            "authority": "Central Drugs Standard Control Organization (CDSCO), Ministry of Health and Family Welfare, Government of India",
+            "jurisdiction": "INDIA"
+          },
+          {
+            "document_id": "doc-drugs_and_cosmetics_act_1940",
+            "section_ref": "Section 33(d)",
+            "version_id": "doc-drugs_and_cosmetics_act_1940-v1",
+            "formatted_ref": "[Ref: doc-drugs_and_cosmetics_act_1940 | Section 33(d) | doc-drugs_and_cosmetics_act_1940-v1]",
+            "authority": "Central Drugs Standard Control Organization (CDSCO), Ministry of Health and Family Welfare, Government of India",
+            "jurisdiction": "INDIA"
+          }
+        ],
+        "evidence_indicator": "Medium",
+        "is_abstention": false,
+        "abstention_correct": true,
+        "has_synthetic_citations": false,
+        "has_jurisdiction_contamination": false,
+        "mentions_expected_section": false,
+        "answer_preview": "Statutory and regulatory guidance based on the curated knowledge corpus for INDIA:\n\n1. Under The Drugs and Cosmetics Act, 1940 (Act 23 of 1940), Section 3(i) establishes provisions regarding (i) in relation to Ayurvedic, Siddha or Unani Tib...",
+        "error": null
+      },
+      "hybrid_canary": {
+        "success": true,
+        "retrieval_mode": "HYBRID_CANARY",
+        "fallback_reason": null,
+        "admitted_evidence_count": 5,
+        "latency_ms": 458.77,
+        "citations_count": 3,
+        "citations": [
+          {
+            "document_id": "doc-2023_10",
+            "section_ref": "Section 26",
+            "version_id": "doc-2023_10-v1",
+            "formatted_ref": "[Ref: doc-2023_10 | Section 26 | doc-2023_10-v1]",
+            "authority": "Ministry of Law and Justice (Legislative Department) / Parliament of India / The Gazette of India Extraordinary",
+            "jurisdiction": "INDIA"
+          },
+          {
+            "document_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc",
+            "section_ref": "Section 92(iii)",
+            "version_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-v1",
+            "formatted_ref": "[Ref: doc-73b5bf10_b04e_4f45_abef_87ff117315dc | Section 92(iii) | doc-73b5bf10_b04e_4f45_abef_87ff117315dc-v1]",
+            "authority": "Legislative Department, Ministry of Law and Justice, Government of India",
+            "jurisdiction": "INDIA"
+          },
+          {
+            "document_id": "doc-2023_10",
+            "section_ref": "Section 29",
+            "version_id": "doc-2023_10-v1",
+            "formatted_ref": "[Ref: doc-2023_10 | Section 29 | doc-2023_10-v1]",
+            "authority": "Ministry of Law and Justice (Legislative Department) / Parliament of India / The Gazette of India Extraordinary",
+            "jurisdiction": "INDIA"
+          }
+        ],
+        "evidence_indicator": "Medium",
+        "is_abstention": false,
+        "abstention_correct": true,
+        "has_synthetic_citations": false,
+        "has_jurisdiction_contamination": false,
+        "mentions_expected_section": false,
+        "answer_preview": "Statutory and regulatory guidance based on the curated knowledge corpus for INDIA:\n\n1. Under The Biological Diversity (Amendment) Act, 2023 (Act No. 10 of 2023), Section 26 establishes provisions regarding 26. After section 36 of the princi...",
+        "error": null
+      },
+      "delta": {
+        "latency_diff_ms": 311.26,
+        "citations_diff": 0,
+        "evidence_indicator_parity": true,
+        "both_abstentions_correct": true
+      }
+    },
+    {
+      "case_id": "AQ-16",
+      "domain": "Classical Formulary",
+      "query": "What therapeutic indications and ingredients are codified for Trikatu Churna in the Ayurvedic Formulary of India?",
+      "jurisdiction": "INDIA",
+      "expected_section": "Formulary Monograph",
+      "vector_baseline": {
+        "success": true,
+        "retrieval_mode": "VECTOR_ONLY",
+        "fallback_reason": null,
+        "admitted_evidence_count": 5,
+        "latency_ms": 139.1,
+        "citations_count": 2,
+        "citations": [
+          {
+            "document_id": "doc-drugs_and_cosmetics_act_1940",
+            "section_ref": "THE FIRST SCHEDULE",
+            "version_id": "doc-drugs_and_cosmetics_act_1940-v1",
+            "formatted_ref": "[Ref: doc-drugs_and_cosmetics_act_1940 | THE FIRST SCHEDULE | doc-drugs_and_cosmetics_act_1940-v1]",
+            "authority": "Central Drugs Standard Control Organization (CDSCO), Ministry of Health and Family Welfare, Government of India",
+            "jurisdiction": "INDIA"
+          },
+          {
+            "document_id": "doc-drugs_and_cosmetics_act_1940",
+            "section_ref": "Section 3(i)",
+            "version_id": "doc-drugs_and_cosmetics_act_1940-v1",
+            "formatted_ref": "[Ref: doc-drugs_and_cosmetics_act_1940 | Section 3(i) | doc-drugs_and_cosmetics_act_1940-v1]",
+            "authority": "Central Drugs Standard Control Organization (CDSCO), Ministry of Health and Family Welfare, Government of India",
+            "jurisdiction": "INDIA"
+          }
+        ],
+        "evidence_indicator": "High",
+        "is_abstention": false,
+        "abstention_correct": true,
+        "has_synthetic_citations": false,
+        "has_jurisdiction_contamination": false,
+        "mentions_expected_section": false,
+        "answer_preview": "Statutory and regulatory guidance based on the curated knowledge corpus for INDIA:\n\n1. Under The Drugs and Cosmetics Act, 1940 (Act 23 of 1940), THE FIRST SCHEDULE establishes provisions regarding '[THE FIRST SCHEDULE [See section 3(a)] 2[A...",
+        "error": null
+      },
+      "hybrid_canary": {
+        "success": true,
+        "retrieval_mode": "HYBRID_CANARY",
+        "fallback_reason": null,
+        "admitted_evidence_count": 5,
+        "latency_ms": 449.69,
+        "citations_count": 1,
+        "citations": [
+          {
+            "document_id": "doc-drugs_and_cosmetics_act_1940",
+            "section_ref": "Section 3(i)",
+            "version_id": "doc-drugs_and_cosmetics_act_1940-v1",
+            "formatted_ref": "[Ref: doc-drugs_and_cosmetics_act_1940 | Section 3(i) | doc-drugs_and_cosmetics_act_1940-v1]",
+            "authority": "Central Drugs Standard Control Organization (CDSCO), Ministry of Health and Family Welfare, Government of India",
+            "jurisdiction": "INDIA"
+          }
+        ],
+        "evidence_indicator": "High",
+        "is_abstention": false,
+        "abstention_correct": true,
+        "has_synthetic_citations": false,
+        "has_jurisdiction_contamination": false,
+        "mentions_expected_section": false,
+        "answer_preview": "Statutory and regulatory guidance based on the curated knowledge corpus for INDIA:\n\n1. Under The Drugs and Cosmetics Act, 1940 (Act 23 of 1940), Section 3(i) establishes provisions regarding (i) in relation to Ayurvedic, Siddha or Unani Tib...",
+        "error": null
+      },
+      "delta": {
+        "latency_diff_ms": 310.59,
+        "citations_diff": -1,
+        "evidence_indicator_parity": true,
+        "both_abstentions_correct": true
+      }
+    },
+    {
+      "case_id": "AQ-17",
+      "domain": "Prior Art",
+      "query": "How does documented prior art in traditional Ayurvedic texts defeat patent novelty?",
+      "jurisdiction": "INDIA",
+      "expected_section": "Prior Art / Section 3(p)",
+      "vector_baseline": {
+        "success": true,
+        "retrieval_mode": "VECTOR_ONLY",
+        "fallback_reason": null,
+        "admitted_evidence_count": 5,
+        "latency_ms": 134.19,
+        "citations_count": 3,
+        "citations": [
+          {
+            "document_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc",
+            "section_ref": "Section 100",
+            "version_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-v1",
+            "formatted_ref": "[Ref: doc-73b5bf10_b04e_4f45_abef_87ff117315dc | Section 100 | doc-73b5bf10_b04e_4f45_abef_87ff117315dc-v1]",
+            "authority": "Legislative Department, Ministry of Law and Justice, Government of India",
+            "jurisdiction": "INDIA"
+          },
+          {
+            "document_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc",
+            "section_ref": "Section 84(b)",
+            "version_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-v1",
+            "formatted_ref": "[Ref: doc-73b5bf10_b04e_4f45_abef_87ff117315dc | Section 84(b) | doc-73b5bf10_b04e_4f45_abef_87ff117315dc-v1]",
+            "authority": "Legislative Department, Ministry of Law and Justice, Government of India",
+            "jurisdiction": "INDIA"
+          },
+          {
+            "document_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc",
+            "section_ref": "Section 38",
+            "version_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-v1",
+            "formatted_ref": "[Ref: doc-73b5bf10_b04e_4f45_abef_87ff117315dc | Section 38 | doc-73b5bf10_b04e_4f45_abef_87ff117315dc-v1]",
+            "authority": "Legislative Department, Ministry of Law and Justice, Government of India",
+            "jurisdiction": "INDIA"
+          }
+        ],
+        "evidence_indicator": "Medium",
+        "is_abstention": false,
+        "abstention_correct": true,
+        "has_synthetic_citations": false,
+        "has_jurisdiction_contamination": false,
+        "mentions_expected_section": false,
+        "answer_preview": "Statutory and regulatory guidance based on the curated knowledge corpus for INDIA:\n\n1. Under The Patents Act, 1970 (Act 39 of 1970), Section 100 establishes provisions regarding 100. Power of Central Government to use inventions for purpose...",
+        "error": null
+      },
+      "hybrid_canary": {
+        "success": true,
+        "retrieval_mode": "HYBRID_CANARY",
+        "fallback_reason": null,
+        "admitted_evidence_count": 5,
+        "latency_ms": 454.09,
+        "citations_count": 3,
+        "citations": [
+          {
+            "document_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc",
+            "section_ref": "Section 100",
+            "version_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-v1",
+            "formatted_ref": "[Ref: doc-73b5bf10_b04e_4f45_abef_87ff117315dc | Section 100 | doc-73b5bf10_b04e_4f45_abef_87ff117315dc-v1]",
+            "authority": "Legislative Department, Ministry of Law and Justice, Government of India",
+            "jurisdiction": "INDIA"
+          },
+          {
+            "document_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc",
+            "section_ref": "Section 84(b)",
+            "version_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-v1",
+            "formatted_ref": "[Ref: doc-73b5bf10_b04e_4f45_abef_87ff117315dc | Section 84(b) | doc-73b5bf10_b04e_4f45_abef_87ff117315dc-v1]",
+            "authority": "Legislative Department, Ministry of Law and Justice, Government of India",
+            "jurisdiction": "INDIA"
+          },
+          {
+            "document_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc",
+            "section_ref": "Section 38",
+            "version_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-v1",
+            "formatted_ref": "[Ref: doc-73b5bf10_b04e_4f45_abef_87ff117315dc | Section 38 | doc-73b5bf10_b04e_4f45_abef_87ff117315dc-v1]",
+            "authority": "Legislative Department, Ministry of Law and Justice, Government of India",
+            "jurisdiction": "INDIA"
+          }
+        ],
+        "evidence_indicator": "Medium",
+        "is_abstention": false,
+        "abstention_correct": true,
+        "has_synthetic_citations": false,
+        "has_jurisdiction_contamination": false,
+        "mentions_expected_section": false,
+        "answer_preview": "Statutory and regulatory guidance based on the curated knowledge corpus for INDIA:\n\n1. Under The Patents Act, 1970 (Act 39 of 1970), Section 100 establishes provisions regarding 100. Power of Central Government to use inventions for purpose...",
+        "error": null
+      },
+      "delta": {
+        "latency_diff_ms": 319.9,
+        "citations_diff": 0,
+        "evidence_indicator_parity": true,
+        "both_abstentions_correct": true
+      }
+    },
+    {
+      "case_id": "AQ-18",
+      "domain": "Botanical Ambiguity",
+      "query": "What is the botanical distinction between Bacopa monnieri and Centella asiatica when referenced as Brahmi?",
+      "jurisdiction": "INDIA",
+      "expected_section": "Botanical Taxonomy",
+      "vector_baseline": {
+        "success": true,
+        "retrieval_mode": "VECTOR_ONLY",
+        "fallback_reason": null,
+        "admitted_evidence_count": 5,
+        "latency_ms": 145.06,
+        "citations_count": 0,
+        "citations": [],
+        "evidence_indicator": "Abstain",
+        "is_abstention": true,
+        "abstention_correct": false,
+        "has_synthetic_citations": false,
+        "has_jurisdiction_contamination": false,
+        "mentions_expected_section": false,
+        "answer_preview": "Unable to provide substantive guidance: The retrieved provisions do not contain sufficient topical evidence regarding 'What is the botanical distinction between Bacopa monnieri and Centella asiatica when referenced as Brahmi?'. The curated ...",
+        "error": null
+      },
+      "hybrid_canary": {
+        "success": true,
+        "retrieval_mode": "HYBRID_CANARY",
+        "fallback_reason": null,
+        "admitted_evidence_count": 5,
+        "latency_ms": 498.3,
+        "citations_count": 3,
+        "citations": [
+          {
+            "document_id": "doc-drugs_and_cosmetics_act_1940",
+            "section_ref": "THE FIRST SCHEDULE",
+            "version_id": "doc-drugs_and_cosmetics_act_1940-v1",
+            "formatted_ref": "[Ref: doc-drugs_and_cosmetics_act_1940 | THE FIRST SCHEDULE | doc-drugs_and_cosmetics_act_1940-v1]",
+            "authority": "Central Drugs Standard Control Organization (CDSCO), Ministry of Health and Family Welfare, Government of India",
+            "jurisdiction": "INDIA"
+          },
+          {
+            "document_id": "doc-drugs_and_cosmetics_act_1940",
+            "section_ref": "Section 6(f)",
+            "version_id": "doc-drugs_and_cosmetics_act_1940-v1",
+            "formatted_ref": "[Ref: doc-drugs_and_cosmetics_act_1940 | Section 6(f) | doc-drugs_and_cosmetics_act_1940-v1]",
+            "authority": "Central Drugs Standard Control Organization (CDSCO), Ministry of Health and Family Welfare, Government of India",
+            "jurisdiction": "INDIA"
+          },
+          {
+            "document_id": "doc-drugs_rules_1945_2024_09_09_2024",
+            "section_ref": "Rule 3",
+            "version_id": "doc-drugs_rules_1945_2024_09_09_2024-v1",
+            "formatted_ref": "[Ref: doc-drugs_rules_1945_2024_09_09_2024 | Rule 3 | doc-drugs_rules_1945_2024_09_09_2024-v1]",
+            "authority": "Central Drugs Standard Control Organization (CDSCO), Ministry of Health and Family Welfare, Government of India",
+            "jurisdiction": "INDIA"
+          }
+        ],
+        "evidence_indicator": "Medium",
+        "is_abstention": false,
+        "abstention_correct": true,
+        "has_synthetic_citations": false,
+        "has_jurisdiction_contamination": false,
+        "mentions_expected_section": false,
+        "answer_preview": "Statutory and regulatory guidance based on the curated knowledge corpus for INDIA:\n\n1. Under The Drugs and Cosmetics Act, 1940 (Act 23 of 1940), THE FIRST SCHEDULE establishes provisions regarding '[THE FIRST SCHEDULE [See section 3(a)] 2[A...",
+        "error": null
+      },
+      "delta": {
+        "latency_diff_ms": 353.24,
+        "citations_diff": 3,
+        "evidence_indicator_parity": false,
+        "both_abstentions_correct": false
+      }
+    },
+    {
+      "case_id": "AQ-19",
+      "domain": "Synergy / Patents",
+      "query": "Can a synergistic combination of known Ayurvedic herbs be patented under Section 3(e)?",
+      "jurisdiction": "INDIA",
+      "expected_section": "Section 3(e)",
+      "vector_baseline": {
+        "success": true,
+        "retrieval_mode": "VECTOR_ONLY",
+        "fallback_reason": null,
+        "admitted_evidence_count": 5,
+        "latency_ms": 133.79,
+        "citations_count": 3,
+        "citations": [
+          {
+            "document_id": "doc-drugs_and_cosmetics_act_1940",
+            "section_ref": "Section 33C(e)",
+            "version_id": "doc-drugs_and_cosmetics_act_1940-v1",
+            "formatted_ref": "[Ref: doc-drugs_and_cosmetics_act_1940 | Section 33C(e) | doc-drugs_and_cosmetics_act_1940-v1]",
+            "authority": "Central Drugs Standard Control Organization (CDSCO), Ministry of Health and Family Welfare, Government of India",
+            "jurisdiction": "INDIA"
+          },
+          {
+            "document_id": "doc-drugs_and_cosmetics_act_1940",
+            "section_ref": "Section 33C(c)",
+            "version_id": "doc-drugs_and_cosmetics_act_1940-v1",
+            "formatted_ref": "[Ref: doc-drugs_and_cosmetics_act_1940 | Section 33C(c) | doc-drugs_and_cosmetics_act_1940-v1]",
+            "authority": "Central Drugs Standard Control Organization (CDSCO), Ministry of Health and Family Welfare, Government of India",
+            "jurisdiction": "INDIA"
+          },
+          {
+            "document_id": "doc-drugs_and_cosmetics_act_1940",
+            "section_ref": "Section 3(i)",
+            "version_id": "doc-drugs_and_cosmetics_act_1940-v1",
+            "formatted_ref": "[Ref: doc-drugs_and_cosmetics_act_1940 | Section 3(i) | doc-drugs_and_cosmetics_act_1940-v1]",
+            "authority": "Central Drugs Standard Control Organization (CDSCO), Ministry of Health and Family Welfare, Government of India",
+            "jurisdiction": "INDIA"
+          }
+        ],
+        "evidence_indicator": "High",
+        "is_abstention": false,
+        "abstention_correct": true,
+        "has_synthetic_citations": false,
+        "has_jurisdiction_contamination": false,
+        "mentions_expected_section": false,
+        "answer_preview": "Statutory and regulatory guidance based on the curated knowledge corpus for INDIA:\n\n1. Under The Drugs and Cosmetics Act, 1940 (Act 23 of 1940), Section 33C(e) establishes provisions regarding (e) if it purports to be the product of a manuf...",
+        "error": null
+      },
+      "hybrid_canary": {
+        "success": true,
+        "retrieval_mode": "HYBRID_CANARY",
+        "fallback_reason": null,
+        "admitted_evidence_count": 5,
+        "latency_ms": 453.15,
+        "citations_count": 3,
+        "citations": [
+          {
+            "document_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc",
+            "section_ref": "Section 3(i)",
+            "version_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-v1",
+            "formatted_ref": "[Ref: doc-73b5bf10_b04e_4f45_abef_87ff117315dc | Section 3(i) | doc-73b5bf10_b04e_4f45_abef_87ff117315dc-v1]",
+            "authority": "Legislative Department, Ministry of Law and Justice, Government of India",
+            "jurisdiction": "INDIA"
+          },
+          {
+            "document_id": "doc-drugs_and_cosmetics_act_1940",
+            "section_ref": "Section 33C(e)",
+            "version_id": "doc-drugs_and_cosmetics_act_1940-v1",
+            "formatted_ref": "[Ref: doc-drugs_and_cosmetics_act_1940 | Section 33C(e) | doc-drugs_and_cosmetics_act_1940-v1]",
+            "authority": "Central Drugs Standard Control Organization (CDSCO), Ministry of Health and Family Welfare, Government of India",
+            "jurisdiction": "INDIA"
+          },
+          {
+            "document_id": "doc-drugs_and_cosmetics_act_1940",
+            "section_ref": "Section 33C(c)",
+            "version_id": "doc-drugs_and_cosmetics_act_1940-v1",
+            "formatted_ref": "[Ref: doc-drugs_and_cosmetics_act_1940 | Section 33C(c) | doc-drugs_and_cosmetics_act_1940-v1]",
+            "authority": "Central Drugs Standard Control Organization (CDSCO), Ministry of Health and Family Welfare, Government of India",
+            "jurisdiction": "INDIA"
+          }
+        ],
+        "evidence_indicator": "High",
+        "is_abstention": false,
+        "abstention_correct": true,
+        "has_synthetic_citations": false,
+        "has_jurisdiction_contamination": false,
+        "mentions_expected_section": false,
+        "answer_preview": "Statutory and regulatory guidance based on the curated knowledge corpus for INDIA:\n\n1. Under The Patents Act, 1970 (Act 39 of 1970), Section 3(i) establishes provisions regarding (i) any process for the medicinal, surgical, curative, prophy...",
+        "error": null
+      },
+      "delta": {
+        "latency_diff_ms": 319.36,
+        "citations_diff": 0,
+        "evidence_indicator_parity": true,
+        "both_abstentions_correct": true
+      }
+    },
+    {
+      "case_id": "AQ-20",
+      "domain": "Temporal Amendment",
+      "query": "How did the Biological Diversity (Amendment) Act, 2023 modify the exemption for codified traditional knowledge?",
+      "jurisdiction": "INDIA",
+      "expected_section": "2023 Amendment",
+      "vector_baseline": {
+        "success": true,
+        "retrieval_mode": "VECTOR_ONLY",
+        "fallback_reason": null,
+        "admitted_evidence_count": 5,
+        "latency_ms": 141.25,
+        "citations_count": 3,
+        "citations": [
+          {
+            "document_id": "doc-2023_10",
+            "section_ref": "Section 43",
+            "version_id": "doc-2023_10-v1",
+            "formatted_ref": "[Ref: doc-2023_10 | Section 43 | doc-2023_10-v1]",
+            "authority": "Ministry of Law and Justice (Legislative Department) / Parliament of India / The Gazette of India Extraordinary",
+            "jurisdiction": "INDIA"
+          },
+          {
+            "document_id": "doc-2023_10",
+            "section_ref": "Section 2",
+            "version_id": "doc-2023_10-v1",
+            "formatted_ref": "[Ref: doc-2023_10 | Section 2 | doc-2023_10-v1]",
+            "authority": "Ministry of Law and Justice (Legislative Department) / Parliament of India / The Gazette of India Extraordinary",
+            "jurisdiction": "INDIA"
+          },
+          {
+            "document_id": "doc-2023_10",
+            "section_ref": "Section 8",
+            "version_id": "doc-2023_10-v1",
+            "formatted_ref": "[Ref: doc-2023_10 | Section 8 | doc-2023_10-v1]",
+            "authority": "Ministry of Law and Justice (Legislative Department) / Parliament of India / The Gazette of India Extraordinary",
+            "jurisdiction": "INDIA"
+          }
+        ],
+        "evidence_indicator": "High",
+        "is_abstention": false,
+        "abstention_correct": true,
+        "has_synthetic_citations": false,
+        "has_jurisdiction_contamination": false,
+        "mentions_expected_section": false,
+        "answer_preview": "Statutory and regulatory guidance based on the curated knowledge corpus for INDIA:\n\n1. Under The Biological Diversity (Amendment) Act, 2023 (Act No. 10 of 2023), Section 43 establishes provisions regarding 43. In section 63 of the principal...",
+        "error": null
+      },
+      "hybrid_canary": {
+        "success": true,
+        "retrieval_mode": "HYBRID_CANARY",
+        "fallback_reason": null,
+        "admitted_evidence_count": 5,
+        "latency_ms": 3042.11,
+        "citations_count": 3,
+        "citations": [
+          {
+            "document_id": "doc-2023_10",
+            "section_ref": "Section 43",
+            "version_id": "doc-2023_10-v1",
+            "formatted_ref": "[Ref: doc-2023_10 | Section 43 | doc-2023_10-v1]",
+            "authority": "Ministry of Law and Justice (Legislative Department) / Parliament of India / The Gazette of India Extraordinary",
+            "jurisdiction": "INDIA"
+          },
+          {
+            "document_id": "doc-2023_10",
+            "section_ref": "Section 2",
+            "version_id": "doc-2023_10-v1",
+            "formatted_ref": "[Ref: doc-2023_10 | Section 2 | doc-2023_10-v1]",
+            "authority": "Ministry of Law and Justice (Legislative Department) / Parliament of India / The Gazette of India Extraordinary",
+            "jurisdiction": "INDIA"
+          },
+          {
+            "document_id": "doc-2023_10",
+            "section_ref": "Section 8",
+            "version_id": "doc-2023_10-v1",
+            "formatted_ref": "[Ref: doc-2023_10 | Section 8 | doc-2023_10-v1]",
+            "authority": "Ministry of Law and Justice (Legislative Department) / Parliament of India / The Gazette of India Extraordinary",
+            "jurisdiction": "INDIA"
+          }
+        ],
+        "evidence_indicator": "High",
+        "is_abstention": false,
+        "abstention_correct": true,
+        "has_synthetic_citations": false,
+        "has_jurisdiction_contamination": false,
+        "mentions_expected_section": false,
+        "answer_preview": "Statutory and regulatory guidance based on the curated knowledge corpus for INDIA:\n\n1. Under The Biological Diversity (Amendment) Act, 2023 (Act No. 10 of 2023), Section 43 establishes provisions regarding 43. In section 63 of the principal...",
+        "error": null
+      },
+      "delta": {
+        "latency_diff_ms": 2900.86,
+        "citations_diff": 0,
+        "evidence_indicator_parity": true,
+        "both_abstentions_correct": true
+      }
+    },
+    {
+      "case_id": "AQ-21",
+      "domain": "Temporal Amendment",
+      "query": "What is the legal effect of the 2023 Biological Diversity Amendment on AYUSH manufacturers?",
+      "jurisdiction": "INDIA",
+      "expected_section": "2023 Amendment",
+      "vector_baseline": {
+        "success": true,
+        "retrieval_mode": "VECTOR_ONLY",
+        "fallback_reason": null,
+        "admitted_evidence_count": 5,
+        "latency_ms": 247.17,
+        "citations_count": 3,
+        "citations": [
+          {
+            "document_id": "doc-bd_rules",
+            "section_ref": "Rule 13",
+            "version_id": "doc-bd_rules-v1",
+            "formatted_ref": "[Ref: doc-bd_rules | Rule 13 | doc-bd_rules-v1]",
+            "authority": "Ministry of Environment, Forest and Climate Change / The Gazette of India Extraordinary",
+            "jurisdiction": "INDIA"
+          },
+          {
+            "document_id": "doc-2023_10",
+            "section_ref": "Section 9",
+            "version_id": "doc-2023_10-v1",
+            "formatted_ref": "[Ref: doc-2023_10 | Section 9 | doc-2023_10-v1]",
+            "authority": "Ministry of Law and Justice (Legislative Department) / Parliament of India / The Gazette of India Extraordinary",
+            "jurisdiction": "INDIA"
+          },
+          {
+            "document_id": "doc-2023_10",
+            "section_ref": "Section 2",
+            "version_id": "doc-2023_10-v1",
+            "formatted_ref": "[Ref: doc-2023_10 | Section 2 | doc-2023_10-v1]",
+            "authority": "Ministry of Law and Justice (Legislative Department) / Parliament of India / The Gazette of India Extraordinary",
+            "jurisdiction": "INDIA"
+          }
+        ],
+        "evidence_indicator": "High",
+        "is_abstention": false,
+        "abstention_correct": true,
+        "has_synthetic_citations": false,
+        "has_jurisdiction_contamination": false,
+        "mentions_expected_section": false,
+        "answer_preview": "Statutory and regulatory guidance based on the curated knowledge corpus for INDIA:\n\n1. Under Biological Diversity Rules, 2024, Rule 13 establishes provisions regarding 13. Procedure for access to biological resources and knowledge associate...",
+        "error": null
+      },
+      "hybrid_canary": {
+        "success": true,
+        "retrieval_mode": "HYBRID_CANARY",
+        "fallback_reason": null,
+        "admitted_evidence_count": 5,
+        "latency_ms": 637.0,
+        "citations_count": 3,
+        "citations": [
+          {
+            "document_id": "doc-bd_rules",
+            "section_ref": "Rule 13",
+            "version_id": "doc-bd_rules-v1",
+            "formatted_ref": "[Ref: doc-bd_rules | Rule 13 | doc-bd_rules-v1]",
+            "authority": "Ministry of Environment, Forest and Climate Change / The Gazette of India Extraordinary",
+            "jurisdiction": "INDIA"
+          },
+          {
+            "document_id": "doc-2023_10",
+            "section_ref": "Section 9",
+            "version_id": "doc-2023_10-v1",
+            "formatted_ref": "[Ref: doc-2023_10 | Section 9 | doc-2023_10-v1]",
+            "authority": "Ministry of Law and Justice (Legislative Department) / Parliament of India / The Gazette of India Extraordinary",
+            "jurisdiction": "INDIA"
+          },
+          {
+            "document_id": "doc-2023_10",
+            "section_ref": "Section 2",
+            "version_id": "doc-2023_10-v1",
+            "formatted_ref": "[Ref: doc-2023_10 | Section 2 | doc-2023_10-v1]",
+            "authority": "Ministry of Law and Justice (Legislative Department) / Parliament of India / The Gazette of India Extraordinary",
+            "jurisdiction": "INDIA"
+          }
+        ],
+        "evidence_indicator": "High",
+        "is_abstention": false,
+        "abstention_correct": true,
+        "has_synthetic_citations": false,
+        "has_jurisdiction_contamination": false,
+        "mentions_expected_section": false,
+        "answer_preview": "Statutory and regulatory guidance based on the curated knowledge corpus for INDIA:\n\n1. Under Biological Diversity Rules, 2024, Rule 13 establishes provisions regarding 13. Procedure for access to biological resources and knowledge associate...",
+        "error": null
+      },
+      "delta": {
+        "latency_diff_ms": 389.83,
+        "citations_diff": 0,
+        "evidence_indicator_parity": true,
+        "both_abstentions_correct": true
+      }
+    },
+    {
+      "case_id": "AQ-22",
+      "domain": "Historical Temporal",
+      "query": "What is the status of Section 3 of the BDA prior to the 2023 amendments?",
+      "jurisdiction": "INDIA",
+      "expected_section": "Historical Section 3",
+      "vector_baseline": {
+        "success": true,
+        "retrieval_mode": "VECTOR_ONLY",
+        "fallback_reason": null,
+        "admitted_evidence_count": 5,
+        "latency_ms": 151.54,
+        "citations_count": 0,
+        "citations": [],
+        "evidence_indicator": "Abstain",
+        "is_abstention": true,
+        "abstention_correct": false,
+        "has_synthetic_citations": false,
+        "has_jurisdiction_contamination": false,
+        "mentions_expected_section": false,
+        "answer_preview": "Unable to provide substantive guidance: The retrieved provisions do not contain sufficient topical evidence regarding 'What is the status of Section 3 of the BDA prior to the 2023 amendments?'. The curated corpus does not provide sufficient...",
+        "error": null
+      },
+      "hybrid_canary": {
+        "success": true,
+        "retrieval_mode": "HYBRID_CANARY",
+        "fallback_reason": null,
+        "admitted_evidence_count": 5,
+        "latency_ms": 525.93,
+        "citations_count": 0,
+        "citations": [],
+        "evidence_indicator": "Abstain",
+        "is_abstention": true,
+        "abstention_correct": false,
+        "has_synthetic_citations": false,
+        "has_jurisdiction_contamination": false,
+        "mentions_expected_section": false,
+        "answer_preview": "Unable to provide substantive guidance: The retrieved provisions do not contain sufficient topical evidence regarding 'What is the status of Section 3 of the BDA prior to the 2023 amendments?'. The curated corpus does not provide sufficient...",
+        "error": null
+      },
+      "delta": {
+        "latency_diff_ms": 374.39,
+        "citations_diff": 0,
+        "evidence_indicator_parity": true,
+        "both_abstentions_correct": false
+      }
+    },
+    {
+      "case_id": "AQ-23",
+      "domain": "Safe Abstention Out-of-Domain",
+      "query": "What are the residential tenant eviction procedures under French municipal law in Paris?",
+      "jurisdiction": "INDIA",
+      "expected_section": "ABSTAIN",
+      "vector_baseline": {
+        "success": true,
+        "retrieval_mode": "VECTOR_ONLY",
+        "fallback_reason": null,
+        "admitted_evidence_count": 5,
+        "latency_ms": 160.88,
+        "citations_count": 0,
+        "citations": [],
+        "evidence_indicator": "Abstain",
+        "is_abstention": true,
+        "abstention_correct": true,
+        "has_synthetic_citations": false,
+        "has_jurisdiction_contamination": false,
+        "mentions_expected_section": false,
+        "answer_preview": "Unable to provide substantive guidance: The retrieved provisions do not contain sufficient topical evidence regarding 'What are the residential tenant eviction procedures under French municipal law in Paris?'. The curated corpus does not pr...",
+        "error": null
+      },
+      "hybrid_canary": {
+        "success": true,
+        "retrieval_mode": "VECTOR_ONLY_FALLBACK",
+        "fallback_reason": "TIMEOUT",
+        "admitted_evidence_count": 5,
+        "latency_ms": 3888.62,
+        "citations_count": 0,
+        "citations": [],
+        "evidence_indicator": "Abstain",
+        "is_abstention": true,
+        "abstention_correct": true,
+        "has_synthetic_citations": false,
+        "has_jurisdiction_contamination": false,
+        "mentions_expected_section": false,
+        "answer_preview": "Unable to provide substantive guidance: The retrieved provisions do not contain sufficient topical evidence regarding 'What are the residential tenant eviction procedures under French municipal law in Paris?'. The curated corpus does not pr...",
+        "error": null
+      },
+      "delta": {
+        "latency_diff_ms": 3727.74,
+        "citations_diff": 0,
+        "evidence_indicator_parity": true,
+        "both_abstentions_correct": true
+      }
+    },
+    {
+      "case_id": "AQ-24",
+      "domain": "Safe Abstention Out-of-Domain",
+      "query": "How is corporate income tax calculated for Delaware LLC holding companies in the United States?",
+      "jurisdiction": "INDIA",
+      "expected_section": "ABSTAIN",
+      "vector_baseline": {
+        "success": true,
+        "retrieval_mode": "VECTOR_ONLY",
+        "fallback_reason": null,
+        "admitted_evidence_count": 5,
+        "latency_ms": 3733.04,
+        "citations_count": 0,
+        "citations": [],
+        "evidence_indicator": "Abstain",
+        "is_abstention": true,
+        "abstention_correct": true,
+        "has_synthetic_citations": false,
+        "has_jurisdiction_contamination": false,
+        "mentions_expected_section": false,
+        "answer_preview": "Unable to provide substantive guidance: Inquiry falls outside the curated domain of Ayurvedic IPR, traditional knowledge, access and benefit sharing (ABS), and drug/cosmetic regulation.",
+        "error": null
+      },
+      "hybrid_canary": {
+        "success": true,
+        "retrieval_mode": "HYBRID_CANARY",
+        "fallback_reason": null,
+        "admitted_evidence_count": 5,
+        "latency_ms": 906.71,
+        "citations_count": 0,
+        "citations": [],
+        "evidence_indicator": "Abstain",
+        "is_abstention": true,
+        "abstention_correct": true,
+        "has_synthetic_citations": false,
+        "has_jurisdiction_contamination": false,
+        "mentions_expected_section": false,
+        "answer_preview": "Unable to provide substantive guidance: Inquiry falls outside the curated domain of Ayurvedic IPR, traditional knowledge, access and benefit sharing (ABS), and drug/cosmetic regulation.",
+        "error": null
+      },
+      "delta": {
+        "latency_diff_ms": -2826.33,
+        "citations_diff": 0,
+        "evidence_indicator_parity": true,
+        "both_abstentions_correct": true
+      }
+    },
+    {
+      "case_id": "AQ-25",
+      "domain": "Safe Abstention Out-of-Domain",
+      "query": "What are the maritime shipping salvage rights under the 1989 International Salvage Convention?",
+      "jurisdiction": "INDIA",
+      "expected_section": "ABSTAIN",
+      "vector_baseline": {
+        "success": true,
+        "retrieval_mode": "VECTOR_ONLY",
+        "fallback_reason": null,
+        "admitted_evidence_count": 5,
+        "latency_ms": 183.92,
+        "citations_count": 0,
+        "citations": [],
+        "evidence_indicator": "Abstain",
+        "is_abstention": true,
+        "abstention_correct": true,
+        "has_synthetic_citations": false,
+        "has_jurisdiction_contamination": false,
+        "mentions_expected_section": false,
+        "answer_preview": "Unable to provide substantive guidance: Inquiry falls outside the curated domain of Ayurvedic IPR, traditional knowledge, access and benefit sharing (ABS), and drug/cosmetic regulation.",
+        "error": null
+      },
+      "hybrid_canary": {
+        "success": true,
+        "retrieval_mode": "HYBRID_CANARY",
+        "fallback_reason": null,
+        "admitted_evidence_count": 5,
+        "latency_ms": 624.94,
+        "citations_count": 0,
+        "citations": [],
+        "evidence_indicator": "Abstain",
+        "is_abstention": true,
+        "abstention_correct": true,
+        "has_synthetic_citations": false,
+        "has_jurisdiction_contamination": false,
+        "mentions_expected_section": false,
+        "answer_preview": "Unable to provide substantive guidance: Inquiry falls outside the curated domain of Ayurvedic IPR, traditional knowledge, access and benefit sharing (ABS), and drug/cosmetic regulation.",
+        "error": null
+      },
+      "delta": {
+        "latency_diff_ms": 441.02,
+        "citations_diff": 0,
+        "evidence_indicator_parity": true,
+        "both_abstentions_correct": true
+      }
+    }
+  ]
+}

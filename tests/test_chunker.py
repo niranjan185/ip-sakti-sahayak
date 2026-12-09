@@ -14,10 +14,11 @@ Validates:
 
 import json
 from pathlib import Path
+import tempfile
 import unittest
 
 from backend.app.core.constants import Jurisdiction
-from backend.app.schemas.legal_document import ExtractedDocument, LegalChunk
+from backend.app.schemas.legal_document import ExtractedDocument, ExtractedPage, LegalChunk
 from backend.app.services.ingestion.chunker import StructuralLegalChunker
 
 
@@ -180,27 +181,122 @@ class TestStructuralLegalChunker(unittest.TestCase):
 
     def test_duplicate_detection(self):
         """Verify that duplicate files sharing identical SHA-256 hashes are detected and skipped."""
-        summary = self.chunker.chunk_all()
-        skipped_dupes = summary["skipped_duplicates"]
-        self.assertEqual(len(skipped_dupes), 2)
+        with tempfile.TemporaryDirectory() as tmp_dir:
+            summary = self.chunker.chunk_all(output_dir=Path(tmp_dir))
+            skipped_dupes = summary["skipped_duplicates"]
+            self.assertEqual(len(skipped_dupes), 2)
 
-        duplicate_filenames = {d["duplicate_filename"] for d in skipped_dupes}
-        self.assertIn("73b5bf10-b04e-4f45-abef-87ff117315dc (1).pdf", duplicate_filenames)
-        self.assertIn("The_Biological_Diversity_Act_with-Amendment-2023 (1).pdf", duplicate_filenames)
+            duplicate_filenames = {d["duplicate_filename"] for d in skipped_dupes}
+            self.assertIn("73b5bf10-b04e-4f45-abef-87ff117315dc (1).pdf", duplicate_filenames)
+            self.assertIn("The_Biological_Diversity_Act_with-Amendment-2023 (1).pdf", duplicate_filenames)
 
     def test_chunk_id_uniqueness(self):
         """Verify that all generated chunk IDs in the output directory are 100% unique."""
-        summary = self.chunker.chunk_all()
-        all_ids = []
-        for doc_info in summary["processed_documents"]:
-            chunk_file = self.chunks_dir / doc_info["output_file"]
-            with open(chunk_file, "r", encoding="utf-8") as f:
-                chunks_data = json.load(f)
-            file_ids = [c["chunk_id"] for c in chunks_data]
-            self.assertEqual(len(file_ids), len(set(file_ids)), f"Duplicate IDs in {chunk_file.name}")
-            all_ids.extend(file_ids)
+        with tempfile.TemporaryDirectory() as tmp_dir:
+            out_dir = Path(tmp_dir)
+            summary = self.chunker.chunk_all(output_dir=out_dir)
+            all_ids = []
+            for doc_info in summary["processed_documents"]:
+                chunk_file = out_dir / doc_info["output_file"]
+                with open(chunk_file, "r", encoding="utf-8") as f:
+                    chunks_data = json.load(f)
+                file_ids = [c["chunk_id"] for c in chunks_data]
+                self.assertEqual(len(file_ids), len(set(file_ids)), f"Duplicate IDs in {chunk_file.name}")
+                all_ids.extend(file_ids)
 
-        self.assertEqual(len(all_ids), len(set(all_ids)))
+            self.assertEqual(len(all_ids), len(set(all_ids)))
+
+    def test_rules_mode_multidigit_and_footnote_prefixed_boundaries(self):
+        """Verify Rules-mode parsing distinguishes 158, 158A, 158B, 158C, 159, 160, 160A without digit truncation."""
+        drugs_json = self.processed_dir / "doc-drugs_rules_1945_2024_09_09_2024.json"
+        if not drugs_json.exists():
+            self.skipTest("Extracted Drugs Rules 1945 JSON not found")
+
+        with open(drugs_json, "r", encoding="utf-8") as f:
+            doc_dict = json.load(f)
+        full_doc = ExtractedDocument.model_validate(doc_dict)
+
+        # Slice pages 177-183 covering Rules 158, 158A, 158B, 158C, 159, 160, 160A
+        subset_pages = [p for p in full_doc.pages if 177 <= p.page_number <= 183]
+        subset_doc = ExtractedDocument(
+            document_id=full_doc.document_id,
+            source_filename=full_doc.source_filename,
+            file_path=full_doc.file_path,
+            file_hash_sha256=full_doc.file_hash_sha256,
+            total_pages=len(subset_pages),
+            pages_extracted=len(subset_pages),
+            pages_requiring_ocr=[],
+            ocr_needed=False,
+            total_characters=sum(p.char_count for p in subset_pages),
+            total_words=sum(p.word_count for p in subset_pages),
+            extraction_status="extracted",
+            pages=subset_pages,
+        )
+
+        chunks = self.chunker.chunk_document(subset_doc)
+        refs = [c.metadata.section_ref for c in chunks]
+        chunk_ids = [c.chunk_id for c in chunks]
+
+        # Full multi-digit rule numbers must be preserved (never truncated to Rule 8, Rule 9, Rule 0, Rule 0A)
+        for expected_ref in ["Rule 158", "Rule 158A", "Rule 158B", "Rule 158C", "Rule 159", "Rule 160", "Rule 160A"]:
+            self.assertIn(expected_ref, refs, f"Missing {expected_ref} in parsed refs: {refs}")
+
+        for truncated_ref in ["Rule 8", "Rule 9", "Rule 0", "Rule 0A", "Rule 1940"]:
+            self.assertNotIn(truncated_ref, refs, f"Truncated/spurious ref {truncated_ref} detected: {refs}")
+
+        self.assertIn("doc-drugs_rules_1945_2024_09_09_2024-en-rule-158", chunk_ids)
+        self.assertIn("doc-drugs_rules_1945_2024_09_09_2024-en-rule-158b", chunk_ids)
+        self.assertIn("doc-drugs_rules_1945_2024_09_09_2024-en-rule-158c", chunk_ids)
+
+        # Verify Rule 158 and Rule 158B boundaries do not bleed into one another or Rule 158C
+        c_158 = next(c for c in chunks if c.metadata.section_ref == "Rule 158")
+        c_158b = next(c for c in chunks if c.metadata.section_ref == "Rule 158B")
+        c_158c = next(c for c in chunks if c.metadata.section_ref == "Rule 158C")
+
+        self.assertEqual((c_158.page_start, c_158.page_end), (177, 177))
+        self.assertNotIn("158B.", c_158.content)
+        self.assertEqual((c_158b.page_start, c_158b.page_end), (178, 181))
+        self.assertIn("Guidelines for issue of license", c_158b.content)
+        self.assertNotIn("158C.", c_158b.content)
+        self.assertEqual((c_158c.page_start, c_158c.page_end), (181, 182))
+        self.assertIn("Free Sale Certificate", c_158c.content)
+
+    def test_rules_mode_negative_footnotes_and_table_rows_not_chunked_as_rules(self):
+        """Negative test: footnote entries, wrapped years, and table row numbers must not become Rule headers."""
+        synthetic_text = (
+            "158. Conditions of licence.—A licence in Form 25D shall be subject to conditions.\n"
+            "729[158B. Guidelines for issue of license with respect to Ayurveda, Siddha or Unani drugs.—\n"
+            "1.\nPatent or proprietary medicine under section 3(h) referencing Drugs and Cosmetics Act,\n"
+            "1940.\nAs per text Existing conditions apply.\n"
+            "730[158C. Form of Free Sale Certificate.—The State Drug Controller shall issue Form 26 E2-I.\n"
+            "729. Ins. by G.S.R. 663(E), dated 10th August, 2010 (w.e.f. 10-8-2010).\n"
+            "730. Ins. by G.S.R. 153(E), dated 5th March, 2014 (w.e.f. 5-3-2014).\n"
+        )
+        synthetic_doc = ExtractedDocument(
+            document_id="doc-drugs_rules_1945_2024_09_09_2024",
+            source_filename="Drugs Rules 1945_2024 09.09.2024.pdf",
+            file_path="databases/Drugs Rules 1945_2024 09.09.2024.pdf",
+            file_hash_sha256="fb5b7675a9a0e9cb539fa0131875922f1bdd290389a192aa1a67d0b9d871eeb7",
+            total_pages=1,
+            pages_extracted=1,
+            pages_requiring_ocr=[],
+            ocr_needed=False,
+            total_characters=len(synthetic_text),
+            total_words=len(synthetic_text.split()),
+            extraction_status="extracted",
+            pages=[
+                ExtractedPage(
+                    page_number=178,
+                    char_count=len(synthetic_text),
+                    word_count=len(synthetic_text.split()),
+                    ocr_needed=False,
+                    text=synthetic_text,
+                )
+            ],
+        )
+        chunks = self.chunker.chunk_document(synthetic_doc)
+        refs = [c.metadata.section_ref for c in chunks]
+        self.assertEqual(refs, ["Rule 158", "Rule 158B", "Rule 158C"])
 
 
 if __name__ == "__main__":

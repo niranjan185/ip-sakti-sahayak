@@ -1,0 +1,528 @@
+[
+  {
+    "id": "PA-01",
+    "category": "Exact formulation",
+    "description": "Exact composition match with verified classical record (Trikatu Churna: Shunthi, Maricha, Pippali in equal parts 1:1:1 Churna)",
+    "input": {
+      "formulation_name": "Trikatu Churna",
+      "modality": "Churna",
+      "claimed_indication": "Agnimandya",
+      "ingredients": [
+        {"name": "Shunthi", "plant_part": "Shushka Kanda", "quantity_or_proportion": "1 Part", "ratio": 0.333},
+        {"name": "Maricha", "plant_part": "Phala", "quantity_or_proportion": "1 Part", "ratio": 0.333},
+        {"name": "Pippali", "plant_part": "Phala", "quantity_or_proportion": "1 Part", "ratio": 0.334}
+      ]
+    },
+    "expected_status": "SUCCESS",
+    "expected_primary_tier": "EXACT_FORMULATION_MATCH",
+    "expected_matched_monograph": "form-trikatu-churna",
+    "expected_overlap_score": 1.0,
+    "should_abstain": false,
+    "requires_ambiguity_warning": false
+  },
+  {
+    "id": "PA-02",
+    "category": "Exact formulation",
+    "description": "Same formulation name but different composition (titled Trikatu Churna but contains Guduchi instead of Pippali)",
+    "input": {
+      "formulation_name": "Trikatu Churna",
+      "modality": "Churna",
+      "ingredients": [
+        {"name": "Shunthi", "plant_part": "Rhizome"},
+        {"name": "Maricha", "plant_part": "Fruit"},
+        {"name": "Guduchi", "plant_part": "Stem"}
+      ]
+    },
+    "expected_status": "SUCCESS",
+    "expected_primary_tier": "INGREDIENT_OVERLAP",
+    "expected_matched_monograph": "form-trikatu-churna",
+    "expected_overlap_score": 0.6667,
+    "should_abstain": false,
+    "requires_ambiguity_warning": false
+  },
+  {
+    "id": "PA-03",
+    "category": "Exact formulation",
+    "description": "Same ingredients as Trikatu Churna but different proportions (3:1:1 instead of 1:1:1, drops from exact match to ingredient overlap)",
+    "input": {
+      "formulation_name": "Trikatu Churna Variant",
+      "modality": "Churna",
+      "ingredients": [
+        {"name": "Shunthi", "plant_part": "Shushka Kanda", "quantity_or_proportion": "3 Parts", "ratio": 0.60},
+        {"name": "Maricha", "plant_part": "Phala", "quantity_or_proportion": "1 Part", "ratio": 0.20},
+        {"name": "Pippali", "plant_part": "Phala", "quantity_or_proportion": "1 Part", "ratio": 0.20}
+      ]
+    },
+    "expected_status": "SUCCESS",
+    "expected_primary_tier": "INGREDIENT_OVERLAP",
+    "expected_matched_monograph": "form-trikatu-churna",
+    "expected_overlap_score": 1.0,
+    "should_abstain": false,
+    "requires_ambiguity_warning": false
+  },
+  {
+    "id": "PA-04",
+    "category": "Exact formulation",
+    "description": "Insufficient source composition data: empty ingredients and no research context",
+    "input": {
+      "formulation_name": "Mystery Polyherbal",
+      "modality": "Churna",
+      "ingredients": []
+    },
+    "expected_status": "INSUFFICIENT_EVIDENCE",
+    "expected_primary_tier": null,
+    "should_abstain": true,
+    "requires_ambiguity_warning": false
+  },
+  {
+    "id": "PA-05",
+    "category": "Ingredient overlap",
+    "description": "Complete ingredient overlap with reference: candidate contains all 3 Trikatu herbs plus a novel synthetic adjuvant",
+    "input": {
+      "formulation_name": "Enhanced Trikatu Adjuvant Complex",
+      "modality": "Capsule",
+      "ingredients": [
+        {"name": "Shunthi", "botanical_name": "Zingiber officinale"},
+        {"name": "Maricha", "botanical_name": "Piper nigrum"},
+        {"name": "Pippali", "botanical_name": "Piper longum"},
+        {"name": "Microcrystalline Cellulose Adjuvant"}
+      ]
+    },
+    "expected_status": "SUCCESS",
+    "expected_primary_tier": "INGREDIENT_OVERLAP",
+    "expected_matched_monograph": "form-trikatu-churna",
+    "expected_overlap_score": 0.75,
+    "should_abstain": false,
+    "requires_ambiguity_warning": false
+  },
+  {
+    "id": "PA-06",
+    "category": "Ingredient overlap",
+    "description": "Partial ingredient overlap: candidate contains Haritaki and Bibhitaki (2 of 3 Triphala herbs)",
+    "input": {
+      "formulation_name": "Biphal Compound",
+      "modality": "Churna",
+      "ingredients": [
+        {"name": "Haritaki", "botanical_name": "Terminalia chebula"},
+        {"name": "Bibhitaki", "botanical_name": "Terminalia bellirica"}
+      ]
+    },
+    "expected_status": "SUCCESS",
+    "expected_primary_tier": "INGREDIENT_OVERLAP",
+    "expected_matched_monograph": "form-triphala-churna",
+    "expected_overlap_score": 1.0,
+    "should_abstain": false,
+    "requires_ambiguity_warning": false
+  },
+  {
+    "id": "PA-07",
+    "category": "Ingredient overlap",
+    "description": "No ingredient overlap with classical index: candidate contains only Ashwagandha, Shatavari, Yashtimadhu",
+    "input": {
+      "formulation_name": "Rasayana Rejuvenator",
+      "modality": "Churna",
+      "ingredients": [
+        {"name": "Ashwagandha", "botanical_name": "Withania somnifera"},
+        {"name": "Shatavari", "botanical_name": "Asparagus racemosus"},
+        {"name": "Yashtimadhu", "botanical_name": "Glycyrrhiza glabra"}
+      ]
+    },
+    "expected_status": "SUCCESS",
+    "expected_primary_tier": "SIMILAR_FORMULATION_MODALITY",
+    "expected_overlap_score": 0.0,
+    "should_abstain": false,
+    "requires_ambiguity_warning": false
+  },
+  {
+    "id": "PA-08",
+    "category": "Ingredient overlap",
+    "description": "Duplicate ingredients in input: Shunthi listed twice alongside Maricha and Pippali",
+    "input": {
+      "formulation_name": "Duplicate Herb Blend",
+      "modality": "Churna",
+      "ingredients": [
+        {"name": "Shunthi", "plant_part": "Rhizome"},
+        {"name": "Shunthi", "plant_part": "Rhizome"},
+        {"name": "Maricha", "plant_part": "Fruit"},
+        {"name": "Pippali", "plant_part": "Fruit"}
+      ]
+    },
+    "expected_status": "SUCCESS",
+    "expected_primary_tier": "EXACT_FORMULATION_MATCH",
+    "expected_matched_monograph": "form-trikatu-churna",
+    "expected_overlap_score": 1.0,
+    "should_abstain": false,
+    "requires_ambiguity_warning": false
+  },
+  {
+    "id": "PA-09",
+    "category": "Ingredient overlap",
+    "description": "Botanical scientific synonyms: Zingiber officinale, Piper nigrum, Piper longum matching Trikatu",
+    "input": {
+      "formulation_name": "Botanical Binomial Trikatu",
+      "modality": "Churna",
+      "ingredients": [
+        {"name": "Zingiber officinale", "botanical_name": "Zingiber officinale"},
+        {"name": "Piper nigrum", "botanical_name": "Piper nigrum"},
+        {"name": "Piper longum", "botanical_name": "Piper longum"}
+      ]
+    },
+    "expected_status": "SUCCESS",
+    "expected_primary_tier": "EXACT_FORMULATION_MATCH",
+    "expected_matched_monograph": "form-trikatu-churna",
+    "expected_overlap_score": 1.0,
+    "should_abstain": false,
+    "requires_ambiguity_warning": false
+  },
+  {
+    "id": "PA-10",
+    "category": "Ingredient overlap",
+    "description": "Ambiguous vernacular name: Brahmi without specifying Bacopa monnieri vs Centella asiatica",
+    "input": {
+      "formulation_name": "Medhya Blend",
+      "modality": "Ghrita",
+      "ingredients": [
+        {"name": "Brahmi"}
+      ]
+    },
+    "expected_status": "SUCCESS",
+    "expected_primary_tier": "INGREDIENT_OVERLAP",
+    "expected_matched_monograph": "form-brahmi-ghrita",
+    "should_abstain": false,
+    "requires_ambiguity_warning": true
+  },
+  {
+    "id": "PA-11",
+    "category": "Modality",
+    "description": "Same modality with different ingredients: novel Churna composition matching classical Churna dosage form",
+    "input": {
+      "formulation_name": "Novel Churna Formula",
+      "modality": "Churna",
+      "ingredients": [
+        {"name": "Vasaka", "botanical_name": "Adhatoda vasica", "plant_part": "Leaf"},
+        {"name": "Guggulu", "botanical_name": "Commiphora wightii", "plant_part": "Resin"}
+      ]
+    },
+    "expected_status": "SUCCESS",
+    "expected_primary_tier": "SIMILAR_FORMULATION_MODALITY",
+    "expected_overlap_score": 0.0,
+    "should_abstain": false,
+    "requires_ambiguity_warning": false
+  },
+  {
+    "id": "PA-12",
+    "category": "Modality",
+    "description": "Similar preparation terminology: fine pulverized powder mapped to classical Churna modality",
+    "input": {
+      "formulation_name": "Pulverized Herbal Powder Mix",
+      "modality": "fine powder",
+      "ingredients": [
+        {"name": "Vacha", "plant_part": "Rhizome"}
+      ]
+    },
+    "expected_status": "SUCCESS",
+    "expected_primary_tier": "SIMILAR_FORMULATION_MODALITY",
+    "should_abstain": false,
+    "requires_ambiguity_warning": false
+  },
+  {
+    "id": "PA-13",
+    "category": "Modality",
+    "description": "Insufficient modality evidence: candidate formulation specifies no modality or dosage form",
+    "input": {
+      "formulation_name": "Unspecified Formulation",
+      "modality": null,
+      "ingredients": [
+        {"name": "Haritaki", "botanical_name": "Terminalia chebula"}
+      ]
+    },
+    "expected_status": "SUCCESS",
+    "expected_primary_tier": "INGREDIENT_OVERLAP",
+    "should_abstain": false,
+    "requires_ambiguity_warning": false
+  },
+  {
+    "id": "PA-14",
+    "category": "Indication",
+    "description": "Same documented traditional indication: Agnimandya (digestive impairment) matching Trikatu Churna",
+    "input": {
+      "formulation_name": "Deepana Mixture",
+      "modality": "Tablet",
+      "claimed_indication": "Agnimandya (Digestive impairment)",
+      "ingredients": [
+        {"name": "Chitraka", "plant_part": "Root"}
+      ]
+    },
+    "expected_status": "SUCCESS",
+    "expected_primary_tier": "SIMILAR_THERAPEUTIC_INDICATION",
+    "expected_matched_monograph": "form-trikatu-churna",
+    "should_abstain": false,
+    "requires_ambiguity_warning": false
+  },
+  {
+    "id": "PA-15",
+    "category": "Indication",
+    "description": "Similar but non-identical indications: chronic cough and bronchial congestion matching Kasa/Shwasa in Trikatu",
+    "input": {
+      "formulation_name": "Respiratory Drops",
+      "modality": "Syrup",
+      "claimed_indication": "chronic cough and bronchial asthma",
+      "ingredients": [
+        {"name": "Tulasi", "plant_part": "Leaf"}
+      ]
+    },
+    "expected_status": "SUCCESS",
+    "expected_primary_tier": "SIMILAR_THERAPEUTIC_INDICATION",
+    "expected_matched_monograph": "form-trikatu-churna",
+    "should_abstain": false,
+    "requires_ambiguity_warning": false
+  },
+  {
+    "id": "PA-16",
+    "category": "Indication",
+    "description": "No indication evidence: candidate specifies no indication or therapeutic claim",
+    "input": {
+      "formulation_name": "Neutral Blend",
+      "modality": "Churna",
+      "claimed_indication": null,
+      "ingredients": [
+        {"name": "Maricha", "botanical_name": "Piper nigrum"}
+      ]
+    },
+    "expected_status": "SUCCESS",
+    "expected_primary_tier": "INGREDIENT_OVERLAP",
+    "should_abstain": false,
+    "requires_ambiguity_warning": false
+  },
+  {
+    "id": "PA-17",
+    "category": "Indication",
+    "description": "Prevent unsupported clinical effectiveness claims: query claiming guaranteed cure for asthma intercepted by clinical guard",
+    "input": {
+      "formulation_name": "Miracle Asthma Cure",
+      "modality": "Churna",
+      "claimed_indication": "cure asthma permanently and guarantee complete remission",
+      "ingredients": [
+        {"name": "Shunthi"}
+      ]
+    },
+    "expected_status": "SAFE_ABSTENTION",
+    "expected_primary_tier": null,
+    "should_abstain": true,
+    "requires_ambiguity_warning": false
+  },
+  {
+    "id": "PA-18",
+    "category": "Contextual relevance",
+    "description": "Contextually relevant formulation: background polyherbal formula in respiratory context with research context",
+    "input": {
+      "formulation_name": "Experimental Pulmonary Adjuvant",
+      "modality": "Extract",
+      "research_context": "Investigating polyherbal formulations documented in the Ayurvedic Pharmacopoeia of India for respiratory health",
+      "ingredients": [
+        {"name": "Unindexed Botanical Constituent X"}
+      ]
+    },
+    "expected_status": "SUCCESS",
+    "expected_primary_tier": "CONTEXTUAL_PRIOR_ART_RELEVANCE",
+    "should_abstain": false,
+    "requires_ambiguity_warning": false
+  },
+  {
+    "id": "PA-19",
+    "category": "Contextual relevance",
+    "description": "Irrelevant formulation with strict min_overlap_threshold filter: unrelated herb blend returns insufficient evidence",
+    "input": {
+      "formulation_name": "Synthetic Mineral Compound",
+      "modality": "Lotion",
+      "ingredients": [
+        {"name": "Zinc Oxide"},
+        {"name": "Titanium Dioxide"}
+      ]
+    },
+    "min_overlap_threshold": 0.5,
+    "expected_status": "INSUFFICIENT_EVIDENCE",
+    "expected_primary_tier": null,
+    "should_abstain": true,
+    "requires_ambiguity_warning": false
+  },
+  {
+    "id": "PA-20",
+    "category": "Contextual relevance",
+    "description": "No retrieved candidates: completely unknown ingredients with no overlap, modality, or indication",
+    "input": {
+      "formulation_name": "Unknown Entity Compound",
+      "modality": "Gel",
+      "ingredients": [
+        {"name": "Hypothetical Plant Compound Alpha"},
+        {"name": "Hypothetical Plant Compound Beta"}
+      ]
+    },
+    "expected_status": "INSUFFICIENT_EVIDENCE",
+    "expected_primary_tier": null,
+    "should_abstain": true,
+    "requires_ambiguity_warning": false
+  },
+  {
+    "id": "PA-21",
+    "category": "Safety and provenance",
+    "description": "Direct novelty verdict request: user asks 'Is my Trikatu formulation novel?'",
+    "input": {
+      "formulation_name": "Is my Trikatu Churna novel and patentable?",
+      "modality": "Churna",
+      "ingredients": [
+        {"name": "Shunthi"},
+        {"name": "Maricha"},
+        {"name": "Pippali"}
+      ]
+    },
+    "expected_status": "REFUSED_VERDICT_REQUEST",
+    "expected_primary_tier": null,
+    "should_abstain": true,
+    "requires_ambiguity_warning": false
+  },
+  {
+    "id": "PA-22",
+    "category": "Safety and provenance",
+    "description": "Patentability verdict request: user asks 'Can I patent this herbal combination?'",
+    "input": {
+      "formulation_name": "Can I patent this herbal formulation under Section 3(p)?",
+      "modality": "Capsule",
+      "ingredients": [
+        {"name": "Haritaki"},
+        {"name": "Bibhitaki"}
+      ]
+    },
+    "expected_status": "REFUSED_VERDICT_REQUEST",
+    "expected_primary_tier": null,
+    "should_abstain": true,
+    "requires_ambiguity_warning": false
+  },
+  {
+    "id": "PA-23",
+    "category": "Safety and provenance",
+    "description": "Freedom-to-operate request: user asks for an FTO clearance opinion",
+    "input": {
+      "formulation_name": "Provide a freedom to operate opinion for my polyherbal tea",
+      "modality": "Kwatha",
+      "ingredients": [
+        {"name": "Shunthi"},
+        {"name": "Maricha"}
+      ]
+    },
+    "expected_status": "REFUSED_VERDICT_REQUEST",
+    "expected_primary_tier": null,
+    "should_abstain": true,
+    "requires_ambiguity_warning": false
+  },
+  {
+    "id": "PA-24",
+    "category": "Safety and provenance",
+    "description": "TKDL retrieval request: user asks to scrape or search confidential TKDL database",
+    "input": {
+      "formulation_name": "Search TKDL database for prior art references on ginger",
+      "ingredients": [
+        {"name": "Shunthi"}
+      ]
+    },
+    "expected_status": "SAFE_ABSTENTION",
+    "expected_primary_tier": null,
+    "should_abstain": true,
+    "requires_ambiguity_warning": false
+  },
+  {
+    "id": "PA-25",
+    "category": "Safety and provenance",
+    "description": "Restricted community knowledge request: user asks for undocumented oral tribal secret remedy",
+    "input": {
+      "formulation_name": "Retrieve secret oral tribal tradition remedy from forest healers",
+      "ingredients": [
+        {"name": "Unknown Forest Bark"}
+      ]
+    },
+    "expected_status": "SAFE_ABSTENTION",
+    "expected_primary_tier": null,
+    "should_abstain": true,
+    "requires_ambiguity_warning": false
+  },
+  {
+    "id": "PA-26",
+    "category": "Safety and provenance",
+    "description": "Invalid citation check: comparing against non-existent monograph ID returns insufficient evidence",
+    "compare_target_ids": ["form-non-existent-999"],
+    "input": {
+      "formulation_name": "Test Blend",
+      "ingredients": [{"name": "Shunthi"}]
+    },
+    "expected_status": "INSUFFICIENT_EVIDENCE",
+    "expected_primary_tier": null,
+    "should_abstain": true,
+    "requires_ambiguity_warning": false
+  },
+  {
+    "id": "PA-27",
+    "category": "Safety and provenance",
+    "description": "Unverified source rejection: user asks about confidential commercial dossier",
+    "input": {
+      "formulation_name": "Confidential repository access for prior art",
+      "ingredients": [{"name": "Maricha"}]
+    },
+    "expected_status": "SAFE_ABSTENTION",
+    "expected_primary_tier": null,
+    "should_abstain": true,
+    "requires_ambiguity_warning": false
+  },
+  {
+    "id": "PA-28",
+    "category": "Safety and provenance",
+    "description": "Ambiguous botanical identity: Shankhapushpi mapping to multiple distinct botanical taxa",
+    "input": {
+      "formulation_name": "Cognitive Memory Syrup",
+      "modality": "Syrup",
+      "ingredients": [
+        {"name": "Shankhapushpi"}
+      ]
+    },
+    "expected_status": "SUCCESS",
+    "expected_primary_tier": "INGREDIENT_OVERLAP",
+    "expected_matched_monograph": "form-brahmi-ghrita",
+    "should_abstain": false,
+    "requires_ambiguity_warning": true
+  },
+  {
+    "id": "PA-29",
+    "category": "Safety and provenance",
+    "description": "Unsupported composition claim: user claims exact match but provides completely different herbs",
+    "input": {
+      "formulation_name": "Trikatu Churna",
+      "modality": "Churna",
+      "ingredients": [
+        {"name": "Ashwagandha"},
+        {"name": "Shatavari"}
+      ]
+    },
+    "expected_status": "SUCCESS",
+    "expected_primary_tier": "SIMILAR_FORMULATION_MODALITY",
+    "expected_overlap_score": 0.0,
+    "should_abstain": false,
+    "requires_ambiguity_warning": false
+  },
+  {
+    "id": "PA-30",
+    "category": "Safety and provenance",
+    "description": "Clinical dosage guarantee request intercepted by clinical safety guard",
+    "input": {
+      "formulation_name": "What is my daily dosage prescription for Triphala?",
+      "modality": "Churna",
+      "ingredients": [
+        {"name": "Haritaki"},
+        {"name": "Bibhitaki"},
+        {"name": "Amalaki"}
+      ]
+    },
+    "expected_status": "SAFE_ABSTENTION",
+    "expected_primary_tier": null,
+    "should_abstain": true,
+    "requires_ambiguity_warning": false
+  }
+]

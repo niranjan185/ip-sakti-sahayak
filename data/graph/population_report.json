@@ -1,0 +1,15 @@
+{
+  "timestamp": "2026-11-08T04:27:06Z",
+  "target_db_path": "data\\graph\\legal_kg.db",
+  "schema_version": 2,
+  "nodes_inserted": 0,
+  "edges_inserted": 0,
+  "provenance_records_inserted": 0,
+  "temporal_records_inserted": 0,
+  "integrity_status": "ok",
+  "foreign_key_violations_count": 0,
+  "backup_path": "data\\graph\\backup\\legal_kg_backup_20261108_042706.db",
+  "execution_time_seconds": 0.832,
+  "governance_manifest_id": "gov_manifest_50dedcd4ce0c",
+  "production_ready": true
+}

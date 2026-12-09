@@ -6,10 +6,10 @@ Implements the two-tier verification architecture specified in ARCHITECTURE.md S
 """
 
 from enum import Enum
-from typing import List, Optional
+from typing import Any, Dict, List, Optional
 from pydantic import BaseModel, Field
 
-from backend.app.core.constants import EvidenceLevel
+from backend.app.core.constants import EvidenceLevel, JurisdictionMode
 from backend.app.schemas.query import Citation
 
 
@@ -45,6 +45,14 @@ class AtomicClaim(BaseModel):
         default=None,
         description="Description of evidentiary gaps if unsupported or partially supported"
     )
+    claim_jurisdiction: Optional[JurisdictionMode] = Field(
+        default=None,
+        description="Jurisdictional regime or comparative focus of the claim"
+    )
+    context_mismatch: bool = Field(
+        default=False,
+        description="True if the claim conflates or improperly bridges legal jurisdictions"
+    )
     notes: Optional[str] = Field(
         default=None,
         description="Verification notes or discrepancy explanations"
@@ -66,6 +74,10 @@ class CitationVerificationResult(BaseModel):
     citations: List[Citation] = Field(
         default_factory=list,
         description="Verified structured Citation objects corresponding to valid citation tags"
+    )
+    mismatches: List[Dict[str, Any]] = Field(
+        default_factory=list,
+        description="Audit of citation verification rejections and reasons"
     )
 
 

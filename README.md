@@ -76,8 +76,8 @@ To maintain strict architectural discipline, the project is organized into found
 ## 5. Phased Roadmap Summary
 
 - **Phase 0:** Project Foundation & Documentation *(Completed)*
-- **Phase 1:** Citation-Grounded RAG MVP (India Focus)
-- **Phase 2:** Product & Formulation Classification Engine
+- **Phase 1:** Citation-Grounded RAG MVP (India Focus) *(Completed)*
+- **Phase 2:** Product & Formulation Classification Engine *(Completed)*
 - **Phase 3:** India vs. International Jurisdiction Routing
 - **Phase 4:** ABS, Traditional Knowledge & Prior-Art Assistance
 - **Phase 5:** Legal Knowledge Graph Integration

@@ -47,8 +47,15 @@ class CorpusIndexer:
         self,
         batch_size: int = 32,
         force_reindex: bool = False,
+        file_patterns: Optional[List[str]] = None,
     ) -> IndexingResponse:
-        """Embed and index all valid structural chunks from the chunks directory."""
+        """Embed and index valid structural chunks from the chunks directory.
+
+        Args:
+            batch_size: Number of chunks per embedding and upsert batch.
+            force_reindex: If True, resets the Chroma collection before indexing.
+            file_patterns: Optional list of filename substrings to selectively index.
+        """
         if not self.chunks_directory.exists():
             return IndexingResponse(
                 status="failed",
@@ -70,7 +77,15 @@ class CorpusIndexer:
             for item in summary["skipped_duplicates"]:
                 skipped_dupes.append(item.get("duplicate_filename", ""))
 
-        chunk_files = sorted(list(self.chunks_directory.glob("doc-*_chunks.json")))
+        all_chunk_files = sorted(list(self.chunks_directory.glob("doc-*_chunks.json")))
+        if file_patterns:
+            chunk_files = [
+                f for f in all_chunk_files
+                if any(p in f.name for p in file_patterns)
+            ]
+        else:
+            chunk_files = all_chunk_files
+
         total_files = len(chunk_files)
         total_read = 0
         total_indexed = 0

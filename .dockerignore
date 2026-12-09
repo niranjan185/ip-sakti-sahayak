@@ -1,0 +1,58 @@
+# Git
+.git
+.gitignore
+.gitattributes
+.github
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node & Frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
+# Environment & Secrets
+.env
+*.env
+*.env.*
+*.env.local
+!*.env.example
+
+# Live Databases & Vector Stores (Must be mounted via persistent volumes, not baked into images)
+data/chroma_db/
+data/orchestration/*.db*
+data/graph/*.db*
+data/model_cache/
+*.sqlite3
+*.db
+*.db-wal
+*.db-shm
+
+# Temporary & Scratch files
+tmp/
+temp/
+scratch/
+*.log
+*.zip
+*.tar.gz
+
+# IDE & Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+

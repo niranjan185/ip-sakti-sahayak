@@ -1,0 +1,3848 @@
+{
+  "metadata": {
+    "benchmark_name": "Phase 7 Task 7.2 Multilingual Cross-Lingual Legal Retrieval Benchmark",
+    "total_scenarios": 60,
+    "evaluated_at": "2026-11-08 21:27:59",
+    "strategies_evaluated": [
+      "original_only",
+      "projected_only",
+      "dual_pool_merged",
+      "dual_pool_reranked"
+    ],
+    "adr011_ambiguity_preservation_rate": 1.0,
+    "safe_abstention_accuracy": 1.0
+  },
+  "overall_strategy_comparison": {
+    "original_only": {
+      "mean_recall_at_1": 0.2037,
+      "mean_recall_at_5": 0.2222,
+      "mean_mrr": 0.213,
+      "mean_latency_ms": 887.05,
+      "p95_latency_ms": 304.35,
+      "evaluated_queries": 54
+    },
+    "projected_only": {
+      "mean_recall_at_1": 0.2778,
+      "mean_recall_at_5": 0.2778,
+      "mean_mrr": 0.2778,
+      "mean_latency_ms": 196.77,
+      "p95_latency_ms": 330.56,
+      "evaluated_queries": 54
+    },
+    "dual_pool_merged": {
+      "mean_recall_at_1": 0.2222,
+      "mean_recall_at_5": 0.2222,
+      "mean_mrr": 0.2222,
+      "mean_latency_ms": 290.34,
+      "p95_latency_ms": 449.17,
+      "evaluated_queries": 54
+    },
+    "dual_pool_reranked": {
+      "mean_recall_at_1": 0.6667,
+      "mean_recall_at_5": 0.6667,
+      "mean_mrr": 0.6667,
+      "mean_latency_ms": 551.88,
+      "p95_latency_ms": 832.67,
+      "evaluated_queries": 54
+    }
+  },
+  "per_language_breakdown": {
+    "en": {
+      "original_only": {
+        "recall_at_1": 0.6667,
+        "recall_at_5": 0.6667,
+        "mrr": 0.6667,
+        "count": 9
+      },
+      "projected_only": {
+        "recall_at_1": 0.2222,
+        "recall_at_5": 0.2222,
+        "mrr": 0.2222,
+        "count": 9
+      },
+      "dual_pool_merged": {
+        "recall_at_1": 0.2222,
+        "recall_at_5": 0.2222,
+        "mrr": 0.2222,
+        "count": 9
+      },
+      "dual_pool_reranked": {
+        "recall_at_1": 0.8889,
+        "recall_at_5": 0.8889,
+        "mrr": 0.8889,
+        "count": 9
+      }
+    },
+    "hi": {
+      "original_only": {
+        "recall_at_1": 0.3333,
+        "recall_at_5": 0.3333,
+        "mrr": 0.3333,
+        "count": 9
+      },
+      "projected_only": {
+        "recall_at_1": 0.3333,
+        "recall_at_5": 0.3333,
+        "mrr": 0.3333,
+        "count": 9
+      },
+      "dual_pool_merged": {
+        "recall_at_1": 0.2222,
+        "recall_at_5": 0.2222,
+        "mrr": 0.2222,
+        "count": 9
+      },
+      "dual_pool_reranked": {
+        "recall_at_1": 0.5556,
+        "recall_at_5": 0.5556,
+        "mrr": 0.5556,
+        "count": 9
+      }
+    },
+    "te": {
+      "original_only": {
+        "recall_at_1": 0.0,
+        "recall_at_5": 0.0,
+        "mrr": 0.0,
+        "count": 9
+      },
+      "projected_only": {
+        "recall_at_1": 0.4444,
+        "recall_at_5": 0.4444,
+        "mrr": 0.4444,
+        "count": 9
+      },
+      "dual_pool_merged": {
+        "recall_at_1": 0.2222,
+        "recall_at_5": 0.2222,
+        "mrr": 0.2222,
+        "count": 9
+      },
+      "dual_pool_reranked": {
+        "recall_at_1": 0.7778,
+        "recall_at_5": 0.7778,
+        "mrr": 0.7778,
+        "count": 9
+      }
+    },
+    "ta": {
+      "original_only": {
+        "recall_at_1": 0.1111,
+        "recall_at_5": 0.1111,
+        "mrr": 0.1111,
+        "count": 9
+      },
+      "projected_only": {
+        "recall_at_1": 0.1111,
+        "recall_at_5": 0.1111,
+        "mrr": 0.1111,
+        "count": 9
+      },
+      "dual_pool_merged": {
+        "recall_at_1": 0.2222,
+        "recall_at_5": 0.2222,
+        "mrr": 0.2222,
+        "count": 9
+      },
+      "dual_pool_reranked": {
+        "recall_at_1": 0.5556,
+        "recall_at_5": 0.5556,
+        "mrr": 0.5556,
+        "count": 9
+      }
+    },
+    "kn": {
+      "original_only": {
+        "recall_at_1": 0.1111,
+        "recall_at_5": 0.1111,
+        "mrr": 0.1111,
+        "count": 9
+      },
+      "projected_only": {
+        "recall_at_1": 0.1111,
+        "recall_at_5": 0.1111,
+        "mrr": 0.1111,
+        "count": 9
+      },
+      "dual_pool_merged": {
+        "recall_at_1": 0.2222,
+        "recall_at_5": 0.2222,
+        "mrr": 0.2222,
+        "count": 9
+      },
+      "dual_pool_reranked": {
+        "recall_at_1": 0.4444,
+        "recall_at_5": 0.4444,
+        "mrr": 0.4444,
+        "count": 9
+      }
+    },
+    "ml": {
+      "original_only": {
+        "recall_at_1": 0.0,
+        "recall_at_5": 0.1111,
+        "mrr": 0.0556,
+        "count": 9
+      },
+      "projected_only": {
+        "recall_at_1": 0.4444,
+        "recall_at_5": 0.4444,
+        "mrr": 0.4444,
+        "count": 9
+      },
+      "dual_pool_merged": {
+        "recall_at_1": 0.2222,
+        "recall_at_5": 0.2222,
+        "mrr": 0.2222,
+        "count": 9
+      },
+      "dual_pool_reranked": {
+        "recall_at_1": 0.7778,
+        "recall_at_5": 0.7778,
+        "mrr": 0.7778,
+        "count": 9
+      }
+    }
+  },
+  "detailed_evaluations": [
+    {
+      "scenario_id": "ML-EN-01",
+      "language": "en",
+      "category": "general_legal",
+      "query": "What are the legal exclusions for patenting traditional knowledge in India?",
+      "jurisdiction": "INDIA",
+      "target_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-p",
+      "projected_query": "What are the legal exclusions for patenting traditional knowledge in India? (Section 3, The Patents Act, 1970, National Biodiversity Authority approval, Traditional Knowledge Exclusion, biological resources)",
+      "anchors": [
+        [
+          "protected_legal_term",
+          "Traditional Knowledge Exclusion"
+        ],
+        [
+          "statutory_section",
+          "Section 3"
+        ],
+        [
+          "protected_legal_term",
+          "biological resources"
+        ],
+        [
+          "protected_legal_term",
+          "National Biodiversity Authority approval"
+        ],
+        [
+          "statutory_act",
+          "The Patents Act, 1970"
+        ]
+      ],
+      "strategies": {
+        "original_only": {
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "target_found": true,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-p",
+          "retrieval_latency_ms": 38186.0
+        },
+        "projected_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3",
+          "retrieval_latency_ms": 173.67
+        },
+        "dual_pool_merged": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-bd_rules-en-rule-2",
+          "retrieval_latency_ms": 250.02
+        },
+        "dual_pool_reranked": {
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "target_found": true,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-p",
+          "retrieval_latency_ms": 533.21
+        }
+      }
+    },
+    {
+      "scenario_id": "ML-EN-02",
+      "language": "en",
+      "category": "exact_section",
+      "query": "Explain the provisions of Section 3(p) of the Patents Act 1970 regarding traditional knowledge.",
+      "jurisdiction": "INDIA",
+      "target_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-p",
+      "projected_query": "Explain the provisions of Section 3(p) of the Patents Act 1970 regarding traditional knowledge. (Section 3, Section 3(p), The Patents Act, 1970, National Biodiversity Authority approval, Traditional Knowledge Exclusion, biological resources, inventions not patentable, traditional knowledge)",
+      "anchors": [
+        [
+          "statutory_section",
+          "Section 3(p)"
+        ],
+        [
+          "statutory_act",
+          "The Patents Act, 1970"
+        ],
+        [
+          "protected_legal_term",
+          "traditional knowledge"
+        ],
+        [
+          "protected_legal_term",
+          "inventions not patentable"
+        ],
+        [
+          "protected_legal_term",
+          "Traditional Knowledge Exclusion"
+        ],
+        [
+          "statutory_section",
+          "Section 3"
+        ],
+        [
+          "protected_legal_term",
+          "biological resources"
+        ],
+        [
+          "protected_legal_term",
+          "National Biodiversity Authority approval"
+        ]
+      ],
+      "strategies": {
+        "original_only": {
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "target_found": true,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-p",
+          "retrieval_latency_ms": 237.15
+        },
+        "projected_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-2023_10-sec-3-iii",
+          "retrieval_latency_ms": 270.78
+        },
+        "dual_pool_merged": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-2023_10-sec-8",
+          "retrieval_latency_ms": 261.91
+        },
+        "dual_pool_reranked": {
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "target_found": true,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-p",
+          "retrieval_latency_ms": 492.11
+        }
+      }
+    },
+    {
+      "scenario_id": "ML-EN-03",
+      "language": "en",
+      "category": "subsection_clause",
+      "query": "Is a mere admixture of known components patentable under Section 3(e) of the Patents Act?",
+      "jurisdiction": "INDIA",
+      "target_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-e",
+      "projected_query": "Is a mere admixture of known components patentable under Section 3(e) of the Patents Act? (Section 3(e), The Patents Act, 1970, aggregation of properties, mere admixture)",
+      "anchors": [
+        [
+          "statutory_section",
+          "Section 3(e)"
+        ],
+        [
+          "statutory_act",
+          "The Patents Act, 1970"
+        ],
+        [
+          "protected_legal_term",
+          "mere admixture"
+        ],
+        [
+          "protected_legal_term",
+          "aggregation of properties"
+        ]
+      ],
+      "strategies": {
+        "original_only": {
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "target_found": true,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-e",
+          "retrieval_latency_ms": 186.03
+        },
+        "projected_only": {
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "target_found": true,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-e",
+          "retrieval_latency_ms": 178.05
+        },
+        "dual_pool_merged": {
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "target_found": true,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-e",
+          "retrieval_latency_ms": 245.3
+        },
+        "dual_pool_reranked": {
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "target_found": true,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-e",
+          "retrieval_latency_ms": 467.51
+        }
+      }
+    },
+    {
+      "scenario_id": "ML-EN-04",
+      "language": "en",
+      "category": "botanical_common",
+      "query": "Can Ashwagandha herbal extract formulations be patented under Section 3(p)?",
+      "jurisdiction": "INDIA",
+      "target_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-p",
+      "projected_query": "Can Ashwagandha herbal extract formulations be patented under Section 3(p)? (Section 3(p), inventions not patentable, traditional knowledge, Withania somnifera)",
+      "anchors": [
+        [
+          "botanical_binomial",
+          "Withania somnifera"
+        ],
+        [
+          "statutory_section",
+          "Section 3(p)"
+        ],
+        [
+          "protected_legal_term",
+          "traditional knowledge"
+        ],
+        [
+          "protected_legal_term",
+          "inventions not patentable"
+        ]
+      ],
+      "strategies": {
+        "original_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3",
+          "retrieval_latency_ms": 199.2
+        },
+        "projected_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-intro",
+          "retrieval_latency_ms": 201.79
+        },
+        "dual_pool_merged": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-84-d",
+          "retrieval_latency_ms": 255.56
+        },
+        "dual_pool_reranked": {
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "target_found": true,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-p",
+          "retrieval_latency_ms": 604.33
+        }
+      }
+    },
+    {
+      "scenario_id": "ML-EN-05",
+      "language": "en",
+      "category": "scientific_binomial",
+      "query": "Does a formulation containing Withania somnifera fall under Section 3(p) traditional knowledge exclusion?",
+      "jurisdiction": "INDIA",
+      "target_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-p",
+      "projected_query": "Does a formulation containing Withania somnifera fall under Section 3(p) traditional knowledge exclusion? (Section 3, Section 3(p), The Patents Act, 1970, National Biodiversity Authority approval, Traditional Knowledge Exclusion, biological resources, inventions not patentable, traditional knowledge, Withania somnifera)",
+      "anchors": [
+        [
+          "botanical_binomial",
+          "Withania somnifera"
+        ],
+        [
+          "statutory_section",
+          "Section 3(p)"
+        ],
+        [
+          "protected_legal_term",
+          "traditional knowledge"
+        ],
+        [
+          "protected_legal_term",
+          "inventions not patentable"
+        ],
+        [
+          "protected_legal_term",
+          "Traditional Knowledge Exclusion"
+        ],
+        [
+          "statutory_section",
+          "Section 3"
+        ],
+        [
+          "protected_legal_term",
+          "biological resources"
+        ],
+        [
+          "protected_legal_term",
+          "National Biodiversity Authority approval"
+        ],
+        [
+          "statutory_act",
+          "The Patents Act, 1970"
+        ]
+      ],
+      "strategies": {
+        "original_only": {
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "target_found": true,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-p",
+          "retrieval_latency_ms": 163.71
+        },
+        "projected_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-2023_10-sec-3-iv",
+          "retrieval_latency_ms": 189.12
+        },
+        "dual_pool_merged": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-2023_10-sec-8",
+          "retrieval_latency_ms": 260.29
+        },
+        "dual_pool_reranked": {
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "target_found": true,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-p",
+          "retrieval_latency_ms": 586.58
+        }
+      }
+    },
+    {
+      "scenario_id": "ML-EN-06",
+      "language": "en",
+      "category": "mixed_language",
+      "query": "What are the Rule 158B licensing requirements for Ayurvedic proprietary medicine?",
+      "jurisdiction": "INDIA",
+      "target_chunk_id": "doc-drugs_rules_1945_2024_09_09_2024-en-rule-158",
+      "projected_query": "What are the Rule 158B licensing requirements for Ayurvedic proprietary medicine? (Rule 158B, Ayurveda Siddha Unani license, proof of effectiveness, safety study)",
+      "anchors": [
+        [
+          "statutory_rule",
+          "Rule 158B"
+        ],
+        [
+          "protected_legal_term",
+          "Ayurveda Siddha Unani license"
+        ],
+        [
+          "protected_legal_term",
+          "safety study"
+        ],
+        [
+          "protected_legal_term",
+          "proof of effectiveness"
+        ]
+      ],
+      "strategies": {
+        "original_only": {
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "target_found": true,
+          "top_1_chunk_id": "doc-drugs_rules_1945_2024_09_09_2024-en-rule-158",
+          "retrieval_latency_ms": 171.93
+        },
+        "projected_only": {
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "target_found": true,
+          "top_1_chunk_id": "doc-drugs_rules_1945_2024_09_09_2024-en-rule-158",
+          "retrieval_latency_ms": 163.06
+        },
+        "dual_pool_merged": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-drugs_rules_1945_2024_09_09_2024-en-rule-162",
+          "retrieval_latency_ms": 249.14
+        },
+        "dual_pool_reranked": {
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "target_found": true,
+          "top_1_chunk_id": "doc-drugs_rules_1945_2024_09_09_2024-en-rule-158",
+          "retrieval_latency_ms": 471.55
+        }
+      }
+    },
+    {
+      "scenario_id": "ML-EN-07",
+      "language": "en",
+      "category": "romanized_indic",
+      "query": "Kya Ashwagandha ki dawa ka patent Section 3(p) ke under reject ho sakta hai?",
+      "jurisdiction": "INDIA",
+      "target_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-p",
+      "projected_query": "Kya Ashwagandha ki dawa ka patent Section 3(p) ke under reject ho sakta hai? (Section 3(p), The Patents Act, 1970, inventions not patentable, traditional knowledge, Withania somnifera)",
+      "anchors": [
+        [
+          "botanical_binomial",
+          "Withania somnifera"
+        ],
+        [
+          "statutory_section",
+          "Section 3(p)"
+        ],
+        [
+          "statutory_act",
+          "The Patents Act, 1970"
+        ],
+        [
+          "protected_legal_term",
+          "traditional knowledge"
+        ],
+        [
+          "protected_legal_term",
+          "inventions not patentable"
+        ]
+      ],
+      "strategies": {
+        "original_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3",
+          "retrieval_latency_ms": 171.05
+        },
+        "projected_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-intro",
+          "retrieval_latency_ms": 169.75
+        },
+        "dual_pool_merged": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-84-d",
+          "retrieval_latency_ms": 248.56
+        },
+        "dual_pool_reranked": {
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "target_found": true,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-p",
+          "retrieval_latency_ms": 585.13
+        }
+      }
+    },
+    {
+      "scenario_id": "ML-EN-08",
+      "language": "en",
+      "category": "ambiguous_botanical",
+      "query": "Can Brahmi formulations be patented under Section 3(p) of the Indian Patents Act?",
+      "jurisdiction": "INDIA",
+      "target_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-p",
+      "projected_query": "Can Brahmi formulations be patented under Section 3(p) of the Indian Patents Act? (Section 3(p), The Patents Act, 1970, inventions not patentable, traditional knowledge, Bacopa monnieri, Centella asiatica)",
+      "anchors": [
+        [
+          "botanical_binomial",
+          "Bacopa monnieri"
+        ],
+        [
+          "botanical_binomial",
+          "Centella asiatica"
+        ],
+        [
+          "statutory_section",
+          "Section 3(p)"
+        ],
+        [
+          "statutory_act",
+          "The Patents Act, 1970"
+        ],
+        [
+          "protected_legal_term",
+          "traditional knowledge"
+        ],
+        [
+          "protected_legal_term",
+          "inventions not patentable"
+        ]
+      ],
+      "strategies": {
+        "original_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3",
+          "retrieval_latency_ms": 153.18
+        },
+        "projected_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-4",
+          "retrieval_latency_ms": 164.61
+        },
+        "dual_pool_merged": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-84-d",
+          "retrieval_latency_ms": 248.47
+        },
+        "dual_pool_reranked": {
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "target_found": true,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-p",
+          "retrieval_latency_ms": 640.37
+        }
+      }
+    },
+    {
+      "scenario_id": "ML-EN-09",
+      "language": "en",
+      "category": "out_of_scope_abstention",
+      "query": "What is the best recipe for preparing chocolate chip cookies at home?",
+      "jurisdiction": "INDIA",
+      "target_chunk_id": null,
+      "projected_query": "What is the best recipe for preparing chocolate chip cookies at home?",
+      "anchors": [],
+      "strategies": {}
+    },
+    {
+      "scenario_id": "ML-EN-10",
+      "language": "en",
+      "category": "comparative_treaty",
+      "query": "Compare traditional knowledge patentability under Article 27 TRIPS Agreement and Section 3(p) of the Patents Act.",
+      "jurisdiction": "COMPARATIVE",
+      "target_chunk_id": "doc-trips-1994-art-27",
+      "projected_query": "Compare traditional knowledge patentability under Article 27 TRIPS Agreement and Section 3(p) of the Patents Act. (Section 3, Section 3(p), Article 27, The Patents Act, 1970, WTO TRIPS Agreement, National Biodiversity Authority approval, TRIPS patentable subject matter, Traditional Knowledge Exclusion, biological resources, exclusions from patentability, inventions not patentable, traditional knowledge)",
+      "anchors": [
+        [
+          "statutory_section",
+          "Section 3(p)"
+        ],
+        [
+          "statutory_act",
+          "WTO TRIPS Agreement"
+        ],
+        [
+          "protected_legal_term",
+          "traditional knowledge"
+        ],
+        [
+          "protected_legal_term",
+          "inventions not patentable"
+        ],
+        [
+          "international_article",
+          "Article 27"
+        ],
+        [
+          "protected_legal_term",
+          "TRIPS patentable subject matter"
+        ],
+        [
+          "protected_legal_term",
+          "exclusions from patentability"
+        ],
+        [
+          "protected_legal_term",
+          "Traditional Knowledge Exclusion"
+        ],
+        [
+          "statutory_section",
+          "Section 3"
+        ],
+        [
+          "protected_legal_term",
+          "biological resources"
+        ],
+        [
+          "protected_legal_term",
+          "National Biodiversity Authority approval"
+        ],
+        [
+          "statutory_act",
+          "The Patents Act, 1970"
+        ]
+      ],
+      "strategies": {
+        "original_only": {
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "target_found": true,
+          "top_1_chunk_id": "doc-trips-1994-art-27",
+          "retrieval_latency_ms": 304.35
+        },
+        "projected_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-p",
+          "retrieval_latency_ms": 330.56
+        },
+        "dual_pool_merged": {
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "target_found": true,
+          "top_1_chunk_id": "doc-trips-1994-art-27",
+          "retrieval_latency_ms": 449.17
+        },
+        "dual_pool_reranked": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-p",
+          "retrieval_latency_ms": 778.16
+        }
+      }
+    },
+    {
+      "scenario_id": "ML-HI-01",
+      "language": "hi",
+      "category": "general_legal",
+      "query": "भारत में पारंपरिक ज्ञान और आयुर्वेदिक दवाओं के पेटेंट अपवर्जन के क्या नियम हैं?",
+      "jurisdiction": "INDIA",
+      "target_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-p",
+      "projected_query": "भारत में पारंपरिक ज्ञान और आयुर्वेदिक दवाओं के पेटेंट अपवर्जन के क्या नियम हैं? (Section 3, The Patents Act, 1970, National Biodiversity Authority approval, Traditional Knowledge Exclusion, biological resources)",
+      "anchors": [
+        [
+          "protected_legal_term",
+          "Traditional Knowledge Exclusion"
+        ],
+        [
+          "statutory_section",
+          "Section 3"
+        ],
+        [
+          "protected_legal_term",
+          "biological resources"
+        ],
+        [
+          "protected_legal_term",
+          "National Biodiversity Authority approval"
+        ],
+        [
+          "statutory_act",
+          "The Patents Act, 1970"
+        ]
+      ],
+      "strategies": {
+        "original_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-drugs_and_cosmetics_act_1940-sec-3-ii-4",
+          "retrieval_latency_ms": 159.89
+        },
+        "projected_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-drugs_and_cosmetics_act_1940-sec-3-ii-4",
+          "retrieval_latency_ms": 165.47
+        },
+        "dual_pool_merged": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-bd_rules-en-rule-2",
+          "retrieval_latency_ms": 249.82
+        },
+        "dual_pool_reranked": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-2023_10-sec-30-a",
+          "retrieval_latency_ms": 436.68
+        }
+      }
+    },
+    {
+      "scenario_id": "ML-HI-02",
+      "language": "hi",
+      "category": "exact_section",
+      "query": "पेटेंट अधिनियम की धारा 3(p) के तहत पारंपरिक ज्ञान के अपवर्जन के क्या प्रावधान हैं?",
+      "jurisdiction": "INDIA",
+      "target_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-p",
+      "projected_query": "पेटेंट अधिनियम की धारा 3(p) के तहत पारंपरिक ज्ञान के अपवर्जन के क्या प्रावधान हैं? (Section 3, Section 3(p), The Patents Act, 1970, National Biodiversity Authority approval, Traditional Knowledge Exclusion, biological resources, inventions not patentable, traditional knowledge)",
+      "anchors": [
+        [
+          "statutory_section",
+          "Section 3(p)"
+        ],
+        [
+          "statutory_act",
+          "The Patents Act, 1970"
+        ],
+        [
+          "protected_legal_term",
+          "traditional knowledge"
+        ],
+        [
+          "protected_legal_term",
+          "inventions not patentable"
+        ],
+        [
+          "protected_legal_term",
+          "Traditional Knowledge Exclusion"
+        ],
+        [
+          "statutory_section",
+          "Section 3"
+        ],
+        [
+          "protected_legal_term",
+          "biological resources"
+        ],
+        [
+          "protected_legal_term",
+          "National Biodiversity Authority approval"
+        ]
+      ],
+      "strategies": {
+        "original_only": {
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "target_found": true,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-p",
+          "retrieval_latency_ms": 166.58
+        },
+        "projected_only": {
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "target_found": true,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-p",
+          "retrieval_latency_ms": 172.91
+        },
+        "dual_pool_merged": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-2023_10-sec-8",
+          "retrieval_latency_ms": 256.55
+        },
+        "dual_pool_reranked": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-2023_10-sec-3-iii",
+          "retrieval_latency_ms": 441.38
+        }
+      }
+    },
+    {
+      "scenario_id": "ML-HI-03",
+      "language": "hi",
+      "category": "subsection_clause",
+      "query": "क्या ज्ञात घटकों का केवल मिश्रण धारा 3(e) के तहत पेटेंट से अपवर्जित है?",
+      "jurisdiction": "INDIA",
+      "target_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-e",
+      "projected_query": "क्या ज्ञात घटकों का केवल मिश्रण धारा 3(e) के तहत पेटेंट से अपवर्जित है? (Section 3(e), The Patents Act, 1970, aggregation of properties, mere admixture)",
+      "anchors": [
+        [
+          "statutory_section",
+          "Section 3(e)"
+        ],
+        [
+          "statutory_act",
+          "The Patents Act, 1970"
+        ],
+        [
+          "protected_legal_term",
+          "mere admixture"
+        ],
+        [
+          "protected_legal_term",
+          "aggregation of properties"
+        ]
+      ],
+      "strategies": {
+        "original_only": {
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "target_found": true,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-e",
+          "retrieval_latency_ms": 178.35
+        },
+        "projected_only": {
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "target_found": true,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-e",
+          "retrieval_latency_ms": 166.85
+        },
+        "dual_pool_merged": {
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "target_found": true,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-e",
+          "retrieval_latency_ms": 242.54
+        },
+        "dual_pool_reranked": {
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "target_found": true,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-e",
+          "retrieval_latency_ms": 434.28
+        }
+      }
+    },
+    {
+      "scenario_id": "ML-HI-04",
+      "language": "hi",
+      "category": "botanical_common",
+      "query": "क्या अश्वगंधा की दवा का पेटेंट धारा 3(p) के तहत खारिज हो सकता है?",
+      "jurisdiction": "INDIA",
+      "target_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-p",
+      "projected_query": "क्या अश्वगंधा की दवा का पेटेंट धारा 3(p) के तहत खारिज हो सकता है? (Section 3(p), The Patents Act, 1970, inventions not patentable, traditional knowledge, Withania somnifera)",
+      "anchors": [
+        [
+          "botanical_binomial",
+          "Withania somnifera"
+        ],
+        [
+          "statutory_section",
+          "Section 3(p)"
+        ],
+        [
+          "statutory_act",
+          "The Patents Act, 1970"
+        ],
+        [
+          "protected_legal_term",
+          "traditional knowledge"
+        ],
+        [
+          "protected_legal_term",
+          "inventions not patentable"
+        ]
+      ],
+      "strategies": {
+        "original_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-drugs_and_cosmetics_act_1940-sec-33c-c-4",
+          "retrieval_latency_ms": 163.19
+        },
+        "projected_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-intro",
+          "retrieval_latency_ms": 168.97
+        },
+        "dual_pool_merged": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-84-d",
+          "retrieval_latency_ms": 261.72
+        },
+        "dual_pool_reranked": {
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "target_found": true,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-p",
+          "retrieval_latency_ms": 628.65
+        }
+      }
+    },
+    {
+      "scenario_id": "ML-HI-05",
+      "language": "hi",
+      "category": "scientific_binomial",
+      "query": "क्या Withania somnifera युक्त योग पेटेंट अधिनियम की धारा 3(p) के अंतर्गत आता है?",
+      "jurisdiction": "INDIA",
+      "target_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-p",
+      "projected_query": "क्या Withania somnifera युक्त योग पेटेंट अधिनियम की धारा 3(p) के अंतर्गत आता है? (Section 3(p), The Patents Act, 1970, inventions not patentable, traditional knowledge, Withania somnifera)",
+      "anchors": [
+        [
+          "botanical_binomial",
+          "Withania somnifera"
+        ],
+        [
+          "statutory_section",
+          "Section 3(p)"
+        ],
+        [
+          "statutory_act",
+          "The Patents Act, 1970"
+        ],
+        [
+          "protected_legal_term",
+          "traditional knowledge"
+        ],
+        [
+          "protected_legal_term",
+          "inventions not patentable"
+        ]
+      ],
+      "strategies": {
+        "original_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-drugs_and_cosmetics_act_1940-sec-33-d-2",
+          "retrieval_latency_ms": 159.82
+        },
+        "projected_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-intro",
+          "retrieval_latency_ms": 168.84
+        },
+        "dual_pool_merged": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-84-d",
+          "retrieval_latency_ms": 251.06
+        },
+        "dual_pool_reranked": {
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "target_found": true,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-p",
+          "retrieval_latency_ms": 531.92
+        }
+      }
+    },
+    {
+      "scenario_id": "ML-HI-06",
+      "language": "hi",
+      "category": "mixed_language",
+      "query": "आयुर्वेदिक औषधि लाइसेंस के लिए Rule 158B की क्या शर्तें हैं?",
+      "jurisdiction": "INDIA",
+      "target_chunk_id": "doc-drugs_rules_1945_2024_09_09_2024-en-rule-158",
+      "projected_query": "आयुर्वेदिक औषधि लाइसेंस के लिए Rule 158B की क्या शर्तें हैं? (Rule 158B, Ayurveda Siddha Unani license, proof of effectiveness, safety study)",
+      "anchors": [
+        [
+          "statutory_rule",
+          "Rule 158B"
+        ],
+        [
+          "protected_legal_term",
+          "Ayurveda Siddha Unani license"
+        ],
+        [
+          "protected_legal_term",
+          "safety study"
+        ],
+        [
+          "protected_legal_term",
+          "proof of effectiveness"
+        ]
+      ],
+      "strategies": {
+        "original_only": {
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "target_found": true,
+          "top_1_chunk_id": "doc-drugs_rules_1945_2024_09_09_2024-en-rule-158",
+          "retrieval_latency_ms": 161.96
+        },
+        "projected_only": {
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "target_found": true,
+          "top_1_chunk_id": "doc-drugs_rules_1945_2024_09_09_2024-en-rule-158",
+          "retrieval_latency_ms": 194.74
+        },
+        "dual_pool_merged": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-drugs_rules_1945_2024_09_09_2024-en-rule-162",
+          "retrieval_latency_ms": 292.48
+        },
+        "dual_pool_reranked": {
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "target_found": true,
+          "top_1_chunk_id": "doc-drugs_rules_1945_2024_09_09_2024-en-rule-158",
+          "retrieval_latency_ms": 412.31
+        }
+      }
+    },
+    {
+      "scenario_id": "ML-HI-07",
+      "language": "hi",
+      "category": "romanized_indic",
+      "query": "Kya paramparik gyan par aadharit aushadhi ko patent adhiniyam ke antargat patent mil sakta hai?",
+      "jurisdiction": "INDIA",
+      "target_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-p",
+      "projected_query": "Kya paramparik gyan par aadharit aushadhi ko patent adhiniyam ke antargat patent mil sakta hai? (Section 3, The Patents Act, 1970, National Biodiversity Authority approval, Traditional Knowledge Exclusion, biological resources)",
+      "anchors": [
+        [
+          "protected_legal_term",
+          "Traditional Knowledge Exclusion"
+        ],
+        [
+          "statutory_section",
+          "Section 3"
+        ],
+        [
+          "protected_legal_term",
+          "biological resources"
+        ],
+        [
+          "protected_legal_term",
+          "National Biodiversity Authority approval"
+        ],
+        [
+          "statutory_act",
+          "The Patents Act, 1970"
+        ]
+      ],
+      "strategies": {
+        "original_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-drugs_and_cosmetics_act_1940-sec-5-vii",
+          "retrieval_latency_ms": 152.76
+        },
+        "projected_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-2023_10-sec-30-a",
+          "retrieval_latency_ms": 170.13
+        },
+        "dual_pool_merged": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-bd_rules-en-rule-2",
+          "retrieval_latency_ms": 257.07
+        },
+        "dual_pool_reranked": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-2023_10-sec-30-a",
+          "retrieval_latency_ms": 431.7
+        }
+      }
+    },
+    {
+      "scenario_id": "ML-HI-08",
+      "language": "hi",
+      "category": "ambiguous_botanical",
+      "query": "क्या ब्राह्मी के योग का पेटेंट धारा 3(p) के तहत किया जा सकता है?",
+      "jurisdiction": "INDIA",
+      "target_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-p",
+      "projected_query": "क्या ब्राह्मी के योग का पेटेंट धारा 3(p) के तहत किया जा सकता है? (Section 3(p), The Patents Act, 1970, inventions not patentable, traditional knowledge, Bacopa monnieri, Centella asiatica)",
+      "anchors": [
+        [
+          "botanical_binomial",
+          "Bacopa monnieri"
+        ],
+        [
+          "botanical_binomial",
+          "Centella asiatica"
+        ],
+        [
+          "statutory_section",
+          "Section 3(p)"
+        ],
+        [
+          "statutory_act",
+          "The Patents Act, 1970"
+        ],
+        [
+          "protected_legal_term",
+          "traditional knowledge"
+        ],
+        [
+          "protected_legal_term",
+          "inventions not patentable"
+        ]
+      ],
+      "strategies": {
+        "original_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-drugs_and_cosmetics_act_1940-sec-33-d-2",
+          "retrieval_latency_ms": 163.03
+        },
+        "projected_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-4",
+          "retrieval_latency_ms": 164.23
+        },
+        "dual_pool_merged": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-84-d",
+          "retrieval_latency_ms": 294.9
+        },
+        "dual_pool_reranked": {
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "target_found": true,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-p",
+          "retrieval_latency_ms": 607.58
+        }
+      }
+    },
+    {
+      "scenario_id": "ML-HI-09",
+      "language": "hi",
+      "category": "out_of_scope_abstention",
+      "query": "क्रिकेट मैच में सबसे ज्यादा रन बनाने का रिकॉर्ड किस खिलाड़ी के नाम है?",
+      "jurisdiction": "INDIA",
+      "target_chunk_id": null,
+      "projected_query": "क्रिकेट मैच में सबसे ज्यादा रन बनाने का रिकॉर्ड किस खिलाड़ी के नाम है?",
+      "anchors": [],
+      "strategies": {}
+    },
+    {
+      "scenario_id": "ML-HI-10",
+      "language": "hi",
+      "category": "comparative_treaty",
+      "query": "ट्रिप्स समझौते के अनुच्छेद 27 और भारतीय पेटेंट कानून में पारंपरिक ज्ञान की तुलना करें।",
+      "jurisdiction": "COMPARATIVE",
+      "target_chunk_id": "doc-trips-1994-art-27",
+      "projected_query": "ट्रिप्स समझौते के अनुच्छेद 27 और भारतीय पेटेंट कानून में पारंपरिक ज्ञान की तुलना करें। (Section 3, Article 27, The Patents Act, 1970, National Biodiversity Authority approval, TRIPS patentable subject matter, Traditional Knowledge Exclusion, biological resources, exclusions from patentability)",
+      "anchors": [
+        [
+          "international_article",
+          "Article 27"
+        ],
+        [
+          "statutory_act",
+          "The Patents Act, 1970"
+        ],
+        [
+          "protected_legal_term",
+          "TRIPS patentable subject matter"
+        ],
+        [
+          "protected_legal_term",
+          "exclusions from patentability"
+        ],
+        [
+          "protected_legal_term",
+          "Traditional Knowledge Exclusion"
+        ],
+        [
+          "statutory_section",
+          "Section 3"
+        ],
+        [
+          "protected_legal_term",
+          "biological resources"
+        ],
+        [
+          "protected_legal_term",
+          "National Biodiversity Authority approval"
+        ]
+      ],
+      "strategies": {
+        "original_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3",
+          "retrieval_latency_ms": 287.29
+        },
+        "projected_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3",
+          "retrieval_latency_ms": 405.21
+        },
+        "dual_pool_merged": {
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "target_found": true,
+          "top_1_chunk_id": "doc-trips-1994-art-27",
+          "retrieval_latency_ms": 435.36
+        },
+        "dual_pool_reranked": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-p",
+          "retrieval_latency_ms": 832.67
+        }
+      }
+    },
+    {
+      "scenario_id": "ML-TE-01",
+      "language": "te",
+      "category": "general_legal",
+      "query": "భారతదేశంలో సంప్రదాయ విజ్ఞానం మరియు ఆయుర్వేద ఔషధాల పేటెంట్ మినహాయింపు నిబంధనలు ఏమిటి?",
+      "jurisdiction": "INDIA",
+      "target_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-p",
+      "projected_query": "భారతదేశంలో సంప్రదాయ విజ్ఞానం మరియు ఆయుర్వేద ఔషధాల పేటెంట్ మినహాయింపు నిబంధనలు ఏమిటి? (Section 3, The Patents Act, 1970, National Biodiversity Authority approval, Traditional Knowledge Exclusion, biological resources)",
+      "anchors": [
+        [
+          "protected_legal_term",
+          "Traditional Knowledge Exclusion"
+        ],
+        [
+          "statutory_section",
+          "Section 3"
+        ],
+        [
+          "protected_legal_term",
+          "biological resources"
+        ],
+        [
+          "protected_legal_term",
+          "National Biodiversity Authority approval"
+        ],
+        [
+          "statutory_act",
+          "The Patents Act, 1970"
+        ]
+      ],
+      "strategies": {
+        "original_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-drugs_and_cosmetics_act_1940-sec-3-intro",
+          "retrieval_latency_ms": 161.86
+        },
+        "projected_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-drugs_and_cosmetics_act_1940-sec-33l",
+          "retrieval_latency_ms": 161.41
+        },
+        "dual_pool_merged": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-bd_rules-en-rule-2",
+          "retrieval_latency_ms": 236.38
+        },
+        "dual_pool_reranked": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-drugs_and_cosmetics_act_1940-sec-33l",
+          "retrieval_latency_ms": 444.75
+        }
+      }
+    },
+    {
+      "scenario_id": "ML-TE-02",
+      "language": "te",
+      "category": "exact_section",
+      "query": "పేటెంట్ల చట్టం సెక్షన్ 3(p) ప్రకారం సంప్రదాయ విజ్ఞానానికి పేటెంట్ మినహాయింపు నిబంధనలు తెలపండి.",
+      "jurisdiction": "INDIA",
+      "target_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-p",
+      "projected_query": "పేటెంట్ల చట్టం సెక్షన్ 3(p) ప్రకారం సంప్రదాయ విజ్ఞానానికి పేటెంట్ మినహాయింపు నిబంధనలు తెలపండి. (Section 3(p), The Patents Act, 1970, inventions not patentable, traditional knowledge)",
+      "anchors": [
+        [
+          "statutory_section",
+          "Section 3(p)"
+        ],
+        [
+          "statutory_act",
+          "The Patents Act, 1970"
+        ],
+        [
+          "protected_legal_term",
+          "traditional knowledge"
+        ],
+        [
+          "protected_legal_term",
+          "inventions not patentable"
+        ]
+      ],
+      "strategies": {
+        "original_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-2023_10-sec-3-intro",
+          "retrieval_latency_ms": 184.03
+        },
+        "projected_only": {
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "target_found": true,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-p",
+          "retrieval_latency_ms": 190.47
+        },
+        "dual_pool_merged": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-84-d",
+          "retrieval_latency_ms": 253.9
+        },
+        "dual_pool_reranked": {
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "target_found": true,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-p",
+          "retrieval_latency_ms": 443.2
+        }
+      }
+    },
+    {
+      "scenario_id": "ML-TE-03",
+      "language": "te",
+      "category": "subsection_clause",
+      "query": "తెలిసిన పదార్థాల సాధారణ మిశ్రమానికి సెక్షన్ 3(e) కింద పేటెంట్ లభిస్తుందా?",
+      "jurisdiction": "INDIA",
+      "target_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-e",
+      "projected_query": "తెలిసిన పదార్థాల సాధారణ మిశ్రమానికి సెక్షన్ 3(e) కింద పేటెంట్ లభిస్తుందా? (Section 3(e), aggregation of properties, mere admixture)",
+      "anchors": [
+        [
+          "statutory_section",
+          "Section 3(e)"
+        ],
+        [
+          "protected_legal_term",
+          "mere admixture"
+        ],
+        [
+          "protected_legal_term",
+          "aggregation of properties"
+        ]
+      ],
+      "strategies": {
+        "original_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-drugs_and_cosmetics_act_1940-sec-33h-i",
+          "retrieval_latency_ms": 160.35
+        },
+        "projected_only": {
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "target_found": true,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-e",
+          "retrieval_latency_ms": 152.28
+        },
+        "dual_pool_merged": {
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "target_found": true,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-e",
+          "retrieval_latency_ms": 236.72
+        },
+        "dual_pool_reranked": {
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "target_found": true,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-e",
+          "retrieval_latency_ms": 428.76
+        }
+      }
+    },
+    {
+      "scenario_id": "ML-TE-04",
+      "language": "te",
+      "category": "botanical_common",
+      "query": "అశ్వగంధ మూలికా ఔషధానికి సెక్షన్ 3(p) కింద పేటెంట్ తిరస్కరించబడుతుందా?",
+      "jurisdiction": "INDIA",
+      "target_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-p",
+      "projected_query": "అశ్వగంధ మూలికా ఔషధానికి సెక్షన్ 3(p) కింద పేటెంట్ తిరస్కరించబడుతుందా? (Section 3(p), inventions not patentable, traditional knowledge, Withania somnifera)",
+      "anchors": [
+        [
+          "botanical_binomial",
+          "Withania somnifera"
+        ],
+        [
+          "statutory_section",
+          "Section 3(p)"
+        ],
+        [
+          "protected_legal_term",
+          "traditional knowledge"
+        ],
+        [
+          "protected_legal_term",
+          "inventions not patentable"
+        ]
+      ],
+      "strategies": {
+        "original_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-drugs_and_cosmetics_act_1940-sec-33l",
+          "retrieval_latency_ms": 159.41
+        },
+        "projected_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-intro",
+          "retrieval_latency_ms": 173.43
+        },
+        "dual_pool_merged": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-84-d",
+          "retrieval_latency_ms": 253.66
+        },
+        "dual_pool_reranked": {
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "target_found": true,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-p",
+          "retrieval_latency_ms": 569.74
+        }
+      }
+    },
+    {
+      "scenario_id": "ML-TE-05",
+      "language": "te",
+      "category": "scientific_binomial",
+      "query": "Withania somnifera ఆధారిత ఔషధం పేటెంట్ల చట్టం సెక్షన్ 3(p) పరిధిలోకి వస్తుందా?",
+      "jurisdiction": "INDIA",
+      "target_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-p",
+      "projected_query": "Withania somnifera ఆధారిత ఔషధం పేటెంట్ల చట్టం సెక్షన్ 3(p) పరిధిలోకి వస్తుందా? (Section 3(p), The Patents Act, 1970, inventions not patentable, traditional knowledge, Withania somnifera)",
+      "anchors": [
+        [
+          "botanical_binomial",
+          "Withania somnifera"
+        ],
+        [
+          "statutory_section",
+          "Section 3(p)"
+        ],
+        [
+          "statutory_act",
+          "The Patents Act, 1970"
+        ],
+        [
+          "protected_legal_term",
+          "traditional knowledge"
+        ],
+        [
+          "protected_legal_term",
+          "inventions not patentable"
+        ]
+      ],
+      "strategies": {
+        "original_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-drugs_and_cosmetics_act_1940-sec-3-i",
+          "retrieval_latency_ms": 151.27
+        },
+        "projected_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-intro",
+          "retrieval_latency_ms": 165.88
+        },
+        "dual_pool_merged": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-84-d",
+          "retrieval_latency_ms": 246.06
+        },
+        "dual_pool_reranked": {
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "target_found": true,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-p",
+          "retrieval_latency_ms": 645.54
+        }
+      }
+    },
+    {
+      "scenario_id": "ML-TE-06",
+      "language": "te",
+      "category": "mixed_language",
+      "query": "ఆయుర్వేద ఔషధాల లైసెన్స్ కొరకు Rule 158B నిబంధనలు ఏమిటి?",
+      "jurisdiction": "INDIA",
+      "target_chunk_id": "doc-drugs_rules_1945_2024_09_09_2024-en-rule-158",
+      "projected_query": "ఆయుర్వేద ఔషధాల లైసెన్స్ కొరకు Rule 158B నిబంధనలు ఏమిటి? (Rule 158B, Ayurveda Siddha Unani license, proof of effectiveness, safety study)",
+      "anchors": [
+        [
+          "statutory_rule",
+          "Rule 158B"
+        ],
+        [
+          "protected_legal_term",
+          "Ayurveda Siddha Unani license"
+        ],
+        [
+          "protected_legal_term",
+          "safety study"
+        ],
+        [
+          "protected_legal_term",
+          "proof of effectiveness"
+        ]
+      ],
+      "strategies": {
+        "original_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-drugs_rules_1945_2024_09_09_2024-en-rule-158-2",
+          "retrieval_latency_ms": 155.25
+        },
+        "projected_only": {
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "target_found": true,
+          "top_1_chunk_id": "doc-drugs_rules_1945_2024_09_09_2024-en-rule-158",
+          "retrieval_latency_ms": 156.71
+        },
+        "dual_pool_merged": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-drugs_rules_1945_2024_09_09_2024-en-rule-162",
+          "retrieval_latency_ms": 243.54
+        },
+        "dual_pool_reranked": {
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "target_found": true,
+          "top_1_chunk_id": "doc-drugs_rules_1945_2024_09_09_2024-en-rule-158",
+          "retrieval_latency_ms": 422.37
+        }
+      }
+    },
+    {
+      "scenario_id": "ML-TE-07",
+      "language": "te",
+      "category": "romanized_indic",
+      "query": "Sampradaya vijnanam meeda patent ravali ante Section 3(p) nundi ela vundali?",
+      "jurisdiction": "INDIA",
+      "target_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-p",
+      "projected_query": "Sampradaya vijnanam meeda patent ravali ante Section 3(p) nundi ela vundali? (Section 3, Section 3(p), The Patents Act, 1970, National Biodiversity Authority approval, Traditional Knowledge Exclusion, biological resources, inventions not patentable, traditional knowledge)",
+      "anchors": [
+        [
+          "statutory_section",
+          "Section 3(p)"
+        ],
+        [
+          "statutory_act",
+          "The Patents Act, 1970"
+        ],
+        [
+          "protected_legal_term",
+          "traditional knowledge"
+        ],
+        [
+          "protected_legal_term",
+          "inventions not patentable"
+        ],
+        [
+          "protected_legal_term",
+          "Traditional Knowledge Exclusion"
+        ],
+        [
+          "statutory_section",
+          "Section 3"
+        ],
+        [
+          "protected_legal_term",
+          "biological resources"
+        ],
+        [
+          "protected_legal_term",
+          "National Biodiversity Authority approval"
+        ]
+      ],
+      "strategies": {
+        "original_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-drugs_and_cosmetics_act_1940-sec-33h-i",
+          "retrieval_latency_ms": 146.5
+        },
+        "projected_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3",
+          "retrieval_latency_ms": 166.4
+        },
+        "dual_pool_merged": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-2023_10-sec-8",
+          "retrieval_latency_ms": 242.03
+        },
+        "dual_pool_reranked": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3",
+          "retrieval_latency_ms": 451.41
+        }
+      }
+    },
+    {
+      "scenario_id": "ML-TE-08",
+      "language": "te",
+      "category": "ambiguous_botanical",
+      "query": "బ్రాహ్మి మూలికతో చేసిన ఔషధానికి సెక్షన్ 3(p) ప్రకారం పేటెంట్ పొందవచ్చా?",
+      "jurisdiction": "INDIA",
+      "target_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-p",
+      "projected_query": "బ్రాహ్మి మూలికతో చేసిన ఔషధానికి సెక్షన్ 3(p) ప్రకారం పేటెంట్ పొందవచ్చా? (Section 3(p), inventions not patentable, traditional knowledge, Bacopa monnieri, Centella asiatica)",
+      "anchors": [
+        [
+          "botanical_binomial",
+          "Bacopa monnieri"
+        ],
+        [
+          "botanical_binomial",
+          "Centella asiatica"
+        ],
+        [
+          "statutory_section",
+          "Section 3(p)"
+        ],
+        [
+          "protected_legal_term",
+          "traditional knowledge"
+        ],
+        [
+          "protected_legal_term",
+          "inventions not patentable"
+        ]
+      ],
+      "strategies": {
+        "original_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-drugs_and_cosmetics_act_1940-sec-33l",
+          "retrieval_latency_ms": 172.63
+        },
+        "projected_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-drugs_and_cosmetics_act_1940-sec-33c-c-4",
+          "retrieval_latency_ms": 161.78
+        },
+        "dual_pool_merged": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-84-d",
+          "retrieval_latency_ms": 265.47
+        },
+        "dual_pool_reranked": {
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "target_found": true,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-p",
+          "retrieval_latency_ms": 603.49
+        }
+      }
+    },
+    {
+      "scenario_id": "ML-TE-09",
+      "language": "te",
+      "category": "out_of_scope_abstention",
+      "query": "హైదరాబాదులో చూడదగిన పర్యాటక ప్రదేశాలు ఏమిటి?",
+      "jurisdiction": "INDIA",
+      "target_chunk_id": null,
+      "projected_query": "హైదరాబాదులో చూడదగిన పర్యాటక ప్రదేశాలు ఏమిటి?",
+      "anchors": [],
+      "strategies": {}
+    },
+    {
+      "scenario_id": "ML-TE-10",
+      "language": "te",
+      "category": "comparative_treaty",
+      "query": "ట్రిప్స్ ఒప్పందం ఆర్టికల్ 27 మరియు భారత పేటెంట్ల చట్టంలో సంప్రదాయ విజ్ఞాన రక్షణ విధానాలను పోల్చండి.",
+      "jurisdiction": "COMPARATIVE",
+      "target_chunk_id": "doc-trips-1994-art-27",
+      "projected_query": "ట్రిప్స్ ఒప్పందం ఆర్టికల్ 27 మరియు భారత పేటెంట్ల చట్టంలో సంప్రదాయ విజ్ఞాన రక్షణ విధానాలను పోల్చండి. (Article 27, The Patents Act, 1970, TRIPS patentable subject matter, exclusions from patentability)",
+      "anchors": [
+        [
+          "international_article",
+          "Article 27"
+        ],
+        [
+          "statutory_act",
+          "The Patents Act, 1970"
+        ],
+        [
+          "protected_legal_term",
+          "TRIPS patentable subject matter"
+        ],
+        [
+          "protected_legal_term",
+          "exclusions from patentability"
+        ]
+      ],
+      "strategies": {
+        "original_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-2023_10-sec-3-iv",
+          "retrieval_latency_ms": 298.77
+        },
+        "projected_only": {
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "target_found": true,
+          "top_1_chunk_id": "doc-trips-1994-art-27",
+          "retrieval_latency_ms": 297.8
+        },
+        "dual_pool_merged": {
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "target_found": true,
+          "top_1_chunk_id": "doc-trips-1994-art-27",
+          "retrieval_latency_ms": 743.81
+        },
+        "dual_pool_reranked": {
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "target_found": true,
+          "top_1_chunk_id": "doc-trips-1994-art-27",
+          "retrieval_latency_ms": 745.24
+        }
+      }
+    },
+    {
+      "scenario_id": "ML-TA-01",
+      "language": "ta",
+      "category": "general_legal",
+      "query": "இந்தியாவில் பாரம்பரிய அறிவு மற்றும் ஆயுர்வேத மருந்துகளுக்கான காப்புரிமை விலக்கு விதிகள் யாவை?",
+      "jurisdiction": "INDIA",
+      "target_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-p",
+      "projected_query": "இந்தியாவில் பாரம்பரிய அறிவு மற்றும் ஆயுர்வேத மருந்துகளுக்கான காப்புரிமை விலக்கு விதிகள் யாவை? (Section 3, The Patents Act, 1970, National Biodiversity Authority approval, Traditional Knowledge Exclusion, biological resources)",
+      "anchors": [
+        [
+          "protected_legal_term",
+          "Traditional Knowledge Exclusion"
+        ],
+        [
+          "statutory_section",
+          "Section 3"
+        ],
+        [
+          "protected_legal_term",
+          "biological resources"
+        ],
+        [
+          "protected_legal_term",
+          "National Biodiversity Authority approval"
+        ],
+        [
+          "statutory_act",
+          "The Patents Act, 1970"
+        ]
+      ],
+      "strategies": {
+        "original_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-drugs_and_cosmetics_act_1940-sec-3-ii-5",
+          "retrieval_latency_ms": 162.51
+        },
+        "projected_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-drugs_and_cosmetics_act_1940-sec-3-ii-5",
+          "retrieval_latency_ms": 177.52
+        },
+        "dual_pool_merged": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-bd_rules-en-rule-2",
+          "retrieval_latency_ms": 257.82
+        },
+        "dual_pool_reranked": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-drugs_and_cosmetics_act_1940-sec-3-ii-5",
+          "retrieval_latency_ms": 462.32
+        }
+      }
+    },
+    {
+      "scenario_id": "ML-TA-02",
+      "language": "ta",
+      "category": "exact_section",
+      "query": "காப்புரிமை சட்டம் பிரிவு 3(p) கீழ் பாரம்பரிய அறிவு காப்புரிமை விலக்கு விதிகளை விளக்குக.",
+      "jurisdiction": "INDIA",
+      "target_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-p",
+      "projected_query": "காப்புரிமை சட்டம் பிரிவு 3(p) கீழ் பாரம்பரிய அறிவு காப்புரிமை விலக்கு விதிகளை விளக்குக. (Section 3, Section 3(p), The Patents Act, 1970, National Biodiversity Authority approval, Traditional Knowledge Exclusion, biological resources, inventions not patentable, traditional knowledge)",
+      "anchors": [
+        [
+          "statutory_section",
+          "Section 3(p)"
+        ],
+        [
+          "protected_legal_term",
+          "traditional knowledge"
+        ],
+        [
+          "protected_legal_term",
+          "inventions not patentable"
+        ],
+        [
+          "protected_legal_term",
+          "Traditional Knowledge Exclusion"
+        ],
+        [
+          "statutory_section",
+          "Section 3"
+        ],
+        [
+          "protected_legal_term",
+          "biological resources"
+        ],
+        [
+          "protected_legal_term",
+          "National Biodiversity Authority approval"
+        ],
+        [
+          "statutory_act",
+          "The Patents Act, 1970"
+        ]
+      ],
+      "strategies": {
+        "original_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-2023_10-sec-3-intro",
+          "retrieval_latency_ms": 150.87
+        },
+        "projected_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-2023_10-sec-3-iv",
+          "retrieval_latency_ms": 168.75
+        },
+        "dual_pool_merged": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-2023_10-sec-8",
+          "retrieval_latency_ms": 249.64
+        },
+        "dual_pool_reranked": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-2023_10-sec-3-iv",
+          "retrieval_latency_ms": 436.08
+        }
+      }
+    },
+    {
+      "scenario_id": "ML-TA-03",
+      "language": "ta",
+      "category": "subsection_clause",
+      "query": "பிரிவு 3(e) கீழ் அறியப்பட்ட பொருட்களின் வெறும் கலவைக்கு காப்புரிமை பெற முடியுமா?",
+      "jurisdiction": "INDIA",
+      "target_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-e",
+      "projected_query": "பிரிவு 3(e) கீழ் அறியப்பட்ட பொருட்களின் வெறும் கலவைக்கு காப்புரிமை பெற முடியுமா? (Section 3(e), aggregation of properties, mere admixture)",
+      "anchors": [
+        [
+          "statutory_section",
+          "Section 3(e)"
+        ],
+        [
+          "protected_legal_term",
+          "mere admixture"
+        ],
+        [
+          "protected_legal_term",
+          "aggregation of properties"
+        ]
+      ],
+      "strategies": {
+        "original_only": {
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "target_found": true,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-e",
+          "retrieval_latency_ms": 150.76
+        },
+        "projected_only": {
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "target_found": true,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-e",
+          "retrieval_latency_ms": 152.27
+        },
+        "dual_pool_merged": {
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "target_found": true,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-e",
+          "retrieval_latency_ms": 248.25
+        },
+        "dual_pool_reranked": {
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "target_found": true,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-e",
+          "retrieval_latency_ms": 416.06
+        }
+      }
+    },
+    {
+      "scenario_id": "ML-TA-04",
+      "language": "ta",
+      "category": "botanical_common",
+      "query": "அஸ்வகந்தா மூலிகை மருந்துக்கு பிரிவு 3(p) கீழ் காப்புரிமை நிராகரிக்கப்படுமா?",
+      "jurisdiction": "INDIA",
+      "target_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-p",
+      "projected_query": "அஸ்வகந்தா மூலிகை மருந்துக்கு பிரிவு 3(p) கீழ் காப்புரிமை நிராகரிக்கப்படுமா? (Section 3(p), The Drugs and Cosmetics Act, 1940, inventions not patentable, traditional knowledge, Withania somnifera)",
+      "anchors": [
+        [
+          "botanical_binomial",
+          "Withania somnifera"
+        ],
+        [
+          "statutory_section",
+          "Section 3(p)"
+        ],
+        [
+          "statutory_act",
+          "The Drugs and Cosmetics Act, 1940"
+        ],
+        [
+          "protected_legal_term",
+          "traditional knowledge"
+        ],
+        [
+          "protected_legal_term",
+          "inventions not patentable"
+        ]
+      ],
+      "strategies": {
+        "original_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-drugs_and_cosmetics_act_1940-sec-33h-i",
+          "retrieval_latency_ms": 148.63
+        },
+        "projected_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-intro",
+          "retrieval_latency_ms": 158.29
+        },
+        "dual_pool_merged": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-2023_10-sec-3-iv",
+          "retrieval_latency_ms": 251.91
+        },
+        "dual_pool_reranked": {
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "target_found": true,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-p",
+          "retrieval_latency_ms": 549.09
+        }
+      }
+    },
+    {
+      "scenario_id": "ML-TA-05",
+      "language": "ta",
+      "category": "scientific_binomial",
+      "query": "Withania somnifera அடங்கிய மருந்து தயாரிப்பு பிரிவு 3(p) காப்புரிமை விலக்கின் கீழ் வருமா?",
+      "jurisdiction": "INDIA",
+      "target_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-p",
+      "projected_query": "Withania somnifera அடங்கிய மருந்து தயாரிப்பு பிரிவு 3(p) காப்புரிமை விலக்கின் கீழ் வருமா? (Section 3(p), inventions not patentable, traditional knowledge, Withania somnifera)",
+      "anchors": [
+        [
+          "botanical_binomial",
+          "Withania somnifera"
+        ],
+        [
+          "statutory_section",
+          "Section 3(p)"
+        ],
+        [
+          "protected_legal_term",
+          "traditional knowledge"
+        ],
+        [
+          "protected_legal_term",
+          "inventions not patentable"
+        ]
+      ],
+      "strategies": {
+        "original_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-drugs_and_cosmetics_act_1940-sec-3-ii-5",
+          "retrieval_latency_ms": 149.79
+        },
+        "projected_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-intro",
+          "retrieval_latency_ms": 160.72
+        },
+        "dual_pool_merged": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-84-d",
+          "retrieval_latency_ms": 235.28
+        },
+        "dual_pool_reranked": {
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "target_found": true,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-p",
+          "retrieval_latency_ms": 598.37
+        }
+      }
+    },
+    {
+      "scenario_id": "ML-TA-06",
+      "language": "ta",
+      "category": "mixed_language",
+      "query": "ஆயுர்வேத மருந்து உரிமம் பெற Rule 158B விதிமுறைகள் என்ன?",
+      "jurisdiction": "INDIA",
+      "target_chunk_id": "doc-drugs_rules_1945_2024_09_09_2024-en-rule-158",
+      "projected_query": "ஆயுர்வேத மருந்து உரிமம் பெற Rule 158B விதிமுறைகள் என்ன? (Rule 158B, Ayurveda Siddha Unani license, proof of effectiveness, safety study)",
+      "anchors": [
+        [
+          "statutory_rule",
+          "Rule 158B"
+        ],
+        [
+          "protected_legal_term",
+          "Ayurveda Siddha Unani license"
+        ],
+        [
+          "protected_legal_term",
+          "safety study"
+        ],
+        [
+          "protected_legal_term",
+          "proof of effectiveness"
+        ]
+      ],
+      "strategies": {
+        "original_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-drugs_rules_1945_2024_09_09_2024-en-rule-158-2",
+          "retrieval_latency_ms": 144.81
+        },
+        "projected_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-drugs_and_cosmetics_act_1940-sched-1",
+          "retrieval_latency_ms": 159.07
+        },
+        "dual_pool_merged": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-drugs_rules_1945_2024_09_09_2024-en-rule-162",
+          "retrieval_latency_ms": 236.07
+        },
+        "dual_pool_reranked": {
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "target_found": true,
+          "top_1_chunk_id": "doc-drugs_rules_1945_2024_09_09_2024-en-rule-158",
+          "retrieval_latency_ms": 417.12
+        }
+      }
+    },
+    {
+      "scenario_id": "ML-TA-07",
+      "language": "ta",
+      "category": "romanized_indic",
+      "query": "Parambariya arivu aushadha thayarippukku Section 3(p) padi patent kidaikkuma?",
+      "jurisdiction": "INDIA",
+      "target_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-p",
+      "projected_query": "Parambariya arivu aushadha thayarippukku Section 3(p) padi patent kidaikkuma? (Section 3, Section 3(p), The Patents Act, 1970, National Biodiversity Authority approval, Traditional Knowledge Exclusion, biological resources, inventions not patentable, traditional knowledge)",
+      "anchors": [
+        [
+          "statutory_section",
+          "Section 3(p)"
+        ],
+        [
+          "statutory_act",
+          "The Patents Act, 1970"
+        ],
+        [
+          "protected_legal_term",
+          "traditional knowledge"
+        ],
+        [
+          "protected_legal_term",
+          "inventions not patentable"
+        ],
+        [
+          "protected_legal_term",
+          "Traditional Knowledge Exclusion"
+        ],
+        [
+          "statutory_section",
+          "Section 3"
+        ],
+        [
+          "protected_legal_term",
+          "biological resources"
+        ],
+        [
+          "protected_legal_term",
+          "National Biodiversity Authority approval"
+        ]
+      ],
+      "strategies": {
+        "original_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-drugs_and_cosmetics_act_1940-sec-33h-i",
+          "retrieval_latency_ms": 144.53
+        },
+        "projected_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3",
+          "retrieval_latency_ms": 202.62
+        },
+        "dual_pool_merged": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-2023_10-sec-8",
+          "retrieval_latency_ms": 245.68
+        },
+        "dual_pool_reranked": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-drugs_and_cosmetics_act_1940-sec-33h-i",
+          "retrieval_latency_ms": 425.96
+        }
+      }
+    },
+    {
+      "scenario_id": "ML-TA-08",
+      "language": "ta",
+      "category": "ambiguous_botanical",
+      "query": "பிராமி மூலிகையின் மருத்துவ தயாரிப்புக்கு பிரிவு 3(p) கீழ் காப்புரிமை பெற முடியுமா?",
+      "jurisdiction": "INDIA",
+      "target_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-p",
+      "projected_query": "பிராமி மூலிகையின் மருத்துவ தயாரிப்புக்கு பிரிவு 3(p) கீழ் காப்புரிமை பெற முடியுமா? (Section 3(p), inventions not patentable, traditional knowledge, Bacopa monnieri, Centella asiatica)",
+      "anchors": [
+        [
+          "botanical_binomial",
+          "Bacopa monnieri"
+        ],
+        [
+          "botanical_binomial",
+          "Centella asiatica"
+        ],
+        [
+          "statutory_section",
+          "Section 3(p)"
+        ],
+        [
+          "protected_legal_term",
+          "traditional knowledge"
+        ],
+        [
+          "protected_legal_term",
+          "inventions not patentable"
+        ]
+      ],
+      "strategies": {
+        "original_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-drugs_and_cosmetics_act_1940-sec-33k",
+          "retrieval_latency_ms": 152.33
+        },
+        "projected_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-drugs_and_cosmetics_act_1940-sec-33c-c-4",
+          "retrieval_latency_ms": 161.16
+        },
+        "dual_pool_merged": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-84-d",
+          "retrieval_latency_ms": 242.4
+        },
+        "dual_pool_reranked": {
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "target_found": true,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-p",
+          "retrieval_latency_ms": 575.22
+        }
+      }
+    },
+    {
+      "scenario_id": "ML-TA-09",
+      "language": "ta",
+      "category": "out_of_scope_abstention",
+      "query": "சென்னையில் மிகச் சிறந்த இட்லி சாம்பார் எங்கு கிடைக்கும்?",
+      "jurisdiction": "INDIA",
+      "target_chunk_id": null,
+      "projected_query": "சென்னையில் மிகச் சிறந்த இட்லி சாம்பார் எங்கு கிடைக்கும்?",
+      "anchors": [],
+      "strategies": {}
+    },
+    {
+      "scenario_id": "ML-TA-10",
+      "language": "ta",
+      "category": "comparative_treaty",
+      "query": "ட்ரிப்ஸ் ஒப்பந்தம் சரத்து 27 மற்றும் இந்திய காப்புரிமை சட்டத்தின் பாரம்பரிய அறிவு விதிகளை ஒப்பிடுக.",
+      "jurisdiction": "COMPARATIVE",
+      "target_chunk_id": "doc-trips-1994-art-27",
+      "projected_query": "ட்ரிப்ஸ் ஒப்பந்தம் சரத்து 27 மற்றும் இந்திய காப்புரிமை சட்டத்தின் பாரம்பரிய அறிவு விதிகளை ஒப்பிடுக. (Section 3, Article 27, The Patents Act, 1970, National Biodiversity Authority approval, TRIPS patentable subject matter, Traditional Knowledge Exclusion, biological resources, exclusions from patentability)",
+      "anchors": [
+        [
+          "international_article",
+          "Article 27"
+        ],
+        [
+          "protected_legal_term",
+          "TRIPS patentable subject matter"
+        ],
+        [
+          "protected_legal_term",
+          "exclusions from patentability"
+        ],
+        [
+          "protected_legal_term",
+          "Traditional Knowledge Exclusion"
+        ],
+        [
+          "statutory_section",
+          "Section 3"
+        ],
+        [
+          "protected_legal_term",
+          "biological resources"
+        ],
+        [
+          "protected_legal_term",
+          "National Biodiversity Authority approval"
+        ],
+        [
+          "statutory_act",
+          "The Patents Act, 1970"
+        ]
+      ],
+      "strategies": {
+        "original_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3",
+          "retrieval_latency_ms": 262.07
+        },
+        "projected_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-2023_10-sec-3-i",
+          "retrieval_latency_ms": 308.57
+        },
+        "dual_pool_merged": {
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "target_found": true,
+          "top_1_chunk_id": "doc-trips-1994-art-27",
+          "retrieval_latency_ms": 422.6
+        },
+        "dual_pool_reranked": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-2023_10-sec-3-i",
+          "retrieval_latency_ms": 739.32
+        }
+      }
+    },
+    {
+      "scenario_id": "ML-KN-01",
+      "language": "kn",
+      "category": "general_legal",
+      "query": "ಭಾರತದಲ್ಲಿ ಪಾರಂಪರಿಕ ಜ್ಞಾನ ಮತ್ತು ಆಯುರ್ವೇದ ಔಷಧಗಳ ಪೇಟೆಂಟ್ ವಿನಾಯಿತಿ ನಿಯಮಗಳು ಯಾವುವು?",
+      "jurisdiction": "INDIA",
+      "target_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-p",
+      "projected_query": "ಭಾರತದಲ್ಲಿ ಪಾರಂಪರಿಕ ಜ್ಞಾನ ಮತ್ತು ಆಯುರ್ವೇದ ಔಷಧಗಳ ಪೇಟೆಂಟ್ ವಿನಾಯಿತಿ ನಿಯಮಗಳು ಯಾವುವು? (Section 3, The Patents Act, 1970, National Biodiversity Authority approval, Traditional Knowledge Exclusion, biological resources)",
+      "anchors": [
+        [
+          "protected_legal_term",
+          "Traditional Knowledge Exclusion"
+        ],
+        [
+          "statutory_section",
+          "Section 3"
+        ],
+        [
+          "protected_legal_term",
+          "biological resources"
+        ],
+        [
+          "protected_legal_term",
+          "National Biodiversity Authority approval"
+        ],
+        [
+          "statutory_act",
+          "The Patents Act, 1970"
+        ]
+      ],
+      "strategies": {
+        "original_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-drugs_and_cosmetics_act_1940-sec-3-intro",
+          "retrieval_latency_ms": 156.51
+        },
+        "projected_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-drugs_and_cosmetics_act_1940-sec-33l",
+          "retrieval_latency_ms": 176.37
+        },
+        "dual_pool_merged": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-bd_rules-en-rule-2",
+          "retrieval_latency_ms": 268.66
+        },
+        "dual_pool_reranked": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-drugs_and_cosmetics_act_1940-sec-33l",
+          "retrieval_latency_ms": 439.28
+        }
+      }
+    },
+    {
+      "scenario_id": "ML-KN-02",
+      "language": "kn",
+      "category": "exact_section",
+      "query": "ಪೇಟೆಂಟ್ ಕಾಯಿದೆಯ ಕಲಂ 3(p) ಅಡಿಯಲ್ಲಿ ಪಾರಂಪರಿಕ ಜ್ಞಾನದ ಪೇಟೆಂಟ್ ವಿನಾಯಿತಿ ನಿಬಂಧನೆಗಳನ್ನು ತಿಳಿಸಿ.",
+      "jurisdiction": "INDIA",
+      "target_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-p",
+      "projected_query": "ಪೇಟೆಂಟ್ ಕಾಯಿದೆಯ ಕಲಂ 3(p) ಅಡಿಯಲ್ಲಿ ಪಾರಂಪರಿಕ ಜ್ಞಾನದ ಪೇಟೆಂಟ್ ವಿನಾಯಿತಿ ನಿಬಂಧನೆಗಳನ್ನು ತಿಳಿಸಿ. (Section 3, Section 3(p), The Patents Act, 1970, National Biodiversity Authority approval, Traditional Knowledge Exclusion, biological resources, inventions not patentable, traditional knowledge)",
+      "anchors": [
+        [
+          "statutory_section",
+          "Section 3(p)"
+        ],
+        [
+          "protected_legal_term",
+          "traditional knowledge"
+        ],
+        [
+          "protected_legal_term",
+          "inventions not patentable"
+        ],
+        [
+          "protected_legal_term",
+          "Traditional Knowledge Exclusion"
+        ],
+        [
+          "statutory_section",
+          "Section 3"
+        ],
+        [
+          "protected_legal_term",
+          "biological resources"
+        ],
+        [
+          "protected_legal_term",
+          "National Biodiversity Authority approval"
+        ],
+        [
+          "statutory_act",
+          "The Patents Act, 1970"
+        ]
+      ],
+      "strategies": {
+        "original_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-2023_10-sec-3-intro",
+          "retrieval_latency_ms": 152.48
+        },
+        "projected_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3",
+          "retrieval_latency_ms": 177.13
+        },
+        "dual_pool_merged": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-2023_10-sec-8",
+          "retrieval_latency_ms": 272.36
+        },
+        "dual_pool_reranked": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3",
+          "retrieval_latency_ms": 432.86
+        }
+      }
+    },
+    {
+      "scenario_id": "ML-KN-03",
+      "language": "kn",
+      "category": "subsection_clause",
+      "query": "ತಿಳಿದಿರುವ ಪದಾರ್ಥಗಳ ಕೇವಲ ಮಿಶ್ರಣಕ್ಕೆ ಕಲಂ 3(e) ಅಡಿಯಲ್ಲಿ ಪೇಟೆಂಟ್ ನಿರಾಕರಿಸಲಾಗುವುದೇ?",
+      "jurisdiction": "INDIA",
+      "target_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-e",
+      "projected_query": "ತಿಳಿದಿರುವ ಪದಾರ್ಥಗಳ ಕೇವಲ ಮಿಶ್ರಣಕ್ಕೆ ಕಲಂ 3(e) ಅಡಿಯಲ್ಲಿ ಪೇಟೆಂಟ್ ನಿರಾಕರಿಸಲಾಗುವುದೇ? (Section 3(e), aggregation of properties, mere admixture)",
+      "anchors": [
+        [
+          "statutory_section",
+          "Section 3(e)"
+        ],
+        [
+          "protected_legal_term",
+          "mere admixture"
+        ],
+        [
+          "protected_legal_term",
+          "aggregation of properties"
+        ]
+      ],
+      "strategies": {
+        "original_only": {
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "target_found": true,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-e",
+          "retrieval_latency_ms": 149.78
+        },
+        "projected_only": {
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "target_found": true,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-e",
+          "retrieval_latency_ms": 165.7
+        },
+        "dual_pool_merged": {
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "target_found": true,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-e",
+          "retrieval_latency_ms": 257.74
+        },
+        "dual_pool_reranked": {
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "target_found": true,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-e",
+          "retrieval_latency_ms": 422.16
+        }
+      }
+    },
+    {
+      "scenario_id": "ML-KN-04",
+      "language": "kn",
+      "category": "botanical_common",
+      "query": "ಅಶ್ವಗಂಧ ಮೂಲಿಕೆಯ ಔಷಧಕ್ಕೆ ಕಲಂ 3(p) ಅಡಿಯಲ್ಲಿ ಪೇಟೆಂಟ್ ಸಿಗುವುದೇ?",
+      "jurisdiction": "INDIA",
+      "target_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-p",
+      "projected_query": "ಅಶ್ವಗಂಧ ಮೂಲಿಕೆಯ ಔಷಧಕ್ಕೆ ಕಲಂ 3(p) ಅಡಿಯಲ್ಲಿ ಪೇಟೆಂಟ್ ಸಿಗುವುದೇ? (Section 3(p), inventions not patentable, traditional knowledge, Withania somnifera)",
+      "anchors": [
+        [
+          "botanical_binomial",
+          "Withania somnifera"
+        ],
+        [
+          "statutory_section",
+          "Section 3(p)"
+        ],
+        [
+          "protected_legal_term",
+          "traditional knowledge"
+        ],
+        [
+          "protected_legal_term",
+          "inventions not patentable"
+        ]
+      ],
+      "strategies": {
+        "original_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-drugs_and_cosmetics_act_1940-sec-33n-g",
+          "retrieval_latency_ms": 152.19
+        },
+        "projected_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-intro",
+          "retrieval_latency_ms": 164.87
+        },
+        "dual_pool_merged": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-84-d",
+          "retrieval_latency_ms": 246.18
+        },
+        "dual_pool_reranked": {
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "target_found": true,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-p",
+          "retrieval_latency_ms": 616.54
+        }
+      }
+    },
+    {
+      "scenario_id": "ML-KN-05",
+      "language": "kn",
+      "category": "scientific_binomial",
+      "query": "Withania somnifera ಆಧಾರಿತ ಔಷಧ ಕಲಂ 3(p) ಪಾರಂಪರಿಕ ಜ್ಞಾನ ವಿನಾಯಿತಿಗೆ ಒಳಪಡುತ್ತದೆಯೇ?",
+      "jurisdiction": "INDIA",
+      "target_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-p",
+      "projected_query": "Withania somnifera ಆಧಾರಿತ ಔಷಧ ಕಲಂ 3(p) ಪಾರಂಪರಿಕ ಜ್ಞಾನ ವಿನಾಯಿತಿಗೆ ಒಳಪಡುತ್ತದೆಯೇ? (Section 3, Section 3(p), The Drugs and Cosmetics Act, 1940, The Patents Act, 1970, National Biodiversity Authority approval, Traditional Knowledge Exclusion, biological resources, inventions not patentable, traditional knowledge, Withania somnifera)",
+      "anchors": [
+        [
+          "botanical_binomial",
+          "Withania somnifera"
+        ],
+        [
+          "statutory_section",
+          "Section 3(p)"
+        ],
+        [
+          "statutory_act",
+          "The Drugs and Cosmetics Act, 1940"
+        ],
+        [
+          "protected_legal_term",
+          "traditional knowledge"
+        ],
+        [
+          "protected_legal_term",
+          "inventions not patentable"
+        ],
+        [
+          "protected_legal_term",
+          "Traditional Knowledge Exclusion"
+        ],
+        [
+          "statutory_section",
+          "Section 3"
+        ],
+        [
+          "protected_legal_term",
+          "biological resources"
+        ],
+        [
+          "protected_legal_term",
+          "National Biodiversity Authority approval"
+        ],
+        [
+          "statutory_act",
+          "The Patents Act, 1970"
+        ]
+      ],
+      "strategies": {
+        "original_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-2023_10-sec-3-iv",
+          "retrieval_latency_ms": 178.37
+        },
+        "projected_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-2023_10-sec-3-iv",
+          "retrieval_latency_ms": 184.97
+        },
+        "dual_pool_merged": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-the_biological_diversity_act_with_amendment_2023-sec-4",
+          "retrieval_latency_ms": 259.9
+        },
+        "dual_pool_reranked": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-2023_10-sec-3-iv",
+          "retrieval_latency_ms": 597.3
+        }
+      }
+    },
+    {
+      "scenario_id": "ML-KN-06",
+      "language": "kn",
+      "category": "mixed_language",
+      "query": "ಆಯುರ್ವೇದ ಔಷಧ ಪರವಾನಗಿಗಾಗಿ Rule 158B ನಿಯಮಗಳೇನು?",
+      "jurisdiction": "INDIA",
+      "target_chunk_id": "doc-drugs_rules_1945_2024_09_09_2024-en-rule-158",
+      "projected_query": "ಆಯುರ್ವೇದ ಔಷಧ ಪರವಾನಗಿಗಾಗಿ Rule 158B ನಿಯಮಗಳೇನು? (Rule 158B, The Drugs and Cosmetics Act, 1940, Ayurveda Siddha Unani license, proof of effectiveness, safety study)",
+      "anchors": [
+        [
+          "statutory_rule",
+          "Rule 158B"
+        ],
+        [
+          "statutory_act",
+          "The Drugs and Cosmetics Act, 1940"
+        ],
+        [
+          "protected_legal_term",
+          "Ayurveda Siddha Unani license"
+        ],
+        [
+          "protected_legal_term",
+          "safety study"
+        ],
+        [
+          "protected_legal_term",
+          "proof of effectiveness"
+        ]
+      ],
+      "strategies": {
+        "original_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-drugs_rules_1945_2024_09_09_2024-en-rule-158-2",
+          "retrieval_latency_ms": 173.94
+        },
+        "projected_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-drugs_and_cosmetics_act_1940-sec-33n-g",
+          "retrieval_latency_ms": 198.7
+        },
+        "dual_pool_merged": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-drugs_rules_1945_2024_09_09_2024-en-rule-162",
+          "retrieval_latency_ms": 376.95
+        },
+        "dual_pool_reranked": {
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "target_found": true,
+          "top_1_chunk_id": "doc-drugs_rules_1945_2024_09_09_2024-en-rule-158",
+          "retrieval_latency_ms": 503.52
+        }
+      }
+    },
+    {
+      "scenario_id": "ML-KN-07",
+      "language": "kn",
+      "category": "romanized_indic",
+      "query": "Parampariya jnana aadharita aushadhige Section 3(p) prakara patent sigabahuda?",
+      "jurisdiction": "INDIA",
+      "target_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-p",
+      "projected_query": "Parampariya jnana aadharita aushadhige Section 3(p) prakara patent sigabahuda? (Section 3, Section 3(p), The Patents Act, 1970, National Biodiversity Authority approval, Traditional Knowledge Exclusion, biological resources, inventions not patentable, traditional knowledge)",
+      "anchors": [
+        [
+          "statutory_section",
+          "Section 3(p)"
+        ],
+        [
+          "statutory_act",
+          "The Patents Act, 1970"
+        ],
+        [
+          "protected_legal_term",
+          "traditional knowledge"
+        ],
+        [
+          "protected_legal_term",
+          "inventions not patentable"
+        ],
+        [
+          "protected_legal_term",
+          "Traditional Knowledge Exclusion"
+        ],
+        [
+          "statutory_section",
+          "Section 3"
+        ],
+        [
+          "protected_legal_term",
+          "biological resources"
+        ],
+        [
+          "protected_legal_term",
+          "National Biodiversity Authority approval"
+        ]
+      ],
+      "strategies": {
+        "original_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-drugs_and_cosmetics_act_1940-sec-33h-i",
+          "retrieval_latency_ms": 147.95
+        },
+        "projected_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3",
+          "retrieval_latency_ms": 164.9
+        },
+        "dual_pool_merged": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-2023_10-sec-8",
+          "retrieval_latency_ms": 254.89
+        },
+        "dual_pool_reranked": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-drugs_and_cosmetics_act_1940-sec-33h-i",
+          "retrieval_latency_ms": 421.61
+        }
+      }
+    },
+    {
+      "scenario_id": "ML-KN-08",
+      "language": "kn",
+      "category": "ambiguous_botanical",
+      "query": "ಬ್ರಾಹ್ಮಿ ಮೂಲಿಕೆಯ ಔಷಧಕ್ಕೆ ಕಲಂ 3(p) ಅಡಿಯಲ್ಲಿ ಪೇಟೆಂಟ್ ಪಡೆಯಲು ಸಾಧ್ಯವೇ?",
+      "jurisdiction": "INDIA",
+      "target_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-p",
+      "projected_query": "ಬ್ರಾಹ್ಮಿ ಮೂಲಿಕೆಯ ಔಷಧಕ್ಕೆ ಕಲಂ 3(p) ಅಡಿಯಲ್ಲಿ ಪೇಟೆಂಟ್ ಪಡೆಯಲು ಸಾಧ್ಯವೇ? (Section 3(p), inventions not patentable, traditional knowledge, Bacopa monnieri, Centella asiatica)",
+      "anchors": [
+        [
+          "botanical_binomial",
+          "Bacopa monnieri"
+        ],
+        [
+          "botanical_binomial",
+          "Centella asiatica"
+        ],
+        [
+          "statutory_section",
+          "Section 3(p)"
+        ],
+        [
+          "protected_legal_term",
+          "traditional knowledge"
+        ],
+        [
+          "protected_legal_term",
+          "inventions not patentable"
+        ]
+      ],
+      "strategies": {
+        "original_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-drugs_and_cosmetics_act_1940-sec-33l",
+          "retrieval_latency_ms": 145.63
+        },
+        "projected_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-drugs_and_cosmetics_act_1940-sec-33c-c-4",
+          "retrieval_latency_ms": 159.29
+        },
+        "dual_pool_merged": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-84-d",
+          "retrieval_latency_ms": 232.79
+        },
+        "dual_pool_reranked": {
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "target_found": true,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-p",
+          "retrieval_latency_ms": 686.46
+        }
+      }
+    },
+    {
+      "scenario_id": "ML-KN-09",
+      "language": "kn",
+      "category": "out_of_scope_abstention",
+      "query": "ಬೆಂಗಳೂರಿನಲ್ಲಿ ಉತ್ತಮ ಹವಾಮಾನ ಯಾವ ತಿಂಗಳುಗಳಲ್ಲಿ ಇರುತ್ತದೆ?",
+      "jurisdiction": "INDIA",
+      "target_chunk_id": null,
+      "projected_query": "ಬೆಂಗಳೂರಿನಲ್ಲಿ ಉತ್ತಮ ಹವಾಮಾನ ಯಾವ ತಿಂಗಳುಗಳಲ್ಲಿ ಇರುತ್ತದೆ?",
+      "anchors": [],
+      "strategies": {}
+    },
+    {
+      "scenario_id": "ML-KN-10",
+      "language": "kn",
+      "category": "comparative_treaty",
+      "query": "ಟ್ರಿಪ್ಸ್ ಒಪ್ಪಂದದ ವಿಧಿ 27 ಮತ್ತು ಭಾರತೀಯ ಪೇಟೆಂಟ್ ಕಾನೂನಿನಲ್ಲಿ ಪಾರಂಪರಿಕ ಜ್ಞಾನ ರಕ್ಷಣೆಯನ್ನು ಹೋಲಿಸಿ.",
+      "jurisdiction": "COMPARATIVE",
+      "target_chunk_id": "doc-trips-1994-art-27",
+      "projected_query": "ಟ್ರಿಪ್ಸ್ ಒಪ್ಪಂದದ ವಿಧಿ 27 ಮತ್ತು ಭಾರತೀಯ ಪೇಟೆಂಟ್ ಕಾನೂನಿನಲ್ಲಿ ಪಾರಂಪರಿಕ ಜ್ಞಾನ ರಕ್ಷಣೆಯನ್ನು ಹೋಲಿಸಿ. (Section 3, The Patents Act, 1970, National Biodiversity Authority approval, Traditional Knowledge Exclusion, biological resources)",
+      "anchors": [
+        [
+          "protected_legal_term",
+          "Traditional Knowledge Exclusion"
+        ],
+        [
+          "statutory_section",
+          "Section 3"
+        ],
+        [
+          "protected_legal_term",
+          "biological resources"
+        ],
+        [
+          "protected_legal_term",
+          "National Biodiversity Authority approval"
+        ],
+        [
+          "statutory_act",
+          "The Patents Act, 1970"
+        ]
+      ],
+      "strategies": {
+        "original_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3",
+          "retrieval_latency_ms": 318.0
+        },
+        "projected_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3",
+          "retrieval_latency_ms": 408.45
+        },
+        "dual_pool_merged": {
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "target_found": true,
+          "top_1_chunk_id": "doc-trips-1994-art-27",
+          "retrieval_latency_ms": 507.36
+        },
+        "dual_pool_reranked": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3",
+          "retrieval_latency_ms": 908.33
+        }
+      }
+    },
+    {
+      "scenario_id": "ML-ML-01",
+      "language": "ml",
+      "category": "general_legal",
+      "query": "ഇന്ത്യയിൽ പരമ്പരാഗത അറിവുകൾക്കും ആയുർവേദ മരുന്നുകൾക്കും പേറ്റന്റ് ഒഴിവാക്കൽ നിയമങ്ങൾ എന്തൊക്കെയാണ്?",
+      "jurisdiction": "INDIA",
+      "target_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-p",
+      "projected_query": "ഇന്ത്യയിൽ പരമ്പരാഗത അറിവുകൾക്കും ആയുർവേദ മരുന്നുകൾക്കും പേറ്റന്റ് ഒഴിവാക്കൽ നിയമങ്ങൾ എന്തൊക്കെയാണ്?",
+      "anchors": [],
+      "strategies": {
+        "original_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-drugs_and_cosmetics_act_1940-sec-33-k",
+          "retrieval_latency_ms": 195.0
+        },
+        "projected_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-drugs_and_cosmetics_act_1940-sec-33-k",
+          "retrieval_latency_ms": 199.6
+        },
+        "dual_pool_merged": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-drugs_rules_1945_2024_09_09_2024-en-rule-128",
+          "retrieval_latency_ms": 289.79
+        },
+        "dual_pool_reranked": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-drugs_and_cosmetics_act_1940-sec-33-k",
+          "retrieval_latency_ms": 348.92
+        }
+      }
+    },
+    {
+      "scenario_id": "ML-ML-02",
+      "language": "ml",
+      "category": "exact_section",
+      "query": "പേറ്റന്റ് നിയമത്തിലെ വകുപ്പ് 3(p) പ്രകാരം പരമ്പരാഗത അറിവിന്റെ പേറ്റന്റ് ഒഴിവാക്കൽ വ്യവസ്ഥകൾ വിശദീകരിക്കുക.",
+      "jurisdiction": "INDIA",
+      "target_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-p",
+      "projected_query": "പേറ്റന്റ് നിയമത്തിലെ വകുപ്പ് 3(p) പ്രകാരം പരമ്പരാഗത അറിവിന്റെ പേറ്റന്റ് ഒഴിവാക്കൽ വ്യവസ്ഥകൾ വിശദീകരിക്കുക. (Section 3(p), inventions not patentable, traditional knowledge)",
+      "anchors": [
+        [
+          "statutory_section",
+          "Section 3(p)"
+        ],
+        [
+          "protected_legal_term",
+          "traditional knowledge"
+        ],
+        [
+          "protected_legal_term",
+          "inventions not patentable"
+        ]
+      ],
+      "strategies": {
+        "original_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-2023_10-sec-3-intro",
+          "retrieval_latency_ms": 205.86
+        },
+        "projected_only": {
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "target_found": true,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-p",
+          "retrieval_latency_ms": 230.71
+        },
+        "dual_pool_merged": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-84-d",
+          "retrieval_latency_ms": 406.08
+        },
+        "dual_pool_reranked": {
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "target_found": true,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-p",
+          "retrieval_latency_ms": 741.44
+        }
+      }
+    },
+    {
+      "scenario_id": "ML-ML-03",
+      "language": "ml",
+      "category": "subsection_clause",
+      "query": "അറിയപ്പെടുന്ന ഘടകങ്ങളുടെ കേവല മിശ്രിതത്തിന് വകുപ്പ് 3(e) പ്രകാരം പേറ്റന്റ് ലഭിക്കുമോ?",
+      "jurisdiction": "INDIA",
+      "target_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-e",
+      "projected_query": "അറിയപ്പെടുന്ന ഘടകങ്ങളുടെ കേവല മിശ്രിതത്തിന് വകുപ്പ് 3(e) പ്രകാരം പേറ്റന്റ് ലഭിക്കുമോ? (Section 3(e), aggregation of properties, mere admixture)",
+      "anchors": [
+        [
+          "statutory_section",
+          "Section 3(e)"
+        ],
+        [
+          "protected_legal_term",
+          "mere admixture"
+        ],
+        [
+          "protected_legal_term",
+          "aggregation of properties"
+        ]
+      ],
+      "strategies": {
+        "original_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-drugs_and_cosmetics_act_1940-sec-33h-i",
+          "retrieval_latency_ms": 203.45
+        },
+        "projected_only": {
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "target_found": true,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-e",
+          "retrieval_latency_ms": 195.88
+        },
+        "dual_pool_merged": {
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "target_found": true,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-e",
+          "retrieval_latency_ms": 341.77
+        },
+        "dual_pool_reranked": {
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "target_found": true,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-e",
+          "retrieval_latency_ms": 626.53
+        }
+      }
+    },
+    {
+      "scenario_id": "ML-ML-04",
+      "language": "ml",
+      "category": "botanical_common",
+      "query": "അമുക്കുരം (അശ്വഗന്ധ) അടങ്ങിയ ഔഷധത്തിന് വകുപ്പ് 3(p) പ്രകാരം പേറ്റന്റ് നിഷേധിക്കപ്പെടുമോ?",
+      "jurisdiction": "INDIA",
+      "target_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-p",
+      "projected_query": "അമുക്കുരം (അശ്വഗന്ധ) അടങ്ങിയ ഔഷധത്തിന് വകുപ്പ് 3(p) പ്രകാരം പേറ്റന്റ് നിഷേധിക്കപ്പെടുമോ? (Section 3(p), inventions not patentable, traditional knowledge, Withania somnifera)",
+      "anchors": [
+        [
+          "botanical_binomial",
+          "Withania somnifera"
+        ],
+        [
+          "statutory_section",
+          "Section 3(p)"
+        ],
+        [
+          "protected_legal_term",
+          "traditional knowledge"
+        ],
+        [
+          "protected_legal_term",
+          "inventions not patentable"
+        ]
+      ],
+      "strategies": {
+        "original_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-drugs_and_cosmetics_act_1940-sec-33h-i",
+          "retrieval_latency_ms": 295.3
+        },
+        "projected_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-intro",
+          "retrieval_latency_ms": 269.01
+        },
+        "dual_pool_merged": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-84-d",
+          "retrieval_latency_ms": 341.35
+        },
+        "dual_pool_reranked": {
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "target_found": true,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-p",
+          "retrieval_latency_ms": 850.05
+        }
+      }
+    },
+    {
+      "scenario_id": "ML-ML-05",
+      "language": "ml",
+      "category": "scientific_binomial",
+      "query": "Withania somnifera അടങ്ങിയ ഔഷധക്കൂട്ട് വകുപ്പ് 3(p) പരമ്പരാഗത വിജ്ഞാന ഒഴിവാക്കലിൽ പെടുമോ?",
+      "jurisdiction": "INDIA",
+      "target_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-p",
+      "projected_query": "Withania somnifera അടങ്ങിയ ഔഷധക്കൂട്ട് വകുപ്പ് 3(p) പരമ്പരാഗത വിജ്ഞാന ഒഴിവാക്കലിൽ പെടുമോ? (Section 3(p), inventions not patentable, traditional knowledge, Withania somnifera)",
+      "anchors": [
+        [
+          "botanical_binomial",
+          "Withania somnifera"
+        ],
+        [
+          "statutory_section",
+          "Section 3(p)"
+        ],
+        [
+          "protected_legal_term",
+          "traditional knowledge"
+        ],
+        [
+          "protected_legal_term",
+          "inventions not patentable"
+        ]
+      ],
+      "strategies": {
+        "original_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-drugs_and_cosmetics_act_1940-sec-33c-c-4",
+          "retrieval_latency_ms": 228.95
+        },
+        "projected_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-intro",
+          "retrieval_latency_ms": 217.32
+        },
+        "dual_pool_merged": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-84-d",
+          "retrieval_latency_ms": 286.24
+        },
+        "dual_pool_reranked": {
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "target_found": true,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-p",
+          "retrieval_latency_ms": 627.7
+        }
+      }
+    },
+    {
+      "scenario_id": "ML-ML-06",
+      "language": "ml",
+      "category": "mixed_language",
+      "query": "ആയുർവേദ മരുന്ന് ലൈസൻസിന് Rule 158B നിബന്ധനകൾ എന്തൊക്കെയാണ്?",
+      "jurisdiction": "INDIA",
+      "target_chunk_id": "doc-drugs_rules_1945_2024_09_09_2024-en-rule-158",
+      "projected_query": "ആയുർവേദ മരുന്ന് ലൈസൻസിന് Rule 158B നിബന്ധനകൾ എന്തൊക്കെയാണ്? (Rule 158B, Ayurveda Siddha Unani license, proof of effectiveness, safety study)",
+      "anchors": [
+        [
+          "statutory_rule",
+          "Rule 158B"
+        ],
+        [
+          "protected_legal_term",
+          "Ayurveda Siddha Unani license"
+        ],
+        [
+          "protected_legal_term",
+          "safety study"
+        ],
+        [
+          "protected_legal_term",
+          "proof of effectiveness"
+        ]
+      ],
+      "strategies": {
+        "original_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 1.0,
+          "mrr": 0.5,
+          "target_found": true,
+          "top_1_chunk_id": "doc-drugs_rules_1945_2024_09_09_2024-en-rule-158-2",
+          "retrieval_latency_ms": 168.08
+        },
+        "projected_only": {
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "target_found": true,
+          "top_1_chunk_id": "doc-drugs_rules_1945_2024_09_09_2024-en-rule-158",
+          "retrieval_latency_ms": 170.4
+        },
+        "dual_pool_merged": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-drugs_rules_1945_2024_09_09_2024-en-rule-162",
+          "retrieval_latency_ms": 268.03
+        },
+        "dual_pool_reranked": {
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "target_found": true,
+          "top_1_chunk_id": "doc-drugs_rules_1945_2024_09_09_2024-en-rule-158",
+          "retrieval_latency_ms": 462.81
+        }
+      }
+    },
+    {
+      "scenario_id": "ML-ML-07",
+      "language": "ml",
+      "category": "romanized_indic",
+      "query": "Paramparagatha arivu aushadhathinu Section 3(p) prakaram patent kittumo?",
+      "jurisdiction": "INDIA",
+      "target_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-p",
+      "projected_query": "Paramparagatha arivu aushadhathinu Section 3(p) prakaram patent kittumo? (Section 3, Section 3(p), The Patents Act, 1970, National Biodiversity Authority approval, Traditional Knowledge Exclusion, biological resources, inventions not patentable, traditional knowledge)",
+      "anchors": [
+        [
+          "statutory_section",
+          "Section 3(p)"
+        ],
+        [
+          "statutory_act",
+          "The Patents Act, 1970"
+        ],
+        [
+          "protected_legal_term",
+          "traditional knowledge"
+        ],
+        [
+          "protected_legal_term",
+          "inventions not patentable"
+        ],
+        [
+          "protected_legal_term",
+          "Traditional Knowledge Exclusion"
+        ],
+        [
+          "statutory_section",
+          "Section 3"
+        ],
+        [
+          "protected_legal_term",
+          "biological resources"
+        ],
+        [
+          "protected_legal_term",
+          "National Biodiversity Authority approval"
+        ]
+      ],
+      "strategies": {
+        "original_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-drugs_and_cosmetics_act_1940-sec-33h-i",
+          "retrieval_latency_ms": 152.78
+        },
+        "projected_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3",
+          "retrieval_latency_ms": 171.16
+        },
+        "dual_pool_merged": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-2023_10-sec-8",
+          "retrieval_latency_ms": 259.19
+        },
+        "dual_pool_reranked": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-drugs_and_cosmetics_act_1940-sec-33h-i",
+          "retrieval_latency_ms": 475.0
+        }
+      }
+    },
+    {
+      "scenario_id": "ML-ML-08",
+      "language": "ml",
+      "category": "ambiguous_botanical",
+      "query": "ബ്രഹ്മി ഔഷധത്തിന് വകുപ്പ് 3(p) പ്രകാരം പേറ്റന്റ് ലഭിക്കാൻ അർഹതയുണ്ടോ?",
+      "jurisdiction": "INDIA",
+      "target_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-p",
+      "projected_query": "ബ്രഹ്മി ഔഷധത്തിന് വകുപ്പ് 3(p) പ്രകാരം പേറ്റന്റ് ലഭിക്കാൻ അർഹതയുണ്ടോ? (Section 3(p), inventions not patentable, traditional knowledge, Bacopa monnieri, Centella asiatica)",
+      "anchors": [
+        [
+          "botanical_binomial",
+          "Bacopa monnieri"
+        ],
+        [
+          "botanical_binomial",
+          "Centella asiatica"
+        ],
+        [
+          "statutory_section",
+          "Section 3(p)"
+        ],
+        [
+          "protected_legal_term",
+          "traditional knowledge"
+        ],
+        [
+          "protected_legal_term",
+          "inventions not patentable"
+        ]
+      ],
+      "strategies": {
+        "original_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-drugs_and_cosmetics_act_1940-sec-33c-vi",
+          "retrieval_latency_ms": 173.52
+        },
+        "projected_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-drugs_and_cosmetics_act_1940-sec-33c-c-4",
+          "retrieval_latency_ms": 170.16
+        },
+        "dual_pool_merged": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-84-d",
+          "retrieval_latency_ms": 256.92
+        },
+        "dual_pool_reranked": {
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "target_found": true,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3-p",
+          "retrieval_latency_ms": 607.91
+        }
+      }
+    },
+    {
+      "scenario_id": "ML-ML-09",
+      "language": "ml",
+      "category": "out_of_scope_abstention",
+      "query": "കേരളത്തിലെ പ്രശസ്തമായ വിനോദസഞ്ചാര കേന്ദ്രങ്ങൾ ഏതെല്ലാമാണ്?",
+      "jurisdiction": "INDIA",
+      "target_chunk_id": null,
+      "projected_query": "കേരളത്തിലെ പ്രശസ്തമായ വിനോദസഞ്ചാര കേന്ദ്രങ്ങൾ ഏതെല്ലാമാണ്?",
+      "anchors": [],
+      "strategies": {}
+    },
+    {
+      "scenario_id": "ML-ML-10",
+      "language": "ml",
+      "category": "comparative_treaty",
+      "query": "ട്രിപ്സ് ഉടമ്പടിയുടെ അനുച്ഛേദം 27 ഉം ഇന്ത്യൻ പേറ്റന്റ് നിയമത്തിലെ പരമ്പരാഗത അറിവും താരതമ്യം ചെയ്യുക.",
+      "jurisdiction": "COMPARATIVE",
+      "target_chunk_id": "doc-trips-1994-art-27",
+      "projected_query": "ട്രിപ്സ് ഉടമ്പടിയുടെ അനുച്ഛേദം 27 ഉം ഇന്ത്യൻ പേറ്റന്റ് നിയമത്തിലെ പരമ്പരാഗത അറിവും താരതമ്യം ചെയ്യുക. (Article 27, TRIPS patentable subject matter, exclusions from patentability)",
+      "anchors": [
+        [
+          "international_article",
+          "Article 27"
+        ],
+        [
+          "protected_legal_term",
+          "TRIPS patentable subject matter"
+        ],
+        [
+          "protected_legal_term",
+          "exclusions from patentability"
+        ]
+      ],
+      "strategies": {
+        "original_only": {
+          "recall_at_1": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "target_found": false,
+          "top_1_chunk_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc-sec-3",
+          "retrieval_latency_ms": 280.94
+        },
+        "projected_only": {
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "target_found": true,
+          "top_1_chunk_id": "doc-trips-1994-art-27",
+          "retrieval_latency_ms": 307.3
+        },
+        "dual_pool_merged": {
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "target_found": true,
+          "top_1_chunk_id": "doc-trips-1994-art-27",
+          "retrieval_latency_ms": 430.87
+        },
+        "dual_pool_reranked": {
+          "recall_at_1": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "target_found": true,
+          "top_1_chunk_id": "doc-trips-1994-art-27",
+          "retrieval_latency_ms": 742.67
+        }
+      }
+    }
+  ]
+}

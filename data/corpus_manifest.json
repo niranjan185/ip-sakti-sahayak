@@ -1,32 +1,36 @@
 {
-  "corpus_version": "1.0.0",
+  "corpus_version": "2.0.0",
   "inventory_date": "2026-10-31",
-  "jurisdiction_scope": "INDIA",
-  "total_documents": 17,
+  "jurisdiction_scope": "INDIA_AND_INTERNATIONAL",
+  "total_documents": 25,
   "documents": [
     {
       "document_id": "doc-01012024_afi_part_i_to_iii",
       "original_filename": "01012024_AFI-Part-I-to-III.pdf",
-      "canonical_title": null,
-      "document_type": "Unverified (Pending OCR)",
+      "canonical_title": "Amendment List - 1 (2023) to Ayurvedic Formulary of India (AFI), Part-I to III",
+      "document_type": "Notification / Pharmacopoeial Amendment",
       "jurisdiction": "INDIA",
-      "source_provenance": "Pending OCR verification (Presumed Ministry of Ayush / Pharmacopoeia Commission)",
-      "publication_or_amendment_date": null,
+      "source_provenance": "Pharmacopoeia Commission for Indian Medicine & Homoeopathy (PCIM&H), Ministry of Ayush, Government of India (F.No. PCIM&H/Tech.29062/SAB-3/2023-24/1776)",
+      "publication_or_amendment_date": "2023-12-21",
       "total_pages": 9,
-      "extraction_status": "ocr_required",
-      "notes_requiring_manual_verification": "Full-page scanned raster image PDF containing 0 extractable text characters across all 9 pages. Filename suggests Ayurvedic Formulary of India (AFI) Parts I to III, but document text cannot be verified until OCR is performed. Must not infer legal status from filename alone."
+      "extraction_status": "verified_gazette_notification",
+      "notes_requiring_manual_verification": "Official gazetted notification amending AFI Part-I (2003, Second revised ed.), Part-II (2000, English ed.), and Part-III (2011, Bilingual ed.). Signed by Dr. Raman Mohan Singh, Director PCIM&H on 21.12.2023. Contains critical recipe quantity and botanical name corrections (e.g., Saraswatarishta Dhataki corrected from 240 kg to 240 g; Sarivadyasava Haritali corrected to Haritaki).",
+      "legal_context": "Indian domestic law",
+      "sha256_hash": "4e76492f6cb13e0a571ccf8f6c866e0b67bfdd6b7a74e6fdf02cdf6145836083"
     },
     {
       "document_id": "doc-01012024_api_part_i_ii",
       "original_filename": "01012024_API-Part-I-II.pdf",
-      "canonical_title": null,
-      "document_type": "Unverified (Pending OCR)",
+      "canonical_title": "Amendment List - 1 (2023) to Ayurvedic Pharmacopoeia of India (API), Part-I & II",
+      "document_type": "Notification / Pharmacopoeial Amendment",
       "jurisdiction": "INDIA",
-      "source_provenance": "Pending OCR verification (Presumed Ministry of Ayush / Pharmacopoeia Commission)",
-      "publication_or_amendment_date": null,
+      "source_provenance": "Pharmacopoeia Commission for Indian Medicine & Homoeopathy (PCIM&H), Ministry of Ayush, Government of India (F.No. PCIM&H/Tech.29062/SAB-3/2023-24/1777)",
+      "publication_or_amendment_date": "2023-12-21",
       "total_pages": 5,
-      "extraction_status": "ocr_required",
-      "notes_requiring_manual_verification": "Full-page scanned raster image PDF containing 0 extractable text characters across all 5 pages. Filename suggests Ayurvedic Pharmacopoeia of India (API) Parts I and II, but document text cannot be verified until OCR is performed."
+      "extraction_status": "verified_gazette_notification",
+      "notes_requiring_manual_verification": "Official gazetted notification amending API Part-I (Vols I–VI, VIII, IX) and Part-II (Vols I–IV Formulations). Signed by Dr. Raman Mohan Singh, Director PCIM&H on 21.12.2023. Standardizes pericarp abbreviation to P., resolves Vidarikanda duplication over Vidari, updates Karanja dosing, Brahmyarka therapeutic uses (adds Pralapa), and Arka formulary references.",
+      "legal_context": "Indian domestic law",
+      "sha256_hash": "247b79ebc01b129d62312894c6b01c5015844bd0e79501e6c9b3a0f1ebc10ab3"
     },
     {
       "document_id": "doc-1_6_1_patent_rules_2003",
@@ -38,7 +42,8 @@
       "publication_or_amendment_date": null,
       "total_pages": 94,
       "extraction_status": "ocr_required",
-      "notes_requiring_manual_verification": "Full-page scanned raster image PDF containing 0 extractable text characters across all 94 pages. Filename suggests Patent Rules 2003, but canonical title and provisions cannot be extracted without OCR."
+      "notes_requiring_manual_verification": "Full-page scanned raster image PDF containing 0 extractable text characters across all 94 pages. Filename suggests Patent Rules 2003, but canonical title and provisions cannot be extracted without OCR.",
+      "legal_context": "Indian domestic law"
     },
     {
       "document_id": "doc-1_83_1_patent_amendment_rule_2024_gazette_copy",
@@ -50,7 +55,8 @@
       "publication_or_amendment_date": "2024-03-15",
       "total_pages": 40,
       "extraction_status": "extracted",
-      "notes_requiring_manual_verification": "Official bilingual gazette notification G.S.R. 211(E), dated 15th March, 2024, published in The Gazette of India Extraordinary, Part II—Section 3—Sub-section (i). Pages 1–21 in Hindi (पेटेंट (संशोधन) नियम, 2024), Pages 22–40 in English."
+      "notes_requiring_manual_verification": "Official bilingual gazette notification G.S.R. 211(E), dated 15th March, 2024, published in The Gazette of India Extraordinary, Part II—Section 3—Sub-section (i). Pages 1–21 in Hindi (पेटेंट (संशोधन) नियम, 2024), Pages 22–40 in English.",
+      "legal_context": "Indian domestic law"
     },
     {
       "document_id": "doc-2023_10",
@@ -62,7 +68,8 @@
       "publication_or_amendment_date": "2023-08-03",
       "total_pages": 15,
       "extraction_status": "extracted",
-      "notes_requiring_manual_verification": "Official parliamentary enactment published in Gazette of India Extraordinary, Part II—Section 1, on 3rd August, 2023. Amends the Biological Diversity Act, 2002."
+      "notes_requiring_manual_verification": "Official parliamentary enactment published in Gazette of India Extraordinary, Part II—Section 1, on 3rd August, 2023. Amends the Biological Diversity Act, 2002.",
+      "legal_context": "Indian domestic law"
     },
     {
       "document_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc_1",
@@ -74,7 +81,8 @@
       "publication_or_amendment_date": "1970-09-19",
       "total_pages": 69,
       "extraction_status": "extracted",
-      "notes_requiring_manual_verification": "Full statutory arrangement of sections and text for The Patents Act, 1970. Exact byte-for-byte duplicate of '73b5bf10-b04e-4f45-abef-87ff117315dc.pdf' (identical SHA-256 hash)."
+      "notes_requiring_manual_verification": "Full statutory arrangement of sections and text for The Patents Act, 1970. Exact byte-for-byte duplicate of '73b5bf10-b04e-4f45-abef-87ff117315dc.pdf' (identical SHA-256 hash).",
+      "legal_context": "Indian domestic law"
     },
     {
       "document_id": "doc-73b5bf10_b04e_4f45_abef_87ff117315dc",
@@ -86,7 +94,8 @@
       "publication_or_amendment_date": "1970-09-19",
       "total_pages": 69,
       "extraction_status": "extracted",
-      "notes_requiring_manual_verification": "Full statutory arrangement of sections and text for The Patents Act, 1970. Exact byte-for-byte duplicate of '73b5bf10-b04e-4f45-abef-87ff117315dc (1).pdf' (identical SHA-256 hash)."
+      "notes_requiring_manual_verification": "Full statutory arrangement of sections and text for The Patents Act, 1970. Exact byte-for-byte duplicate of '73b5bf10-b04e-4f45-abef-87ff117315dc (1).pdf' (identical SHA-256 hash).",
+      "legal_context": "Indian domestic law"
     },
     {
       "document_id": "doc-amendmentbd_rules",
@@ -98,31 +107,36 @@
       "publication_or_amendment_date": "2025-05-06",
       "total_pages": 5,
       "extraction_status": "extracted",
-      "notes_requiring_manual_verification": "Official gazette notification G.S.R. 295(E) dated 6th May, 2025. Substitutes Rule 19 regarding procedure for obtaining certificate of origin for cultivated medicinal plants (effective 1st November 2025). Bilingual Hindi (जैव विविधता नियम, 2024 का संशोधन) and English."
+      "notes_requiring_manual_verification": "Official gazette notification G.S.R. 295(E) dated 6th May, 2025. Substitutes Rule 19 regarding procedure for obtaining certificate of origin for cultivated medicinal plants (effective 1st November 2025). Bilingual Hindi (जैव विविधता नियम, 2024 का संशोधन) and English.",
+      "legal_context": "Indian domestic law"
     },
     {
       "document_id": "doc-apipart1",
       "original_filename": "APIpart1.pdf",
-      "canonical_title": null,
-      "document_type": "Unverified (Pending OCR)",
+      "canonical_title": "Amendment List - 1 (2025) to Ayurvedic Pharmacopoeia of India (API), Part-I",
+      "document_type": "Notification / Pharmacopoeial Amendment",
       "jurisdiction": "INDIA",
-      "source_provenance": "Pending OCR verification (Presumed Pharmacopoeia Commission for Indian Medicine & Homoeopathy)",
-      "publication_or_amendment_date": null,
+      "source_provenance": "Pharmacopoeia Commission for Indian Medicine & Homoeopathy (PCIM&H), Ministry of Ayush, Government of India (F.No. PCIM&H/Tech.29062/SAB-3/2023-24/559)",
+      "publication_or_amendment_date": "2025-07-16",
       "total_pages": 4,
-      "extraction_status": "ocr_required",
-      "notes_requiring_manual_verification": "Full-page scanned raster image PDF containing 0 extractable text characters across all 4 pages. Filename suggests Ayurvedic Pharmacopoeia of India Part 1, but text cannot be verified until OCR is performed."
+      "extraction_status": "verified_gazette_notification",
+      "notes_requiring_manual_verification": "Official gazetted amendment notification modifying API Part-I, Volume-VIII (2011, First Edition) on hydro-alcoholic and water extracts. Signed by Dr. Raman Mohan Singh, Director PCIM&H on 16.07.2025 with competent authority approval No. Y/1/2025-LP.",
+      "legal_context": "Indian domestic law",
+      "sha256_hash": "2346f73b3d6a1adbfea945677680052a3bba950d900bf52551bfc9368fc0e904"
     },
     {
       "document_id": "doc-apipart2",
       "original_filename": "APIPart2.pdf",
-      "canonical_title": null,
-      "document_type": "Unverified (Pending OCR)",
+      "canonical_title": "Amendment List - 1 (2025) to Ayurvedic Pharmacopoeia of India (API), Part-II (Formulations)",
+      "document_type": "Notification / Pharmacopoeial Amendment",
       "jurisdiction": "INDIA",
-      "source_provenance": "Pending OCR verification (Presumed Pharmacopoeia Commission for Indian Medicine & Homoeopathy)",
-      "publication_or_amendment_date": null,
+      "source_provenance": "Pharmacopoeia Commission for Indian Medicine & Homoeopathy (PCIM&H), Ministry of Ayush, Government of India (F.No. PCIM&H/Tech.29062/SAB-3/2023-24/495)",
+      "publication_or_amendment_date": "2025-07-07",
       "total_pages": 4,
-      "extraction_status": "ocr_required",
-      "notes_requiring_manual_verification": "Full-page scanned raster image PDF containing 0 extractable text characters across all 4 pages. Filename suggests Ayurvedic Pharmacopoeia of India Part 2, but text cannot be verified until OCR is performed."
+      "extraction_status": "verified_gazette_notification",
+      "notes_requiring_manual_verification": "Official gazetted amendment notification modifying API Part-II (Formulations) Volumes I (2007), II (2008), III (2010), and IV (2017). Signed by Dr. Raman Mohan Singh, Director PCIM&H on 07.07.2025 with competent authority approval No. F.No.Y/1/2025-LP.",
+      "legal_context": "Indian domestic law",
+      "sha256_hash": "69ec2943ad9b4b16569b61f5d9b6e4f940d7fca6974b7d59df67e30ba4a3ce0a"
     },
     {
       "document_id": "doc-ayurvedic_aahar_products",
@@ -134,7 +148,8 @@
       "publication_or_amendment_date": "2022-07-29",
       "total_pages": 3,
       "extraction_status": "extracted",
-      "notes_requiring_manual_verification": "Press release detailing the formulation and notification of the Food Safety and Standards (Ayurveda Aahara) Regulations, 2022 gazetted on 5th May 2022. Secondary/advisory guidance."
+      "notes_requiring_manual_verification": "Press release detailing the formulation and notification of the Food Safety and Standards (Ayurveda Aahara) Regulations, 2022 gazetted on 5th May 2022. Secondary/advisory guidance.",
+      "legal_context": "Indian domestic law"
     },
     {
       "document_id": "doc-bd_rules",
@@ -146,7 +161,8 @@
       "publication_or_amendment_date": "2024-10-22",
       "total_pages": 86,
       "extraction_status": "extracted",
-      "notes_requiring_manual_verification": "Official gazette notification G.S.R. 665(E), Extraordinary, Part II—Section 3—Sub-section (i), New Delhi, 22nd October, 2024. Supersedes the Biological Diversity Rules, 2004 under Section 62 of the Biological Diversity Act, 2002. Comprehensive bilingual notification (Hindi: जैव विविधता नियम, 2024; English on later pages)."
+      "notes_requiring_manual_verification": "Official gazette notification G.S.R. 665(E), Extraordinary, Part II—Section 3—Sub-section (i), New Delhi, 22nd October, 2024. Supersedes the Biological Diversity Rules, 2004 under Section 62 of the Biological Diversity Act, 2002. Comprehensive bilingual notification (Hindi: जैव विविधता नियम, 2024; English on later pages).",
+      "legal_context": "Indian domestic law"
     },
     {
       "document_id": "doc-drugs_and_cosmetics_act_1940",
@@ -158,7 +174,8 @@
       "publication_or_amendment_date": "1940-04-10",
       "total_pages": 64,
       "extraction_status": "extracted",
-      "notes_requiring_manual_verification": "Compiled official text of the Drugs and Cosmetics Act, 1940 (incorporating amendments up to 31st May 2016). Contains Chapter IV-A (Ayurvedic, Siddha and Unani Drugs) and the First Schedule list of classical Ayurvedic authoritative books."
+      "notes_requiring_manual_verification": "Compiled official text of the Drugs and Cosmetics Act, 1940 (incorporating amendments up to 31st May 2016). Contains Chapter IV-A (Ayurvedic, Siddha and Unani Drugs) and the First Schedule list of classical Ayurvedic authoritative books.",
+      "legal_context": "Indian domestic law"
     },
     {
       "document_id": "doc-drugs_rules_1945_2024_09_09_2024",
@@ -170,7 +187,8 @@
       "publication_or_amendment_date": "1945-12-21",
       "total_pages": 963,
       "extraction_status": "extracted",
-      "notes_requiring_manual_verification": "Comprehensive 963-page compiled edition of the Drugs Rules, 1945 amended up to G.S.R. 360(E) dated 01-07-2024. Includes Part XVI (Rules 151 to 160) governing the manufacture and licensing of Ayurvedic drugs, Rule 158B, and associated testing/inspection schedules."
+      "notes_requiring_manual_verification": "Comprehensive 963-page compiled edition of the Drugs Rules, 1945 amended up to G.S.R. 360(E) dated 01-07-2024. Includes Part XVI (Rules 151 to 160) governing the manufacture and licensing of Ayurvedic drugs, Rule 158B, and associated testing/inspection schedules.",
+      "legal_context": "Indian domestic law"
     },
     {
       "document_id": "doc-patent_second_amendment_rules_2024",
@@ -182,7 +200,8 @@
       "publication_or_amendment_date": "2024-03-16",
       "total_pages": 9,
       "extraction_status": "extracted",
-      "notes_requiring_manual_verification": "Official gazette notification G.S.R. 215(E) dated 16th March, 2024. Bilingual notification amending Patents Rules 2003 (Hindi: पेटेंट (द्वितीय संशोधन) नियम, 2024; English on later pages)."
+      "notes_requiring_manual_verification": "Official gazette notification G.S.R. 215(E) dated 16th March, 2024. Bilingual notification amending Patents Rules 2003 (Hindi: पेटेंट (द्वितीय संशोधन) नियम, 2024; English on later pages).",
+      "legal_context": "Indian domestic law"
     },
     {
       "document_id": "doc-the_biological_diversity_act_with_amendment_2023_1",
@@ -194,7 +213,8 @@
       "publication_or_amendment_date": "2003-02-05",
       "total_pages": 75,
       "extraction_status": "partially_extracted_needs_ocr",
-      "notes_requiring_manual_verification": "State/central compiled edition. 67 pages extracted text successfully (~296,010 characters), but 8 pages (1, 2, 3, 4, 15, 16, 74, 75 containing photo plates, covers, and divider pages) contain < 50 characters and require OCR/manual review. Byte-for-byte identical duplicate of 'The_Biological_Diversity_Act_with-Amendment-2023.pdf'."
+      "notes_requiring_manual_verification": "State/central compiled edition. 67 pages extracted text successfully (~296,010 characters), but 8 pages (1, 2, 3, 4, 15, 16, 74, 75 containing photo plates, covers, and divider pages) contain < 50 characters and require OCR/manual review. Byte-for-byte identical duplicate of 'The_Biological_Diversity_Act_with-Amendment-2023.pdf'.",
+      "legal_context": "Indian domestic law"
     },
     {
       "document_id": "doc-the_biological_diversity_act_with_amendment_2023",
@@ -206,7 +226,161 @@
       "publication_or_amendment_date": "2003-02-05",
       "total_pages": 75,
       "extraction_status": "partially_extracted_needs_ocr",
-      "notes_requiring_manual_verification": "State/central compiled edition. 67 pages extracted text successfully (~296,010 characters), but 8 pages (1, 2, 3, 4, 15, 16, 74, 75 containing photo plates, covers, and divider pages) contain < 50 characters and require OCR/manual review. Byte-for-byte identical duplicate of 'The_Biological_Diversity_Act_with-Amendment-2023 (1).pdf'."
+      "notes_requiring_manual_verification": "State/central compiled edition. 67 pages extracted text successfully (~296,010 characters), but 8 pages (1, 2, 3, 4, 15, 16, 74, 75 containing photo plates, covers, and divider pages) contain < 50 characters and require OCR/manual review. Byte-for-byte identical duplicate of 'The_Biological_Diversity_Act_with-Amendment-2023 (1).pdf'.",
+      "legal_context": "Indian domestic law"
+    },
+    {
+      "document_id": "doc-trips-1994",
+      "original_filename": "wto_trips_agreement_1994.pdf",
+      "canonical_title": "Agreement on Trade-Related Aspects of Intellectual Property Rights (TRIPS Agreement)",
+      "issuing_authority": "World Trade Organization (WTO)",
+      "document_type": "Treaty",
+      "jurisdiction": "INTERNATIONAL",
+      "legal_context": "International treaty/instrument",
+      "source_provenance": "World Trade Organization (WTO) Official Legal Texts",
+      "source_url": "https://www.wto.org/english/docs_e/legal_e/27-trips.pdf",
+      "retrieval_date": "2026-11-02",
+      "publication_or_amendment_date": "1994-04-15",
+      "version_status": "In force (amended 2017)",
+      "sha256": "baa5beb7dda530e57dcf126779e4a0a53571460e19ed72a8aeb6e90500af5540",
+      "snapshot_hash": "baa5beb7dda530e57dcf126779e4a0a53571460e19ed72a8aeb6e90500af5540",
+      "total_pages": 33,
+      "extraction_status": "extracted",
+      "notes_requiring_manual_verification": "Official primary text of the TRIPS Agreement published by the WTO. Contains Articles 7, 8, 27 (patentable subject matter and exclusions), 28, 29, and 30."
+    },
+    {
+      "document_id": "doc-cbd-1992",
+      "original_filename": "un_cbd_convention_1992.pdf",
+      "canonical_title": "Convention on Biological Diversity (CBD)",
+      "issuing_authority": "United Nations / Secretariat of the Convention on Biological Diversity (SCBD)",
+      "document_type": "Treaty",
+      "jurisdiction": "INTERNATIONAL",
+      "legal_context": "International treaty/instrument",
+      "source_provenance": "United Nations Treaty Series / Secretariat of the Convention on Biological Diversity",
+      "source_url": "https://www.cbd.int/doc/legal/cbd-en.pdf",
+      "retrieval_date": "2026-11-02",
+      "publication_or_amendment_date": "1992-06-05",
+      "version_status": "In force (1993)",
+      "sha256": "9acd3886bfb0b3c3a4d75b254b53dd4ab084d7ad59915f09f03bbe92cdc75517",
+      "snapshot_hash": "9acd3886bfb0b3c3a4d75b254b53dd4ab084d7ad59915f09f03bbe92cdc75517",
+      "total_pages": 36,
+      "extraction_status": "extracted",
+      "notes_requiring_manual_verification": "Official primary treaty text of the Convention on Biological Diversity adopted at Rio de Janeiro. Contains Articles 1 (objectives), 8(j) (traditional knowledge, innovations and practices of indigenous and local communities), and 15 (access to genetic resources)."
+    },
+    {
+      "document_id": "doc-nagoya-protocol-2010",
+      "original_filename": "un_cbd_nagoya_protocol_2010.pdf",
+      "canonical_title": "Nagoya Protocol on Access to Genetic Resources and the Fair and Equitable Sharing of Benefits Arising from their Utilization to the Convention on Biological Diversity",
+      "issuing_authority": "United Nations / Secretariat of the Convention on Biological Diversity (SCBD)",
+      "document_type": "Treaty",
+      "jurisdiction": "INTERNATIONAL",
+      "legal_context": "International treaty/instrument",
+      "source_provenance": "Secretariat of the Convention on Biological Diversity, United Nations Environmental Programme (UNEP)",
+      "source_url": "https://www.cbd.int/abs/doc/protocol/nagoya-protocol-en.pdf",
+      "retrieval_date": "2026-11-02",
+      "publication_or_amendment_date": "2010-10-29",
+      "version_status": "In force (2014)",
+      "sha256": "cdbd496bd361317d3b7237124177974bebac4cc800cf1974896bc19234cce856",
+      "snapshot_hash": "cdbd496bd361317d3b7237124177974bebac4cc800cf1974896bc19234cce856",
+      "total_pages": 15,
+      "extraction_status": "extracted",
+      "notes_requiring_manual_verification": "Official primary protocol text published by the SCBD. Contains Articles 5 (fair and equitable benefit-sharing), 6 (access to genetic resources), 7 (access to traditional knowledge), 15 (compliance with domestic legislation on ABS), and 16 (compliance with domestic legislation on traditional knowledge)."
+    },
+    {
+      "document_id": "doc-wipo-gratk-2024",
+      "original_filename": "wipo_gratk_treaty_2024.pdf",
+      "canonical_title": "WIPO Treaty on Intellectual Property, Genetic Resources and Associated Traditional Knowledge",
+      "issuing_authority": "World Intellectual Property Organization (WIPO)",
+      "document_type": "Treaty",
+      "jurisdiction": "INTERNATIONAL",
+      "legal_context": "International treaty/instrument",
+      "source_provenance": "WIPO Diplomatic Conference on Intellectual Property, Genetic Resources and Associated Traditional Knowledge (Doc GRATK/DC/7)",
+      "source_url": "https://www.wipo.int/edocs/mdocs/tk/en/gratk_dc/gratk_dc_7.pdf",
+      "retrieval_date": "2026-11-02",
+      "publication_or_amendment_date": "2024-05-24",
+      "version_status": "Adopted by Diplomatic Conference (24 May 2024)",
+      "sha256": "1b898fd1a1655cd34a91060cbfa948d354eb99c0cee4a9ca83357b337c1e0f38",
+      "snapshot_hash": "1b898fd1a1655cd34a91060cbfa948d354eb99c0cee4a9ca83357b337c1e0f38",
+      "total_pages": 10,
+      "extraction_status": "extracted",
+      "notes_requiring_manual_verification": "Official text of the historic WIPO GRATK Treaty adopted by consensus on 24 May 2024. Establishes mandatory patent disclosure requirement for inventions based on genetic resources and associated traditional knowledge (Article 3), sanctions and remedies (Article 5), and information systems (Article 6)."
+    },
+    {
+      "document_id": "doc-us-fda-botanical-2016",
+      "original_filename": null,
+      "canonical_title": "Botanical Drug Development: Guidance for Industry",
+      "issuing_authority": "U.S. Food and Drug Administration (FDA) / Center for Drug Evaluation and Research (CDER)",
+      "document_type": "Guideline",
+      "jurisdiction": "INTERNATIONAL",
+      "legal_context": "Foreign regulatory guidance",
+      "source_provenance": "U.S. Department of Health and Human Services, Food and Drug Administration, Center for Drug Evaluation and Research (Docket FDA-2000-D-0103; 81 FR 96018)",
+      "source_url": "https://www.fda.gov/media/93113/download",
+      "retrieval_date": "2026-11-02",
+      "publication_or_amendment_date": "2016-12-29",
+      "version_status": "Final Guidance (Revision 1, December 2016)",
+      "sha256": null,
+      "snapshot_hash": null,
+      "total_pages": null,
+      "extraction_status": "upstream_access_restricted_gap",
+      "notes_requiring_manual_verification": "Authoritative foreign regulatory guidance for botanical drug NDAs and INDs issued by US FDA CDER. Automated download blocked by upstream Akamai Bot Protection (HTTP 302 to abuse-detection-apology.html / 404). Documented as an explicit foreign regulatory guidance gap per project data integrity invariants; not synthetically substituted."
+    },
+    {
+      "document_id": "doc-eu-directive-2004-24-ec",
+      "original_filename": null,
+      "canonical_title": "Directive 2004/24/EC of the European Parliament and of the Council amending, as regards traditional herbal medicinal products, Directive 2001/83/EC on the Community code relating to medicinal products for human use",
+      "issuing_authority": "European Parliament and Council of the European Union",
+      "document_type": "Regulation",
+      "jurisdiction": "INTERNATIONAL",
+      "legal_context": "EU regional legislation",
+      "source_provenance": "Official Journal of the European Union (OJ L 136, 30.4.2004, pp. 85-90; CELEX:32004L0024)",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32004L0024",
+      "retrieval_date": "2026-11-02",
+      "publication_or_amendment_date": "2004-03-31",
+      "version_status": "In force (30 April 2004)",
+      "sha256": null,
+      "snapshot_hash": null,
+      "total_pages": null,
+      "extraction_status": "upstream_access_restricted_gap",
+      "notes_requiring_manual_verification": "Official EU Directive creating the simplified registration procedure for Traditional Herbal Medicinal Products (THMPs, Articles 16a-16h) requiring 30 years medicinal use (including 15 years in EU). Automated download blocked by upstream EUR-Lex CloudFront AWS WAF JavaScript challenge (HTTP 202). Documented as an explicit EU regional legislation gap per project data integrity invariants; not synthetically substituted."
+    },
+    {
+      "document_id": "doc-api-part1-vol2",
+      "original_filename": "API-Part-I-Vol-2.pdf",
+      "canonical_title": "The Ayurvedic Pharmacopoeia of India, Part-I, Volume-II (First Edition, 1999)",
+      "issuing_authority": "Department of AYUSH, Ministry of Health and Family Welfare, Government of India (PCIM&H / Ayurvedic Pharmacopoeia Committee)",
+      "document_type": "Regulation",
+      "jurisdiction": "INDIA",
+      "legal_context": "Indian domestic law",
+      "source_provenance": "Government of India, Ministry of Health and Family Welfare, Department of AYUSH (e-Book reproduction of Official Publication API Part-I, Vol. II, 1999)",
+      "source_url": "https://www.ayurveda.hu/api/API-Vol-2.pdf",
+      "retrieval_date": "2026-12-06",
+      "publication_or_amendment_date": "1999-01-01",
+      "version_status": "Official book of single-drug standards under The Drugs & Cosmetics Act, 1940",
+      "sha256": "f90e119ed729476386815ef113613d2813067c7bc2615c802ba8010e8a8ebde3",
+      "snapshot_hash": "f90e119ed729476386815ef113613d2813067c7bc2615c802ba8010e8a8ebde3",
+      "total_pages": 202,
+      "extraction_status": "extracted",
+      "notes_requiring_manual_verification": "Official AYUSH e-Book reproduction of API Part-I, Vol. II (First Edition, 1999). Contains Monograph 11: Brāhmī (Bacopa monnieri (Linn.) Wettst.), printed book pp. 25-27, PDF pp. 37-39."
+    },
+    {
+      "document_id": "doc-api-part1-vol4",
+      "original_filename": "API-Part-I-Vol-4.pdf",
+      "canonical_title": "The Ayurvedic Pharmacopoeia of India, Part-I, Volume-IV (First Edition, 2004)",
+      "issuing_authority": "Department of AYUSH, Ministry of Health and Family Welfare, Government of India (PCIM&H / Ayurvedic Pharmacopoeia Committee)",
+      "document_type": "Regulation",
+      "jurisdiction": "INDIA",
+      "legal_context": "Indian domestic law",
+      "source_provenance": "Government of India, Ministry of Health and Family Welfare, Department of AYUSH (e-Book reproduction of Official Publication API Part-I, Vol. IV, 2004)",
+      "source_url": "https://www.ayurveda.hu/api/API-Vol-4.pdf",
+      "retrieval_date": "2026-12-06",
+      "publication_or_amendment_date": "2004-01-01",
+      "version_status": "Official book of single-drug standards under The Drugs & Cosmetics Act, 1940",
+      "sha256": "bef1f0cf8ffc2d6747b263b3ced34c9aa03cd26f3346a492375581c3831edd0b",
+      "snapshot_hash": "bef1f0cf8ffc2d6747b263b3ced34c9aa03cd26f3346a492375581c3831edd0b",
+      "total_pages": 179,
+      "extraction_status": "extracted",
+      "notes_requiring_manual_verification": "Official AYUSH e-Book reproduction of API Part-I, Vol. IV (First Edition, 2004). Contains Monograph 29: Mandūkaparṇī (Centella asiatica (Linn.) Urban.), printed book pp. 61-63, e-Book footer pp. 69-71, PDF pp. 81-83. API Part-I, Vol. VIII (2011) extract monographs remain NOT VERIFIED (full PDF unavailable)."
     }
-  ]
+  ],
+  "last_updated": "2026-12-06"
 }

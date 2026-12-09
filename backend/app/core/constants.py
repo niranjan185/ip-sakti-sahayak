@@ -15,6 +15,13 @@ class Jurisdiction(str, Enum):
     INTERNATIONAL = "INTERNATIONAL"
 
 
+class JurisdictionMode(str, Enum):
+    """Supported jurisdictional query routing and retrieval modes."""
+    INDIA = "INDIA"
+    INTERNATIONAL = "INTERNATIONAL"
+    COMPARATIVE = "COMPARATIVE"
+
+
 class DocumentType(str, Enum):
     """Statutory and regulatory document classifications."""
     STATUTE = "Statute"

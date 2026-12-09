@@ -99,12 +99,12 @@ Statutory provisions and regulatory areas identified within the Indian domestic 
 
 ## 6. Phased Development Roadmap
 
-- **Phase 0:** Project Foundation & Documentation *(Current Phase)*
-- **Phase 1:** Citation-Grounded RAG MVP (India-focused curated corpus, RAG backend/pipeline, citation verification, preliminary claim/evidence verification, safe abstention, basic backend/API layer, and minimal web chat interface)
-- **Phase 2:** Product / Formulation Classification Module (Diagnostic decision engine)
-- **Phase 3:** India vs. International Jurisdiction Routing
-- **Phase 4:** ABS, Traditional Knowledge, and Prior-Art Assistance
-- **Phase 5:** Knowledge Graph Integration for Cross-Referenced Legal Entities
+- **Phase 0:** Project Foundation & Documentation *(Completed)*
+- **Phase 1:** Citation-Grounded RAG MVP (India-focused curated corpus, RAG backend/pipeline, citation verification, preliminary claim/evidence verification, safe abstention, basic backend/API layer, and minimal web chat interface) *(Completed)*
+- **Phase 2:** Product / Formulation Classification Module (Diagnostic decision engine) *(Completed)*
+- **Phase 3:** India vs. International Jurisdiction Routing *(Completed)*
+- **Phase 4:** ABS, Traditional Knowledge, and Prior-Art Assistance *(Completed — Tasks 4.1, 4.2, 4.3, 4.4, 4.5 & 4.6 completed: Source Verification, Botanical Governance, ABS Decision Engine, Classical Retrieval, Prior-Art Evidentiary Matcher, Web UI Integration, and Master 90-case Evaluation completed with CONDITIONAL PASS; see ADR-011, TASK_4_2_REMEDIATION_REPORT.md, TASK_4_3_IMPLEMENTATION_REPORT.md, TASK_4_4_IMPLEMENTATION_REPORT.md, TASK_4_5_UI_INTEGRATION_REPORT.md, and PHASE4_FINAL_EVALUATION_REPORT.md)*
+- **Phase 5:** Legal Knowledge Graph Integration for Cross-Referenced Legal Entities *(Phase 5.0 Architecture & Formal Ontology v2.0.0 Completed; Task 5.1 SQLite Engine Completed; Task 5.1.1 Consistency Refinement Completed; Task 5.1.2 Temporal Tri-State Audit Completed; Task 5.2 Deterministic Extraction Pipeline Completed; Task 5.2.1 Extraction Reconciliation & Semantic Audit Completed; Task 5.3 Graph Population, Verification & Multi-Hop Traversal Layer Completed; Task 5.4 Hybrid Graph-RAG Retrieval & Entity Linking Service Completed with canonical entity linking, context disambiguation, botanical multi-species ambiguity preservation, depth-bounded retrieval d<=2, transparent multi-factor ranking, 28/28 hybrid tests, 394/394 full repo tests passed, 0 contamination, +12.5% Recall@1/MRR improvement; see PHASE5_TASK_5_1_REPORT.md, PHASE5_TASK_5_1_1_REPORT.md, PHASE5_TASK_5_1_2_REPORT.md, PHASE5_TASK_5_2_REPORT.md, PHASE5_TASK_5_2_1_REPORT.md, PHASE5_TASK_5_3_REPORT.md, PHASE5_TASK_5_4_REPORT.md)*
 - **Phase 6:** Agentic Multi-Source Orchestration
 - **Phase 7:** Multilingual Localization & Bhashini Voice Interface
 - **Phase 8:** Deployment, Security Hardening, Continuous Corpus Updates, and Benchmark Evaluation

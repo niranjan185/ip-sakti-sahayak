@@ -63,8 +63,12 @@ class StructuralLegalChunker:
         re.MULTILINE | re.IGNORECASE,
     )
     RULE_HEADER_PATTERN = re.compile(
-        r"(?:^|\n)\s*(\d+[A-Z]?)\.\s+([A-Z][^\n\—\-]{2,120}?)(?:[\—\-\.]\s*|\n)",
+        r"(?:^|\n)[ \t]*(?:\d+\[[ \t]*|['\"`\u201c\u2018][ \t]*)?(\d+[A-Z]?)\.[ \t]+([A-Z][^\n\—\-]{2,120}?)(?:[\—\-\.]\s*|\n)",
         re.MULTILINE,
+    )
+    FOOTNOTE_ENTRY_PATTERN = re.compile(
+        r"^(?:Ins\.?|Subs\.?,?|Substituted|Inserted|Added|Omitted|Re-?numbered|The\s+words?|Vide|Earlier)\b",
+        re.IGNORECASE,
     )
 
     # Schedules and Forms
@@ -74,6 +78,16 @@ class StructuralLegalChunker:
     FORM_PATTERN = re.compile(
         r"(?:^|\n)\s*(FORM\s+[A-Z\d\-]+|प्ररूप\s+[A-Z\d\-]+)[^\n]*\n*([^\n]*)",
         re.MULTILINE | re.IGNORECASE,
+    )
+
+    # International Treaty & Convention Patterns
+    TREATY_ARTICLE_PATTERN = re.compile(
+        r"(?:^|\n)[ \t]*(?:ARTICLE|Article|article)[ \t\r\n]+(\d+[A-Z]?)[ \t]*[\.\:\-\—]?[ \t\r\n]+([A-Z][A-Za-z0-9\s,\–\—\-\(\)\/]{1,100})(?=\n|$)",
+        re.MULTILINE,
+    )
+    TREATY_PART_PATTERN = re.compile(
+        r"(?:^|\n)[ \t]*(PART\s+[IVXLCDM\d]+[^\n]*|SECTION\s+\d+[^\n]*|ANNEX[^\n]*)",
+        re.IGNORECASE | re.MULTILINE,
     )
 
     def __init__(
@@ -100,9 +114,9 @@ class StructuralLegalChunker:
         return self._manifest_cache
 
     def get_manifest_entry(self, source_filename: str) -> Optional[Dict[str, Any]]:
-        """Find manifest record for a given source PDF filename."""
+        """Find manifest record for a given source PDF filename or document ID."""
         for doc in self.manifest.get("documents", []):
-            if doc.get("original_filename") == source_filename:
+            if doc.get("original_filename") == source_filename or doc.get("document_id") == source_filename:
                 return doc
         return None
 
@@ -182,7 +196,14 @@ class StructuralLegalChunker:
         """Construct the exact 16-field LegalDocumentChunkMetadata envelope."""
         doc_id = manifest_doc.get("document_id", "doc-unknown")
         title = manifest_doc.get("canonical_title") or manifest_doc.get("original_filename", "Untitled")
-        authority = manifest_doc.get("source_provenance") or "Government of India"
+        authority = manifest_doc.get("source_provenance") or manifest_doc.get("issuing_authority") or "Government of India"
+
+        # Determine jurisdiction enum
+        raw_jurisdiction = manifest_doc.get("jurisdiction", "INDIA")
+        if raw_jurisdiction == "INTERNATIONAL" or raw_jurisdiction == Jurisdiction.INTERNATIONAL:
+            jurisdiction = Jurisdiction.INTERNATIONAL
+        else:
+            jurisdiction = Jurisdiction.INDIA
 
         # Determine document type enum
         raw_type = manifest_doc.get("document_type", "Statute").lower()
@@ -194,8 +215,10 @@ class StructuralLegalChunker:
             doc_type = DocumentType.NOTIFICATION
         elif "guideline" in raw_type:
             doc_type = DocumentType.GUIDELINE
-        elif "treaty" in raw_type:
+        elif "treaty" in raw_type or "protocol" in raw_type or "convention" in raw_type or "international" in raw_type:
             doc_type = DocumentType.TREATY
+        elif "directive" in raw_type:
+            doc_type = DocumentType.REGULATION
         else:
             doc_type = DocumentType.STATUTE
 
@@ -209,7 +232,24 @@ class StructuralLegalChunker:
                 eff_from = None
 
         # Build domain list
-        domains = applicable_domains or ["IPR", "Ayurveda", "Traditional Knowledge", "Regulatory"]
+        if applicable_domains:
+            domains = applicable_domains
+        elif jurisdiction == Jurisdiction.INTERNATIONAL:
+            domains = ["International Law", "IPR", "TRIPS", "Traditional Knowledge", "Access and Benefit-Sharing", "Genetic Resources"]
+        else:
+            domains = ["IPR", "Ayurveda", "Traditional Knowledge", "Regulatory"]
+
+        orig_fn = manifest_doc.get("original_filename")
+        if orig_fn:
+            if jurisdiction == Jurisdiction.INTERNATIONAL:
+                source_snapshot = f"data/raw/international/{orig_fn}"
+            else:
+                source_snapshot = f"databases/{orig_fn}"
+        else:
+            source_snapshot = None
+
+        snapshot_hash = manifest_doc.get("sha256") or manifest_doc.get("snapshot_hash")
+        source_url = manifest_doc.get("source_url")
 
         return LegalDocumentChunkMetadata(
             document_id=doc_id,
@@ -217,15 +257,15 @@ class StructuralLegalChunker:
             parent_version_id=None,
             title=title,
             authority=authority,
-            jurisdiction=Jurisdiction.INDIA,
+            jurisdiction=jurisdiction,
             document_type=doc_type,
             section_ref=section_ref,
             effective_from=eff_from,
             effective_until=None,
             status=LegalStatus.ACTIVE,
-            source_url=None,
-            source_snapshot=f"databases/{manifest_doc.get('original_filename')}",
-            snapshot_hash=manifest_doc.get("snapshot_hash"),
+            source_url=source_url,
+            source_snapshot=source_snapshot,
+            snapshot_hash=snapshot_hash,
             retrieval_date=date.today(),
             applicable_domain=domains,
         )
@@ -436,8 +476,32 @@ class StructuralLegalChunker:
                 part_title = " ".join(part_match.group(2).split())
                 parts.append((part_match.start(), f"{part_num}: {part_title}"))
 
-            # Identify Rules
-            rule_matches = list(self.RULE_HEADER_PATTERN.finditer(full_text))
+            # Identify Rules while filtering out footnote-appendix entries and non-rule table lines
+            raw_matches = list(self.RULE_HEADER_PATTERN.finditer(full_text))
+            rule_matches = []
+            footnote_section_pos: Optional[int] = None
+            fn_marker = re.search(
+                r"(?:^|\n)[ \t]*\d+\.[ \t\n]*(?:Ins\.?|Subs\.?,?|Added|Omitted)\s+by\s+(?:G\.S\.R\.|S\.O\.|Notification)",
+                full_text,
+                re.IGNORECASE | re.MULTILINE,
+            )
+            # Only treat as terminal footnote appendix if it occurs in the latter half of a long document
+            if fn_marker and len(full_text) > 50000 and fn_marker.start() > int(len(full_text) * 0.70):
+                footnote_section_pos = fn_marker.start()
+
+            for m in raw_matches:
+                if footnote_section_pos is not None and m.start() >= footnote_section_pos:
+                    continue
+                r_num = m.group(1).strip()
+                r_title = " ".join(m.group(2).split())
+                line_snippet = full_text[m.start() : m.end() + 120]
+                if self.FOOTNOTE_ENTRY_PATTERN.match(r_title):
+                    continue
+                if re.search(r"\b(?:by\s+G\.S\.R\.|by\s+S\.O\.|by\s+Notification|w\.e\.f\.)\b", line_snippet, re.IGNORECASE):
+                    # Allow authentic amending gazette rules like "2. In the said rules..."
+                    if not re.search(r"\b(?:in\s+the\s+said\s+rules|for\s+rule|after\s+rule)\b", line_snippet, re.IGNORECASE):
+                        continue
+                rule_matches.append(m)
 
             if not rule_matches:
                 # Fallback to structured text block
@@ -535,9 +599,259 @@ class StructuralLegalChunker:
 
         return chunks
 
+    def parse_treaty_document(
+        self,
+        extracted_doc: ExtractedDocument,
+        manifest_doc: Dict[str, Any],
+    ) -> List[LegalChunk]:
+        """Parse international treaty or convention into Article -> Paragraph hierarchy."""
+        doc_title = manifest_doc.get("canonical_title") or extracted_doc.source_filename
+        doc_id = manifest_doc.get("document_id")
+        full_text, offset_map = self.build_page_offset_map(extracted_doc.pages)
+        used_ids: Set[str] = set()
+        chunks: List[LegalChunk] = []
+
+        # Find parts / sections
+        parts: List[Tuple[int, str]] = []
+        for part_match in self.TREATY_PART_PATTERN.finditer(full_text):
+            parts.append((part_match.start(), part_match.group(1).strip()))
+
+        # Find all Article headers
+        article_matches = list(self.TREATY_ARTICLE_PATTERN.finditer(full_text))
+        if not article_matches:
+            return self.parse_unstructured_document(extracted_doc, manifest_doc)
+
+        # Optional Preamble chunk if text exists before first article
+        first_art_pos = article_matches[0].start()
+        if first_art_pos > 200:
+            preamble_text = full_text[:first_art_pos].strip()
+            if len(preamble_text) > 100:
+                p_start, p_end = self.resolve_page_range(0, first_art_pos, offset_map)
+                meta = self.create_metadata_envelope(manifest_doc, section_ref="Preamble")
+                cid = self.generate_unique_chunk_id(f"{doc_id}-preamble", used_ids)
+                chunks.append(
+                    LegalChunk(
+                        chunk_id=cid,
+                        content=preamble_text[:self.max_chunk_chars],
+                        parent_context=f"[{doc_title} > Preamble]",
+                        structure_type="Preamble",
+                        page_start=p_start,
+                        page_end=p_end,
+                        is_ambiguous_structure=False,
+                        notes=None,
+                        metadata=meta,
+                    )
+                )
+
+        for i, match in enumerate(article_matches):
+            art_start = match.start()
+            art_end = article_matches[i + 1].start() if i + 1 < len(article_matches) else len(full_text)
+            art_num = match.group(1).strip()
+            raw_title = match.group(2).strip() if match.group(2) else ""
+            art_title = " ".join(raw_title.split())
+            art_text = full_text[art_start:art_end].strip()
+
+            current_part = "General Provisions"
+            for p_pos, p_name in parts:
+                if p_pos <= art_start:
+                    current_part = p_name
+
+            page_start, page_end = self.resolve_page_range(art_start, art_end, offset_map)
+            parent_context = f"[{doc_title} > {current_part} > Article {art_num} ({art_title})]" if art_title else f"[{doc_title} > {current_part} > Article {art_num}]"
+
+            # 1. TRIPS Article 27 (Patentable Subject Matter)
+            if "trips" in doc_id and art_num == "27":
+                meta_main = self.create_metadata_envelope(manifest_doc, section_ref="Article 27")
+                cid_main = self.generate_unique_chunk_id(f"{doc_id}-art-27", used_ids)
+                chunks.append(
+                    LegalChunk(
+                        chunk_id=cid_main,
+                        content=art_text,
+                        parent_context=parent_context,
+                        structure_type="Article",
+                        page_start=page_start,
+                        page_end=page_end,
+                        is_ambiguous_structure=False,
+                        notes="Patentable subject matter and statutory exclusions.",
+                        metadata=meta_main,
+                    )
+                )
+                para_matches = list(re.finditer(r"(?:^|\n)\s*(\d+)\.\s*", art_text))
+                for p_idx, pm in enumerate(para_matches):
+                    p_num = pm.group(1).strip()
+                    p_s = pm.start()
+                    p_e = para_matches[p_idx + 1].start() if p_idx + 1 < len(para_matches) else len(art_text)
+                    p_content = art_text[p_s:p_e].strip()
+                    meta_p = self.create_metadata_envelope(manifest_doc, section_ref=f"Article 27({p_num})")
+                    cid_p = self.generate_unique_chunk_id(f"{doc_id}-art-27-para-{p_num}", used_ids)
+                    chunks.append(
+                        LegalChunk(
+                            chunk_id=cid_p,
+                            content=p_content,
+                            parent_context=f"[{doc_title} > Section 5: Patents > Article 27({p_num})]",
+                            structure_type="Paragraph",
+                            page_start=page_start,
+                            page_end=page_end,
+                            is_ambiguous_structure=False,
+                            notes=None,
+                            metadata=meta_p,
+                        )
+                    )
+                continue
+
+            # 2. CBD Article 8 (In-situ Conservation & 8(j) Traditional Knowledge)
+            if "cbd" in doc_id and "nagoya" not in doc_id and art_num == "8":
+                meta_main = self.create_metadata_envelope(manifest_doc, section_ref="Article 8")
+                cid_main = self.generate_unique_chunk_id(f"{doc_id}-art-8", used_ids)
+                chunks.append(
+                    LegalChunk(
+                        chunk_id=cid_main,
+                        content=art_text[:self.max_chunk_chars],
+                        parent_context=parent_context,
+                        structure_type="Article",
+                        page_start=page_start,
+                        page_end=page_end,
+                        is_ambiguous_structure=False,
+                        notes="In-situ conservation general framework.",
+                        metadata=meta_main,
+                    )
+                )
+                clause_j_match = re.search(r"(\(j\)[\s\S]*?)(?=(?:\([a-z]\)|\Z))", art_text)
+                if clause_j_match:
+                    meta_j = self.create_metadata_envelope(
+                        manifest_doc,
+                        section_ref="Article 8(j)",
+                        applicable_domains=["International Law", "Traditional Knowledge", "CBD", "IPR", "Indigenous Rights"],
+                    )
+                    cid_j = self.generate_unique_chunk_id(f"{doc_id}-art-8-j", used_ids)
+                    chunks.append(
+                        LegalChunk(
+                            chunk_id=cid_j,
+                            content=clause_j_match.group(1).strip(),
+                            parent_context=f"[{doc_title} > Article 8 (In-situ Conservation) > Clause (j)]",
+                            structure_type="Clause",
+                            page_start=page_start,
+                            page_end=page_end,
+                            is_ambiguous_structure=False,
+                            notes="Foundational international provision for traditional knowledge, innovations, practices, and benefit sharing.",
+                            metadata=meta_j,
+                        )
+                    )
+                continue
+
+            # 3. WIPO GRATK Treaty Article 3 (Disclosure Requirement)
+            if "wipo" in doc_id and art_num == "3":
+                meta_main = self.create_metadata_envelope(manifest_doc, section_ref="Article 3")
+                cid_main = self.generate_unique_chunk_id(f"{doc_id}-art-3", used_ids)
+                chunks.append(
+                    LegalChunk(
+                        chunk_id=cid_main,
+                        content=art_text,
+                        parent_context=parent_context,
+                        structure_type="Article",
+                        page_start=page_start,
+                        page_end=page_end,
+                        is_ambiguous_structure=False,
+                        notes="Mandatory patent disclosure requirement for genetic resources and associated traditional knowledge.",
+                        metadata=meta_main,
+                    )
+                )
+                for sub_num, sub_pattern in [("3.1", r"(3\.1[\s\S]*?)(?=(?:3\.2|\Z))"), ("3.2", r"(3\.2[\s\S]*?)(?=(?:3\.3|\Z))")]:
+                    sub_match = re.search(sub_pattern, art_text)
+                    if sub_match:
+                        meta_sub = self.create_metadata_envelope(manifest_doc, section_ref=f"Article {sub_num}")
+                        cid_sub = self.generate_unique_chunk_id(f"{doc_id}-art-{sub_num.replace('.', '-')}", used_ids)
+                        chunks.append(
+                            LegalChunk(
+                                chunk_id=cid_sub,
+                                content=sub_match.group(1).strip(),
+                                parent_context=f"[{doc_title} > Article 3 (Disclosure Requirement) > {sub_num}]",
+                                structure_type="Paragraph",
+                                page_start=page_start,
+                                page_end=page_end,
+                                is_ambiguous_structure=False,
+                                notes=None,
+                                metadata=meta_sub,
+                            )
+                        )
+                continue
+
+            # Standard article handling
+            if len(art_text) <= self.max_chunk_chars:
+                meta = self.create_metadata_envelope(manifest_doc, section_ref=f"Article {art_num}")
+                cid = self.generate_unique_chunk_id(f"{doc_id}-art-{art_num.lower()}", used_ids)
+                chunks.append(
+                    LegalChunk(
+                        chunk_id=cid,
+                        content=art_text,
+                        parent_context=parent_context,
+                        structure_type="Article",
+                        page_start=page_start,
+                        page_end=page_end,
+                        is_ambiguous_structure=False,
+                        notes=None,
+                        metadata=meta,
+                    )
+                )
+            else:
+                paragraphs = [
+                    p.strip() for p in art_text.split("\n\n")
+                    if p.strip() and not re.match(r"^GRATK/DC/\d+\s+page\s+\d+$", p.strip(), re.IGNORECASE)
+                ]
+                current_chunk_text = ""
+                part_counter = 1
+                for para in paragraphs:
+                    if len(current_chunk_text) + len(para) + 2 > self.max_chunk_chars and current_chunk_text:
+                        meta = self.create_metadata_envelope(manifest_doc, section_ref=f"Article {art_num} (Part {part_counter})")
+                        cid = self.generate_unique_chunk_id(f"{doc_id}-art-{art_num.lower()}-p{part_counter}", used_ids)
+                        chunks.append(
+                            LegalChunk(
+                                chunk_id=cid,
+                                content=current_chunk_text,
+                                parent_context=parent_context,
+                                structure_type="Article",
+                                page_start=page_start,
+                                page_end=page_end,
+                                is_ambiguous_structure=False,
+                                notes=None,
+                                metadata=meta,
+                            )
+                        )
+                        part_counter += 1
+                        current_chunk_text = para
+                    else:
+                        if current_chunk_text:
+                            current_chunk_text += "\n\n" + para
+                        else:
+                            current_chunk_text = para
+
+                if current_chunk_text:
+                    if len(current_chunk_text.strip()) < 50 and chunks:
+                        chunks[-1].content += "\n\n" + current_chunk_text
+                    else:
+                        meta = self.create_metadata_envelope(manifest_doc, section_ref=f"Article {art_num} (Part {part_counter})" if part_counter > 1 else f"Article {art_num}")
+                        cid = self.generate_unique_chunk_id(f"{doc_id}-art-{art_num.lower()}-p{part_counter}", used_ids)
+                        chunks.append(
+                            LegalChunk(
+                                chunk_id=cid,
+                                content=current_chunk_text,
+                                parent_context=parent_context,
+                                structure_type="Article",
+                                page_start=page_start,
+                                page_end=page_end,
+                                is_ambiguous_structure=False,
+                                notes=None,
+                                metadata=meta,
+                            )
+                        )
+
+        return chunks
+
     def chunk_document(self, extracted_doc: ExtractedDocument) -> List[LegalChunk]:
         """Route extracted document to appropriate structural parser based on type."""
         manifest_doc = self.get_manifest_entry(extracted_doc.source_filename)
+        if not manifest_doc:
+            manifest_doc = self.get_manifest_entry(extracted_doc.document_id)
         if not manifest_doc:
             # Fallback metadata if not found in manifest
             manifest_doc = {
@@ -556,8 +870,17 @@ class StructuralLegalChunker:
             return []
 
         doc_type = manifest_doc.get("document_type", "Statute").lower()
+        jurisdiction = manifest_doc.get("jurisdiction", "INDIA")
 
-        if "statute" in doc_type or "act" in doc_type:
+        if (
+            jurisdiction == "INTERNATIONAL"
+            or "treaty" in doc_type
+            or "protocol" in doc_type
+            or "convention" in doc_type
+            or "international" in doc_type
+        ):
+            chunks = self.parse_treaty_document(extracted_doc, manifest_doc)
+        elif "statute" in doc_type or "act" in doc_type:
             chunks = self.parse_act_document(extracted_doc, manifest_doc)
         elif "rule" in doc_type or "notification" in doc_type:
             chunks = self.parse_rules_document(extracted_doc, manifest_doc)

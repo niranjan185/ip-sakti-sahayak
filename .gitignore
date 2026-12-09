@@ -44,6 +44,12 @@ databases/
 # ChromaDB Vector Store & SQLite
 data/chroma_db/
 *.sqlite3
+*.db
+*.db-wal
+*.db-shm
+data/graph/*.db
+data/graph/*.db-wal
+data/graph/*.db-shm
 
 # Node & Frontend
 node_modules/
@@ -56,9 +62,16 @@ frontend/.env
 .coverage
 htmlcov/
 
-# Logs
+# Logs & Scratch
 *.log
 logs/
+scratch/
+tmp/
+temp/
+
+# Staging & Raw Binary PDFs (reproducible via scripts)
+data/graph/staging/
+data/raw/**/*.pdf
 
 # IDE & OS
 .vscode/

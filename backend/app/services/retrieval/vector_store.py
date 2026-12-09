@@ -16,6 +16,8 @@ from backend.app.core.constants import DocumentType, Jurisdiction, LegalStatus
 from backend.app.schemas.legal_document import LegalChunk, LegalDocumentChunkMetadata
 from backend.app.schemas.retrieval import RetrievedChunk
 
+_SHARED_CHROMA_CLIENTS: Dict[str, chromadb.ClientAPI] = {}
+
 
 class VectorStoreService:
     """Manages persistent ChromaDB vector storage and query retrieval."""
@@ -33,12 +35,15 @@ class VectorStoreService:
 
     @property
     def client(self) -> chromadb.ClientAPI:
-        """Lazy loader for persistent ChromaDB client."""
+        """Lazy loader for persistent ChromaDB client with process-level singleton caching."""
         if self._client is None:
-            self._client = chromadb.PersistentClient(
-                path=str(self.persist_directory),
-                settings=ChromaSettings(anonymized_telemetry=False),
-            )
+            path_key = str(self.persist_directory.resolve())
+            if path_key not in _SHARED_CHROMA_CLIENTS:
+                _SHARED_CHROMA_CLIENTS[path_key] = chromadb.PersistentClient(
+                    path=path_key,
+                    settings=ChromaSettings(anonymized_telemetry=False),
+                )
+            self._client = _SHARED_CHROMA_CLIENTS[path_key]
         return self._client
 
     def get_or_create_collection(self) -> chromadb.Collection:
@@ -130,12 +135,14 @@ class VectorStoreService:
             except (ValueError, TypeError):
                 ret_date = date.today()
 
-        # Parse enums
-        jurisdiction_val = metadata.get("jurisdiction", "INDIA")
-        try:
-            jurisdiction = Jurisdiction(jurisdiction_val)
-        except ValueError:
-            jurisdiction = Jurisdiction.INDIA
+        # Parse enums (fail-closed for corrupt or missing jurisdiction metadata)
+        jurisdiction_raw = metadata.get("jurisdiction")
+        jurisdiction = None
+        if jurisdiction_raw:
+            try:
+                jurisdiction = Jurisdiction(jurisdiction_raw)
+            except ValueError:
+                jurisdiction = None
 
         doc_type_val = metadata.get("document_type", "Statute")
         try:

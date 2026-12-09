@@ -8,10 +8,19 @@ optimal retrieval quality across English, Hindi, and Ayurvedic terminology.
 Models are lazily loaded on first invocation to maintain fast application startup.
 """
 
-from typing import List, Optional
+import os
+import threading
+from typing import Any, Dict, List, Optional
 import numpy as np
 
+# Ensure offline cache lookup without external network latency
+os.environ.setdefault("HF_HUB_OFFLINE", "1")
+os.environ.setdefault("TRANSFORMERS_OFFLINE", "1")
+
 from backend.app.core.config import get_settings
+
+_SHARED_MODELS: Dict[str, Any] = {}
+_MODEL_LOCK = threading.Lock()
 
 
 class EmbeddingService:
@@ -34,10 +43,13 @@ class EmbeddingService:
 
     @property
     def model(self):
-        """Lazy loader for SentenceTransformer model."""
+        """Lazy loader for SentenceTransformer model with shared memory caching."""
         if self._model is None:
-            from sentence_transformers import SentenceTransformer
-            self._model = SentenceTransformer(self.model_name)
+            with _MODEL_LOCK:
+                if self.model_name not in _SHARED_MODELS:
+                    from sentence_transformers import SentenceTransformer
+                    _SHARED_MODELS[self.model_name] = SentenceTransformer(self.model_name)
+                self._model = _SHARED_MODELS[self.model_name]
         return self._model
 
     @property

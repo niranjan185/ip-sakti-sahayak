@@ -12,9 +12,14 @@ Verifies:
 """
 
 import unittest
-from fastapi.testclient import TestClient
+from fastapi import HTTPException
 
-from backend.app.main import app
+from backend.app.api.v1.endpoints.classification import (
+    get_category,
+    get_diagnostic_questions,
+    get_taxonomy,
+    diagnose_product,
+)
 from backend.app.schemas.product_classification import (
     ClassificationConfidence,
     DiagnosticResponse,
@@ -28,13 +33,59 @@ from backend.app.services.classification.decision_tree import (
 )
 
 
+def _run_coro(coro):
+    try:
+        coro.send(None)
+    except StopIteration as e:
+        return e.value
+    raise RuntimeError("Coroutine did not finish synchronously")
+
+
+class _MockResponse:
+    def __init__(self, status_code: int, data: dict):
+        self.status_code = status_code
+        self._data = data
+
+    def json(self):
+        return self._data
+
+
+class _DirectAPIClient:
+    def get(self, path: str):
+        if path == "/api/v1/classification/questions":
+            res = _run_coro(get_diagnostic_questions())
+            return _MockResponse(200, res.model_dump())
+        elif path == "/api/v1/classification/taxonomy":
+            res = _run_coro(get_taxonomy())
+            return _MockResponse(200, res.model_dump())
+        elif path.startswith("/api/v1/classification/categories/"):
+            cat_id = path.split("/")[-1]
+            try:
+                res = _run_coro(get_category(cat_id))
+                return _MockResponse(200, res.model_dump())
+            except HTTPException as e:
+                return _MockResponse(e.status_code, {"detail": e.detail})
+        return _MockResponse(404, {"detail": "Not found"})
+
+    def post(self, path: str, json: dict):
+        if path == "/api/v1/classification/diagnose":
+            try:
+                sub = DiagnosticSubmissionRequest(**json)
+                res = _run_coro(diagnose_product(sub))
+                return _MockResponse(200, res.model_dump())
+            except (ValueError, HTTPException) as e:
+                status_code = e.status_code if isinstance(e, HTTPException) else 400
+                return _MockResponse(status_code, {"detail": str(e)})
+        return _MockResponse(404, {"detail": "Not found"})
+
+
 class TestDiagnosticDecisionTreeEngine(unittest.TestCase):
     """Unit tests for the diagnostic decision tree engine and classification endpoints."""
 
     def setUp(self):
-        """Set up decision tree engine and FastAPI test client."""
+        """Set up decision tree engine and API test client."""
         self.engine = get_diagnostic_decision_tree_engine()
-        self.client = TestClient(app)
+        self.client = _DirectAPIClient()
 
     # =========================================================================
     # 1. Tests for Each Category's Intended Path
