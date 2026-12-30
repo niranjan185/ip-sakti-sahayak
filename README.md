@@ -10,6 +10,12 @@
 
 ---
 
+## Explore the implementation
+
+Start with the [FastAPI entry point](backend/app/main.py) and [API endpoints](backend/app/api/v1/endpoints). The endpoint modules separate query handling, retrieval, classification and prior-art research. The [frontend](frontend) contains the browser interface.
+
+For evaluation, compare the [classical retrieval script](run_classical_eval.py) and [hybrid evaluation script](run_hybrid_eval.py). See [tests](tests) for individual checks. The roadmap below describes project plans separately from these code paths.
+
 ## 1. Overview & Problem Statement
 
 Ayurveda integrates codified classical knowledge and community-held biological resources. Innovators, researchers, AYUSH startups, MSMEs, cultivators, and students often struggle to navigate the complex, overlapping regulatory and intellectual property frameworks governing Ayurvedic products:
